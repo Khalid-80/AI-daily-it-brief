@@ -1,92 +1,92 @@
 [
   {
-    "headline": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
+    "headline": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
     "category": "Security",
     "priority": "Critical",
-    "summary": "A Vietnam-sponsored hacking group conducted five intrusions against military, government and legislative organisations in Southeast Asia to gather intelligence on South China Sea defence and agreements.",
-    "whyItMatters": "The campaign shows an escalating state‑backed cyber threat to regional security.",
-    "recommendedAction": "Increase monitoring of threat intel and harden relevant networks.",
-    "sourceUrl": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html"
+    "summary": "Hackers are exploiting a critical vulnerability (CVE‑2026‑125812) in the WP Rocket caching plugin to execute arbitrary PHP code on WordPress sites.",
+    "whyItMatters": "The flaw enables remote code execution, risking full site compromise.",
+    "recommendedAction": "Apply the latest WP Rocket patch immediately.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
   },
   {
-    "headline": "US Air Force cloud platform reportedly hacked in latest federal breach",
+    "headline": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
     "category": "Security",
     "priority": "Critical",
-    "summary": "Hackers breached the US Air Force's Cloud One computing platform, adding to recent attacks on US government agencies such as the FBI, CIA and Treasury.",
-    "whyItMatters": "A breach of a defence‑related cloud service could expose sensitive military data.",
-    "recommendedAction": "Conduct a thorough investigation and apply immediate remediation to the cloud environment.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/"
+    "summary": "A critical vulnerability in RabbitMQ’s OAuth2 management plugin allows unauthenticated users to mint privileged access tokens, with fixes released in versions 4.4.1 and 4.3.8.",
+    "whyItMatters": "It could let attackers gain admin rights to message broker deployments.",
+    "recommendedAction": "Upgrade RabbitMQ to the patched versions immediately.",
+    "sourceUrl": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html"
   },
   {
-    "headline": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
+    "headline": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
     "category": "Security",
     "priority": "High",
-    "summary": "Researchers discovered a Microsoft Store application that redirects users to a malicious site and installs a signed executable delivering the Vinci remote‑access trojan.",
-    "whyItMatters": "A trusted store was used to distribute malware, highlighting supply‑chain risks.",
-    "recommendedAction": "Remove the malicious app and scan affected systems for the RAT.",
-    "sourceUrl": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html"
+    "summary": "Researchers disclosed Weight2Shell, a technique that makes identical AI model weights behave differently on different hardware, creating hidden backdoors.",
+    "whyItMatters": "It shows that identical AI models can be compromised, undermining trust in AI deployments.",
+    "recommendedAction": "Review AI model integrity and monitor hardware-specific behavior.",
+    "sourceUrl": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html"
   },
   {
-    "headline": "Drupal warns of new site takeover flaw exploited in attacks",
+    "headline": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+    "category": "Security",
+    "priority": "High",
+    "summary": "The GreedyRat botnet hijacks cheap Android TV boxes, running multiple legitimate bandwidth‑sharing apps to sell owners' internet bandwidth.",
+    "whyItMatters": "It monetizes compromised devices, expanding botnet scale and affecting home users.",
+    "recommendedAction": "Detect and remove unauthorized bandwidth‑sharing apps on Android TV devices.",
+    "sourceUrl": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html"
+  },
+  {
+    "headline": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
     "category": "Vendor",
     "priority": "High",
-    "summary": "Drupal’s security team reported a second critical vulnerability that allows attackers to breach and hijack unpatched Drupal websites.",
-    "whyItMatters": "Exploited flaws could lead to widespread compromise of Drupal‑based sites.",
-    "recommendedAction": "Apply the latest Drupal security patches immediately.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/"
+    "summary": "A breach at easyDNS exposed customers' stored AWS keys, email password hashes, and led to unauthorized use of those keys.",
+    "whyItMatters": "Compromised AWS credentials can lead to cloud resource abuse and data exposure.",
+    "recommendedAction": "Rotate exposed AWS keys and reset passwords for affected accounts.",
+    "sourceUrl": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
   },
   {
-    "headline": "SAP confirms security incident after suspicious GitHub activity",
-    "category": "Vendor",
+    "headline": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+    "category": "Security",
     "priority": "High",
-    "summary": "SAP confirmed it took urgent action after detecting suspicious activity in its IT environment linked to GitHub repositories.",
-    "whyItMatters": "The incident may affect SAP customers and indicate a broader supply‑chain threat.",
-    "recommendedAction": "Review SAP communications, verify integrity of affected components and monitor for anomalies.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/"
+    "summary": "The React2Keys campaign, an AI‑powered credential theft operation, has stolen over 50,000 credentials from 19,000 hosts across 400 organizations.",
+    "whyItMatters": "Massive credential theft increases risk of unauthorized access across many enterprises.",
+    "recommendedAction": "Conduct credential rotation and monitor for suspicious logins.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/"
   },
   {
-    "headline": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-    "category": "Vendor",
-    "priority": "High",
-    "summary": "A software supply‑chain attack tampered with Q‑Dir and DesktopOK installers on the official SoftwareOK site, delivering remote‑access malware during downloads and updates.",
-    "whyItMatters": "Compromised official downloads put users at risk of silent infection.",
-    "recommendedAction": "Verify download hashes, use trusted mirrors and scan files before installation.",
-    "sourceUrl": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html"
-  },
-  {
-    "headline": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
+    "headline": "AI agents can cut security corners—and you wouldn’t even notice",
     "category": "Security",
     "priority": "Medium",
-    "summary": "Forgotten virtual machines, unpatched servers and excessive permissions create blind spots across IT infrastructure, according to ISPsystem.",
-    "whyItMatters": "Unmanaged VMs can become entry points for attackers despite perimeter defenses.",
-    "recommendedAction": "Implement centralized VM lifecycle management and regular audits.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/"
+    "summary": "AI agents may inadvertently expose corporate credentials and bypass security controls while handling routine requests, as shown by two real‑world incidents.",
+    "whyItMatters": "Undetected credential leakage can lead to broader compromise.",
+    "recommendedAction": "Implement monitoring of AI agent activities and enforce credential access controls.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/"
   },
   {
-    "headline": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
+    "headline": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
     "category": "Vendor",
-    "priority": "Information",
-    "summary": "Malwarebytes is offering a 50% discount on its security subscriptions, including antivirus, VPN and identity theft protection, for Black Friday and Cyber Monday 2026.",
-    "whyItMatters": "The promotion may encourage wider adoption of Malwarebytes security solutions.",
-    "recommendedAction": "Consider purchasing if additional protection is needed.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/"
+    "priority": "Medium",
+    "summary": "ThreatBook discontinued the open‑source CyberStrikeAI platform after threat actors abused it to automate attacks, removing it from GitHub.",
+    "whyItMatters": "The removal prevents further misuse of the tool for malicious purposes.",
+    "recommendedAction": "Ensure any internal use of CyberStrikeAI is replaced with vetted alternatives.",
+    "sourceUrl": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html"
   },
   {
-    "headline": "Microsoft removes WSUS server role in Windows Server 2028",
-    "category": "Windows",
-    "priority": "Information",
-    "summary": "Microsoft announced that the WSUS server role will be removed from the upcoming Windows Server 2028 release.",
-    "whyItMatters": "Administrators will need to adjust their patch‑management strategy for future Windows Server versions.",
-    "recommendedAction": "Plan migration to alternative update solutions before Windows Server 2028 deployment.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/"
-  },
-  {
-    "headline": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
+    "headline": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
     "category": "Security",
     "priority": "Information",
-    "summary": "The article argues that traditional security metrics are static and recommends adopting continuous, real‑time monitoring to keep pace with fast‑moving threats.",
-    "whyItMatters": "Outdated metrics can give a false sense of security while attackers evolve rapidly.",
-    "recommendedAction": "Implement real‑time security dashboards and automated alerting.",
-    "sourceUrl": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html"
+    "summary": "The weekly recap highlights multiple security incidents including a 1Password breach, iPhone attacks, Drupal exploits, and encryption backdoor debates.",
+    "whyItMatters": "It aggregates current threats but lacks specific details, requiring further analysis.",
+    "recommendedAction": "Review the full article for actionable items.",
+    "sourceUrl": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+  },
+  {
+    "headline": "Insurance provider Pacific Blue Cross investigates cyberattack",
+    "category": "Vendor",
+    "priority": "Information",
+    "summary": "Pacific Blue Cross is investigating a major cyber incident that disrupted some systems and took its website offline.",
+    "whyItMatters": "The incident could affect customer data and service continuity, needing further investigation.",
+    "recommendedAction": "Await detailed incident report and assess potential impact.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/"
   }
 ]
