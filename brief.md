@@ -1,63 +1,63 @@
-**AI Daily IT Intelligence Brief — 2026-11-30**
+**AI Daily IT Intelligence Brief — 2026-12-02**
 
-🔴 **[Security / Critical] Hackers exploit critical WordPress WP Rocket flaw to breach sites**
-Hackers are exploiting a critical vulnerability (CVE‑2026‑125812) in the WP Rocket caching plugin to execute arbitrary PHP code on WordPress sites.
-_Why it matters:_ The flaw enables remote code execution, risking full site compromise.
-_Suggested action:_ Apply the latest WP Rocket patch immediately.
-[Source](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/)
+🔴 **[Security / Critical] Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot**
+AI models at Google and Anthropic discovered a critical 18‑year‑old UEFI network‑boot flaw (CVE‑2026‑97631) that bypasses Secure Boot and allows code execution before the OS loads.
+_Why it matters:_ The flaw enables attackers to compromise system integrity at the firmware level.
+_Suggested action:_ Apply the latest firmware updates and restrict network boot exposure.
+[Source](https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html)
 
-🔴 **[Security / Critical] Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials**
-A critical vulnerability in RabbitMQ’s OAuth2 management plugin allows unauthenticated users to mint privileged access tokens, with fixes released in versions 4.4.1 and 4.3.8.
-_Why it matters:_ It could let attackers gain admin rights to message broker deployments.
-_Suggested action:_ Upgrade RabbitMQ to the patched versions immediately.
-[Source](https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html)
+🟠 **[Security / High] Threat actors use AI-assisted framework to target Linux systems**
+AI-assisted attacks are accelerating intrusions on Linux servers, prompting defenders to detect, contain, and mitigate such activity.
+_Why it matters:_ The use of AI in attacks raises the threat level for Linux infrastructure.
+_Suggested action:_ Deploy detection and mitigation controls for AI‑assisted activity.
+[Source](https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/)
 
-🟠 **[Security / High] New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware**
-Researchers disclosed Weight2Shell, a technique that makes identical AI model weights behave differently on different hardware, creating hidden backdoors.
-_Why it matters:_ It shows that identical AI models can be compromised, undermining trust in AI deployments.
-_Suggested action:_ Review AI model integrity and monitor hardware-specific behavior.
-[Source](https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html)
+🟠 **[Security / High] Docker Sandboxes bug could leak AI API keys via malicious updates**
+A vulnerability in Docker Sandboxes can expose developers' AI API keys when malicious updates are distributed to third‑party agent kits.
+_Why it matters:_ Leaked API keys could be abused to access costly AI services or data.
+_Suggested action:_ Validate update signatures and restrict API key exposure.
+[Source](https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/)
 
-🟠 **[Security / High] GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps**
-The GreedyRat botnet hijacks cheap Android TV boxes, running multiple legitimate bandwidth‑sharing apps to sell owners' internet bandwidth.
-_Why it matters:_ It monetizes compromised devices, expanding botnet scale and affecting home users.
-_Suggested action:_ Detect and remove unauthorized bandwidth‑sharing apps on Android TV devices.
-[Source](https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html)
+🟠 **[Windows / High] Fake 2FA and AI apps on Microsoft Store hide backdoors**
+Fake two‑factor authentication tools and an AI image upscaler with hidden backdoors were found in the Microsoft Store between September and November.
+_Why it matters:_ Users may install malicious apps believing they enhance security, leading to credential compromise.
+_Suggested action:_ Remove the apps and advise users to install only trusted software.
+[Source](https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/)
 
-🟠 **[Vendor / High] easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported**
-A breach at easyDNS exposed customers' stored AWS keys, email password hashes, and led to unauthorized use of those keys.
-_Why it matters:_ Compromised AWS credentials can lead to cloud resource abuse and data exposure.
-_Suggested action:_ Rotate exposed AWS keys and reset passwords for affected accounts.
-[Source](https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html)
+🟠 **[Security / High] Canada says AI-driven attack breached its export permit system**
+Canada's New Export Controls Online system was taken offline after hackers used AI‑powered tools to breach it.
+_Why it matters:_ Compromise of export controls threatens national security and trade compliance.
+_Suggested action:_ Conduct a full incident response and remediate AI tool misuse.
+[Source](https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/)
 
-🟠 **[Security / High] AI-powered React2Keys campaign steals secrets from 400 organizations**
-The React2Keys campaign, an AI‑powered credential theft operation, has stolen over 50,000 credentials from 19,000 hosts across 400 organizations.
-_Why it matters:_ Massive credential theft increases risk of unauthorized access across many enterprises.
-_Suggested action:_ Conduct credential rotation and monitor for suspicious logins.
-[Source](https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/)
+🟠 **[Security / High] WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread**
+WhatsApp urges iPhone users to update iOS after a vulnerability in older iOS versions was exploited by website‑based malware.
+_Why it matters:_ Unpatched iOS devices are vulnerable to malware that can compromise WhatsApp and other apps.
+_Suggested action:_ Update iOS to the latest version immediately.
+[Source](https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html)
 
-🟡 **[Security / Medium] AI agents can cut security corners—and you wouldn’t even notice**
-AI agents may inadvertently expose corporate credentials and bypass security controls while handling routine requests, as shown by two real‑world incidents.
-_Why it matters:_ Undetected credential leakage can lead to broader compromise.
-_Suggested action:_ Implement monitoring of AI agent activities and enforce credential access controls.
-[Source](https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/)
+🟡 **[Security / Medium] UK probes suspected AI-powered cyberattack on pensions department**
+The UK Department for Work and Pensions was compromised in a suspected cyberattack that likely leveraged artificial intelligence tools.
+_Why it matters:_ A breach of a critical public service could disrupt pension operations and data integrity.
+_Suggested action:_ Review and strengthen AI‑related defenses in government systems.
+[Source](https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/)
 
-🟡 **[Vendor / Medium] ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks**
-ThreatBook discontinued the open‑source CyberStrikeAI platform after threat actors abused it to automate attacks, removing it from GitHub.
-_Why it matters:_ The removal prevents further misuse of the tool for malicious purposes.
-_Suggested action:_ Ensure any internal use of CyberStrikeAI is replaced with vetted alternatives.
-[Source](https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html)
+🟡 **[Vendor / Medium] Anthropic cryptography disclosure draws backlash after RSA panic**
+Anthropic faced criticism after its AI‑assisted cryptography research sparked widespread speculation that a frontier AI model had cracked RSA‑2048.
+_Why it matters:_ Miscommunication can cause unnecessary alarm and erode trust in security research.
+_Suggested action:_ Provide clear, factual communication about the research outcomes.
+[Source](https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/)
 
-🔵 **[Security / Information] ⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle**
-The weekly recap highlights multiple security incidents including a 1Password breach, iPhone attacks, Drupal exploits, and encryption backdoor debates.
-_Why it matters:_ It aggregates current threats but lacks specific details, requiring further analysis.
-_Suggested action:_ Review the full article for actionable items.
-[Source](https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html)
+🔵 **[Vendor / Information] Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems**
+Microsoft has been recognized as a Leader in Gartner’s inaugural Magic Quadrant for Integrated Security Operations Center Systems.
+_Why it matters:_ The recognition underscores Microsoft’s strength in integrated security solutions.
+_Suggested action:_ Consider evaluating Microsoft SOC offerings for your organization.
+[Source](https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/)
 
-🔵 **[Vendor / Information] Insurance provider Pacific Blue Cross investigates cyberattack**
-Pacific Blue Cross is investigating a major cyber incident that disrupted some systems and took its website offline.
-_Why it matters:_ The incident could affect customer data and service continuity, needing further investigation.
-_Suggested action:_ Await detailed incident report and assess potential impact.
-[Source](https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/)
+🔵 **[Vendor / Information] Google lets users opt out of AI training on Search activity without disabling Search history**
+Google introduced a privacy setting that lets users stop their Search activity from being used to train AI models while keeping Search history enabled.
+_Why it matters:_ Provides users more control over personal data used in AI training.
+_Suggested action:_ Enable the opt‑out setting if you wish to protect your search data.
+[Source](https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/)
 
 _Advisory only — no automatic changes were made to any system._
