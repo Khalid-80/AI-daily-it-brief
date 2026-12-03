@@ -1,63 +1,63 @@
-**AI Daily IT Intelligence Brief — 2026-12-02**
+**AI Daily IT Intelligence Brief — 2026-12-03**
 
-🔴 **[Security / Critical] Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot**
-AI models at Google and Anthropic discovered a critical 18‑year‑old UEFI network‑boot flaw (CVE‑2026‑97631) that bypasses Secure Boot and allows code execution before the OS loads.
-_Why it matters:_ The flaw enables attackers to compromise system integrity at the firmware level.
-_Suggested action:_ Apply the latest firmware updates and restrict network boot exposure.
-[Source](https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html)
+🔴 **[Security / Critical] NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries**
+The NSA instructed owners, operators, and vendors of National Security Systems to accelerate transition to post‑quantum cryptography due to undisclosed AI discoveries that threaten current cryptographic systems.
+_Why it matters:_ A potential break in existing encryption could expose sensitive national security data.
+_Suggested action:_ Begin immediate planning and implementation of post‑quantum algorithms.
+[Source](https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html)
 
-🟠 **[Security / High] Threat actors use AI-assisted framework to target Linux systems**
-AI-assisted attacks are accelerating intrusions on Linux servers, prompting defenders to detect, contain, and mitigate such activity.
-_Why it matters:_ The use of AI in attacks raises the threat level for Linux infrastructure.
-_Suggested action:_ Deploy detection and mitigation controls for AI‑assisted activity.
-[Source](https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/)
+🔴 **[Vendor / Critical] Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication**
+JetBrains disclosed a critical flaw in on‑premises TeamCity (CVE‑2026‑136858) with a CVSS score of 9.1 that allows unauthenticated attackers to take over build agents.
+_Why it matters:_ Compromise of CI/CD pipelines can lead to malicious code injection across software releases.
+_Suggested action:_ Apply JetBrains’ patch or mitigate by restricting network access to the TeamCity server.
+[Source](https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html)
 
-🟠 **[Security / High] Docker Sandboxes bug could leak AI API keys via malicious updates**
-A vulnerability in Docker Sandboxes can expose developers' AI API keys when malicious updates are distributed to third‑party agent kits.
-_Why it matters:_ Leaked API keys could be abused to access costly AI services or data.
-_Suggested action:_ Validate update signatures and restrict API key exposure.
-[Source](https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/)
+🟠 **[Windows / High] Microsoft: Recent Windows updates cause boot issues on some PCs**
+Microsoft confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers.
+_Why it matters:_ Boot failures can disrupt user productivity and business operations.
+_Suggested action:_ Check driver versions and apply available fixes or roll back the updates.
+[Source](https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/)
 
-🟠 **[Windows / High] Fake 2FA and AI apps on Microsoft Store hide backdoors**
-Fake two‑factor authentication tools and an AI image upscaler with hidden backdoors were found in the Microsoft Store between September and November.
-_Why it matters:_ Users may install malicious apps believing they enhance security, leading to credential compromise.
-_Suggested action:_ Remove the apps and advise users to install only trusted software.
-[Source](https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/)
+🟠 **[Security / High] Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems**
+A pro‑Iranian group linked to a state‑backed cluster (TGR‑STA‑1128) is conducting a sustained campaign against internet‑exposed industrial control systems in water, wastewater, and energy sectors in the U.S. and U.K.
+_Why it matters:_ Compromise of critical infrastructure could disrupt essential services.
+_Suggested action:_ Audit and segment exposed ICS assets and apply relevant security controls.
+[Source](https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html)
 
-🟠 **[Security / High] Canada says AI-driven attack breached its export permit system**
-Canada's New Export Controls Online system was taken offline after hackers used AI‑powered tools to breach it.
-_Why it matters:_ Compromise of export controls threatens national security and trade compliance.
-_Suggested action:_ Conduct a full incident response and remediate AI tool misuse.
-[Source](https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/)
+🟠 **[Security / High] Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor**
+Microsoft is investigating tampered Q‑Dir and DesktopOK installers that deployed Python‑based backdoors, providing persistent remote access to Windows devices.
+_Why it matters:_ Malicious installers can give attackers long‑term control over compromised machines.
+_Suggested action:_ Verify installer integrity and remove affected software from endpoints.
+[Source](https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/)
 
-🟠 **[Security / High] WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread**
-WhatsApp urges iPhone users to update iOS after a vulnerability in older iOS versions was exploited by website‑based malware.
-_Why it matters:_ Unpatched iOS devices are vulnerable to malware that can compromise WhatsApp and other apps.
-_Suggested action:_ Update iOS to the latest version immediately.
-[Source](https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html)
+🟠 **[Vendor / High] Osaic Wealth data breach impacts personal info of 3.3 million people**
+Osaic Wealth disclosed a security breach that exposed sensitive personal information of approximately 3.3 million customers.
+_Why it matters:_ Exposure of personal data can lead to identity theft and fraud.
+_Suggested action:_ Notify affected individuals and monitor for suspicious activity.
+[Source](https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/)
 
-🟡 **[Security / Medium] UK probes suspected AI-powered cyberattack on pensions department**
-The UK Department for Work and Pensions was compromised in a suspected cyberattack that likely leveraged artificial intelligence tools.
-_Why it matters:_ A breach of a critical public service could disrupt pension operations and data integrity.
-_Suggested action:_ Review and strengthen AI‑related defenses in government systems.
-[Source](https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/)
+🟠 **[Security / High] New TZRat Android malware silently livestreams victims’ screens**
+The newly discovered Android RAT TZRat can livestream a device’s screen without prompting the user or showing a status‑bar indicator.
+_Why it matters:_ Stealthy screen capture can leak sensitive visual information.
+_Suggested action:_ Deploy mobile security solutions to detect and block TZRat.
+[Source](https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/)
 
-🟡 **[Vendor / Medium] Anthropic cryptography disclosure draws backlash after RSA panic**
-Anthropic faced criticism after its AI‑assisted cryptography research sparked widespread speculation that a frontier AI model had cracked RSA‑2048.
-_Why it matters:_ Miscommunication can cause unnecessary alarm and erode trust in security research.
-_Suggested action:_ Provide clear, factual communication about the research outcomes.
-[Source](https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/)
+🟠 **[Security / High] AI pentest tool used to breach ISP’s Linux servers, steal customer data**
+Hackers used the CyberStrikeAI penetration‑testing framework to breach an ISP’s Linux systems, query subscriber records, and plant PHP shells.
+_Why it matters:_ Compromise of ISP infrastructure threatens large volumes of customer data.
+_Suggested action:_ Conduct incident response, remove malicious shells, and strengthen server defenses.
+[Source](https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/)
 
-🔵 **[Vendor / Information] Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems**
-Microsoft has been recognized as a Leader in Gartner’s inaugural Magic Quadrant for Integrated Security Operations Center Systems.
-_Why it matters:_ The recognition underscores Microsoft’s strength in integrated security solutions.
-_Suggested action:_ Consider evaluating Microsoft SOC offerings for your organization.
-[Source](https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/)
+🟠 **[Vendor / High] Foxconn confirms security breach after hackers demand $15 million**
+Foxconn confirmed a breach after the WhiteArmor group claimed to have stolen 55 GB of data and demanded a $15 million ransom.
+_Why it matters:_ Data exfiltration from a major manufacturer could expose proprietary and personal information.
+_Suggested action:_ Engage incident response and assess the scope of the stolen data.
+[Source](https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/)
 
-🔵 **[Vendor / Information] Google lets users opt out of AI training on Search activity without disabling Search history**
-Google introduced a privacy setting that lets users stop their Search activity from being used to train AI models while keeping Search history enabled.
-_Why it matters:_ Provides users more control over personal data used in AI training.
-_Suggested action:_ Enable the opt‑out setting if you wish to protect your search data.
-[Source](https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/)
+🟡 **[Security / Medium] Autonomous AI attack targeted Perplexity to steal cloud credentials**
+Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials for Amazon Bedrock.
+_Why it matters:_ Demonstrates emerging AI‑driven threats to cloud environments.
+_Suggested action:_ Review and tighten cloud credential management and monitoring.
+[Source](https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/)
 
 _Advisory only — no automatic changes were made to any system._
