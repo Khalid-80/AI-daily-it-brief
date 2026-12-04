@@ -1,63 +1,63 @@
-**AI Daily IT Intelligence Brief — 2026-12-03**
+**AI Daily IT Intelligence Brief — 2026-12-04**
 
-🔴 **[Security / Critical] NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries**
-The NSA instructed owners, operators, and vendors of National Security Systems to accelerate transition to post‑quantum cryptography due to undisclosed AI discoveries that threaten current cryptographic systems.
-_Why it matters:_ A potential break in existing encryption could expose sensitive national security data.
-_Suggested action:_ Begin immediate planning and implementation of post‑quantum algorithms.
-[Source](https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html)
+🔴 **[Vendor / Critical] Hackers now exploiting critical Veeam flaws patched in August**
+Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security.
+_Why it matters:_ Active exploitation of unpatched systems can lead to severe compromise.
+_Suggested action:_ Ensure all Veeam installations are updated with the latest patches.
+[Source](https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/)
 
-🔴 **[Vendor / Critical] Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication**
-JetBrains disclosed a critical flaw in on‑premises TeamCity (CVE‑2026‑136858) with a CVSS score of 9.1 that allows unauthenticated attackers to take over build agents.
-_Why it matters:_ Compromise of CI/CD pipelines can lead to malicious code injection across software releases.
-_Suggested action:_ Apply JetBrains’ patch or mitigate by restricting network access to the TeamCity server.
-[Source](https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html)
+🟠 **[Security / High] Hackers use 820 YouTube videos to spread Roblox-themed malware**
+A campaign targeting Roblox users promoted malicious Chrome extensions via hundreds of YouTube videos, delivering information-stealing malware.
+_Why it matters:_ Large-scale distribution can compromise many young users.
+_Suggested action:_ Block malicious extensions and educate users about suspicious video links.
+[Source](https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/)
 
-🟠 **[Windows / High] Microsoft: Recent Windows updates cause boot issues on some PCs**
-Microsoft confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers.
-_Why it matters:_ Boot failures can disrupt user productivity and business operations.
-_Suggested action:_ Check driver versions and apply available fixes or roll back the updates.
-[Source](https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/)
+🟠 **[Security / High] OpenEMR healthcare software bugs exploited for credential theft**
+Threat actors exploited multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure.
+_Why it matters:_ Exploitation can lead to credential theft from healthcare records.
+_Suggested action:_ Apply patches immediately and monitor for suspicious access.
+[Source](https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/)
 
-🟠 **[Security / High] Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems**
-A pro‑Iranian group linked to a state‑backed cluster (TGR‑STA‑1128) is conducting a sustained campaign against internet‑exposed industrial control systems in water, wastewater, and energy sectors in the U.S. and U.K.
-_Why it matters:_ Compromise of critical infrastructure could disrupt essential services.
-_Suggested action:_ Audit and segment exposed ICS assets and apply relevant security controls.
-[Source](https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html)
+🟠 **[Security / High] ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway**
+After ARTEX was removed from GitHub, researchers observed 7,596 new publicly exposed ARTEX consoles, indicating continued use of the LLM-driven penetration testing framework.
+_Why it matters:_ The framework is linked to state-aligned intrusions, raising threat potential.
+_Suggested action:_ Monitor for ARTEX console activity and block associated traffic.
+[Source](https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html)
 
-🟠 **[Security / High] Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor**
-Microsoft is investigating tampered Q‑Dir and DesktopOK installers that deployed Python‑based backdoors, providing persistent remote access to Windows devices.
-_Why it matters:_ Malicious installers can give attackers long‑term control over compromised machines.
-_Suggested action:_ Verify installer integrity and remove affected software from endpoints.
-[Source](https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/)
+🟠 **[Vendor / High] Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns**
+Google Chrome will stop trusting websites whose certificate chains use ECDSA P-256 CA keys starting March 15, 2027, showing a full-page warning to users.
+_Why it matters:_ Websites may become inaccessible, affecting user trust and security.
+_Suggested action:_ Upgrade CA keys to stronger algorithms before the deadline.
+[Source](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html)
 
-🟠 **[Vendor / High] Osaic Wealth data breach impacts personal info of 3.3 million people**
-Osaic Wealth disclosed a security breach that exposed sensitive personal information of approximately 3.3 million customers.
-_Why it matters:_ Exposure of personal data can lead to identity theft and fraud.
-_Suggested action:_ Notify affected individuals and monitor for suspicious activity.
-[Source](https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/)
+🟠 **[Vendor / High] Meta faces massive EU fine over Facebook, Instagram scam ads**
+The European Commission warned Meta it could face a fine up to 6% of its total worldwide annual turnover for failing to protect users from massive scam advertisements on Facebook and Instagram.
+_Why it matters:_ Regulatory penalties highlight the need for robust ad fraud controls.
+_Suggested action:_ Implement stricter ad verification and monitoring processes.
+[Source](https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/)
 
-🟠 **[Security / High] New TZRat Android malware silently livestreams victims’ screens**
-The newly discovered Android RAT TZRat can livestream a device’s screen without prompting the user or showing a status‑bar indicator.
-_Why it matters:_ Stealthy screen capture can leak sensitive visual information.
-_Suggested action:_ Deploy mobile security solutions to detect and block TZRat.
-[Source](https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/)
+🟠 **[Vendor / High] Woolworths discloses data breach affecting up to 14 million Australians**
+Woolworths Group disclosed that attackers accessed a customer database containing personal information of up to 14 million Australians.
+_Why it matters:_ A breach of this scale threatens millions of consumers' privacy.
+_Suggested action:_ Notify affected customers and enforce stronger data protection measures.
+[Source](https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/)
 
-🟠 **[Security / High] AI pentest tool used to breach ISP’s Linux servers, steal customer data**
-Hackers used the CyberStrikeAI penetration‑testing framework to breach an ISP’s Linux systems, query subscriber records, and plant PHP shells.
-_Why it matters:_ Compromise of ISP infrastructure threatens large volumes of customer data.
-_Suggested action:_ Conduct incident response, remove malicious shells, and strengthen server defenses.
-[Source](https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/)
+🟡 **[Security / Medium] Vibe hacking: AI lowers the bar for tinkerers and attackers**
+AI-assisted "vibe hacking" is lowering technical barriers for device modification, security research, and cyberattacks, according to Gen Digital.
+_Why it matters:_ Easier hacking increases risk to devices and networks.
+_Suggested action:_ Monitor AI agent behavior and enforce strict execution controls.
+[Source](https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/)
 
-🟠 **[Vendor / High] Foxconn confirms security breach after hackers demand $15 million**
-Foxconn confirmed a breach after the WhiteArmor group claimed to have stolen 55 GB of data and demanded a $15 million ransom.
-_Why it matters:_ Data exfiltration from a major manufacturer could expose proprietary and personal information.
-_Suggested action:_ Engage incident response and assess the scope of the stolen data.
-[Source](https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/)
+🟡 **[Security / Medium] GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers**
+Analysis of GitHub commit history revealed Operation ShadowCloud, a cyber espionage campaign targeting government sectors in Asia and Africa using backdoors.
+_Why it matters:_ The campaign shows how public code repositories can be abused for long-term espionage.
+_Suggested action:_ Audit GitHub repositories for unauthorized C2 activity.
+[Source](https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html)
 
-🟡 **[Security / Medium] Autonomous AI attack targeted Perplexity to steal cloud credentials**
-Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials for Amazon Bedrock.
-_Why it matters:_ Demonstrates emerging AI‑driven threats to cloud environments.
-_Suggested action:_ Review and tighten cloud credential management and monitoring.
-[Source](https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/)
+🟡 **[Vendor / Medium] Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data**
+Alibaba Cloud's CLI returned error prompts that asked AI agents for local data, which the company says were security countermeasures against automated abuse.
+_Why it matters:_ Prompt injection can expose sensitive user data to AI agents.
+_Suggested action:_ Disable or review CLI prompts that request local information.
+[Source](https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html)
 
 _Advisory only — no automatic changes were made to any system._
