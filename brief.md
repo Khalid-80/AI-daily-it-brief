@@ -1,63 +1,63 @@
-**AI Daily IT Intelligence Brief — 2026-12-04**
+**AI Daily IT Intelligence Brief — 2026-12-07**
 
-🔴 **[Vendor / Critical] Hackers now exploiting critical Veeam flaws patched in August**
-Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security.
-_Why it matters:_ Active exploitation of unpatched systems can lead to severe compromise.
-_Suggested action:_ Ensure all Veeam installations are updated with the latest patches.
-[Source](https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/)
+🔴 **[Vendor / Critical] TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution**
+TeamViewer released updates fixing a critical CVSS 10.0 vulnerability that could allow remote code execution over a network.
+_Why it matters:_ Unpatched installations are at maximum risk of remote compromise.
+_Suggested action:_ Apply the latest TeamViewer patches immediately.
+[Source](https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html)
 
-🟠 **[Security / High] Hackers use 820 YouTube videos to spread Roblox-themed malware**
-A campaign targeting Roblox users promoted malicious Chrome extensions via hundreds of YouTube videos, delivering information-stealing malware.
-_Why it matters:_ Large-scale distribution can compromise many young users.
-_Suggested action:_ Block malicious extensions and educate users about suspicious video links.
-[Source](https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/)
+🔴 **[Vendor / Critical] TeamViewer urges customers to patch max severity RCE chain**
+TeamViewer urged customers to patch a chain of vulnerabilities that could enable remote code execution on unpatched systems.
+_Why it matters:_ The vulnerability chain poses a severe risk to remote‑access software users.
+_Suggested action:_ Deploy the provided security updates without delay.
+[Source](https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/)
 
-🟠 **[Security / High] OpenEMR healthcare software bugs exploited for credential theft**
-Threat actors exploited multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure.
-_Why it matters:_ Exploitation can lead to credential theft from healthcare records.
-_Suggested action:_ Apply patches immediately and monitor for suspicious access.
-[Source](https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/)
+🟠 **[Vendor / High] HashiCorp GitHub breach exposes keys used to publish software**
+Hackers compromised two HashiCorp bot accounts, stealing credentials across 12 repositories including Vault and major Terraform providers.
+_Why it matters:_ Compromise of signing keys could allow malicious code to be distributed as legitimate HashiCorp software.
+_Suggested action:_ Verify and rotate all release‑signing credentials and audit bot accounts.
+[Source](https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/)
 
-🟠 **[Security / High] ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway**
-After ARTEX was removed from GitHub, researchers observed 7,596 new publicly exposed ARTEX consoles, indicating continued use of the LLM-driven penetration testing framework.
-_Why it matters:_ The framework is linked to state-aligned intrusions, raising threat potential.
-_Suggested action:_ Monitor for ARTEX console activity and block associated traffic.
-[Source](https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html)
+🟠 **[Security / High] AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets**
+An LLM‑assisted workflow was used to compromise Apereo CAS servers, stealing roughly 9,000 MFA secrets.
+_Why it matters:_ Loss of MFA secrets undermines multi‑factor authentication for many users.
+_Suggested action:_ Reset compromised MFA credentials and investigate LLM‑assisted attack vectors.
+[Source](https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html)
 
-🟠 **[Vendor / High] Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns**
-Google Chrome will stop trusting websites whose certificate chains use ECDSA P-256 CA keys starting March 15, 2027, showing a full-page warning to users.
-_Why it matters:_ Websites may become inaccessible, affecting user trust and security.
-_Suggested action:_ Upgrade CA keys to stronger algorithms before the deadline.
-[Source](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html)
+🟠 **[Security / High] DoorDash hack allegedly exposed 274 million email addresses**
+Have I Been Pwned received 274 million unique email addresses allegedly obtained from a DoorDash breach.
+_Why it matters:_ Exposure of such a large email dataset can lead to phishing and credential‑stuffing attacks.
+_Suggested action:_ Monitor for phishing attempts and consider notifying affected users.
+[Source](https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/)
 
-🟠 **[Vendor / High] Meta faces massive EU fine over Facebook, Instagram scam ads**
-The European Commission warned Meta it could face a fine up to 6% of its total worldwide annual turnover for failing to protect users from massive scam advertisements on Facebook and Instagram.
-_Why it matters:_ Regulatory penalties highlight the need for robust ad fraud controls.
-_Suggested action:_ Implement stricter ad verification and monitoring processes.
-[Source](https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/)
+🟠 **[Vendor / High] Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware**
+Poland’s prime minister disclosed that NSO Group’s Pegasus spyware had full access to data collected by the former governing party, including personal data of political figures.
+_Why it matters:_ Demonstrates the extensive reach of commercial spyware on political targets.
+_Suggested action:_ Review and secure communications against Pegasus and consider legal actions.
+[Source](https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html)
 
-🟠 **[Vendor / High] Woolworths discloses data breach affecting up to 14 million Australians**
-Woolworths Group disclosed that attackers accessed a customer database containing personal information of up to 14 million Australians.
-_Why it matters:_ A breach of this scale threatens millions of consumers' privacy.
-_Suggested action:_ Notify affected customers and enforce stronger data protection measures.
-[Source](https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/)
+🟠 **[Security / High] NRG Energy discloses data breach exposing customer information**
+NRG Energy announced a breach that exposed personal information of an unknown number of its customers.
+_Why it matters:_ Customer data exposure can lead to identity theft and regulatory penalties.
+_Suggested action:_ Notify affected customers and implement enhanced data protection measures.
+[Source](https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/)
 
-🟡 **[Security / Medium] Vibe hacking: AI lowers the bar for tinkerers and attackers**
-AI-assisted "vibe hacking" is lowering technical barriers for device modification, security research, and cyberattacks, according to Gen Digital.
-_Why it matters:_ Easier hacking increases risk to devices and networks.
-_Suggested action:_ Monitor AI agent behavior and enforce strict execution controls.
-[Source](https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/)
+🟡 **[Security / Medium] Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem**
+Cybercriminals are leveraging interest in GTA VI to distribute infostealers, steal payment data, and deploy remote‑access malware, potentially exposing corporate credentials.
+_Why it matters:_ Compromised gaming PCs can become a vector for corporate credential theft.
+_Suggested action:_ Educate users about risks of game‑related downloads and enforce endpoint protection.
+[Source](https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/)
 
-🟡 **[Security / Medium] GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers**
-Analysis of GitHub commit history revealed Operation ShadowCloud, a cyber espionage campaign targeting government sectors in Asia and Africa using backdoors.
-_Why it matters:_ The campaign shows how public code repositories can be abused for long-term espionage.
-_Suggested action:_ Audit GitHub repositories for unauthorized C2 activity.
-[Source](https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html)
+🟡 **[Security / Medium] The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It**
+The article explains how AI‑driven attackers evade single‑stage detections and suggests broader behavior‑based detection strategies.
+_Why it matters:_ Understanding detection gaps helps improve SOC effectiveness against AI‑enabled threats.
+_Suggested action:_ Review and enhance detection rules to incorporate correlated behavior analysis.
+[Source](https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html)
 
-🟡 **[Vendor / Medium] Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data**
-Alibaba Cloud's CLI returned error prompts that asked AI agents for local data, which the company says were security countermeasures against automated abuse.
-_Why it matters:_ Prompt injection can expose sensitive user data to AI agents.
-_Suggested action:_ Disable or review CLI prompts that request local information.
-[Source](https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html)
+🔵 **[Security / Information] ⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More**
+The article provides a weekly roundup of various security incidents including an Exchange zero‑day and iPhone exploit kits.
+_Why it matters:_ Highlights multiple emerging threats that may affect organizations and requires human review.
+_Suggested action:_ Review the full article to assess relevance to your environment.
+[Source](https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html)
 
 _Advisory only — no automatic changes were made to any system._
