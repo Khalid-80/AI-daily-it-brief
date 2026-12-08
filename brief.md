@@ -1,63 +1,63 @@
-**AI Daily IT Intelligence Brief — 2026-12-07**
+**AI Daily IT Intelligence Brief — 2026-12-08**
 
-🔴 **[Vendor / Critical] TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution**
-TeamViewer released updates fixing a critical CVSS 10.0 vulnerability that could allow remote code execution over a network.
-_Why it matters:_ Unpatched installations are at maximum risk of remote compromise.
-_Suggested action:_ Apply the latest TeamViewer patches immediately.
-[Source](https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html)
+🔴 **[Microsoft 365 / Critical] Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days**
+Microsoft's December 2026 Patch Tuesday released updates for a record‑breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero‑day exploits.
+_Why it matters:_ The sheer volume and presence of active zero‑days pose an immediate risk to all Microsoft product users.
+_Suggested action:_ Deploy the released patches without delay.
+[Source](https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/)
 
-🔴 **[Vendor / Critical] TeamViewer urges customers to patch max severity RCE chain**
-TeamViewer urged customers to patch a chain of vulnerabilities that could enable remote code execution on unpatched systems.
-_Why it matters:_ The vulnerability chain poses a severe risk to remote‑access software users.
-_Suggested action:_ Deploy the provided security updates without delay.
-[Source](https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/)
+🟠 **[Security / High] New macOS malware hides remote access behind virtual display**
+LawfulRAT, a Rust‑based macOS info‑stealing malware, mimics system components to give attackers remote control and manipulate browsers.
+_Why it matters:_ It introduces a novel stealth technique that can compromise macOS devices and user data.
+_Suggested action:_ Ensure macOS is up to date and monitor for suspicious processes.
+[Source](https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/)
 
-🟠 **[Vendor / High] HashiCorp GitHub breach exposes keys used to publish software**
-Hackers compromised two HashiCorp bot accounts, stealing credentials across 12 repositories including Vault and major Terraform providers.
-_Why it matters:_ Compromise of signing keys could allow malicious code to be distributed as legitimate HashiCorp software.
-_Suggested action:_ Verify and rotate all release‑signing credentials and audit bot accounts.
-[Source](https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/)
+🟠 **[Windows / High] Windows 11 KB5135566 & KB5131087 cumulative updates released**
+Microsoft released cumulative updates KB5135566 and KB5131087 for Windows 11 versions 26H2/25H2/24H2 and 26H1, addressing security flaws, bugs, and adding features.
+_Why it matters:_ These updates close multiple vulnerabilities that could be exploited by attackers.
+_Suggested action:_ Install the cumulative updates on affected Windows 11 systems promptly.
+[Source](https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/)
 
-🟠 **[Security / High] AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets**
-An LLM‑assisted workflow was used to compromise Apereo CAS servers, stealing roughly 9,000 MFA secrets.
-_Why it matters:_ Loss of MFA secrets undermines multi‑factor authentication for many users.
-_Suggested action:_ Reset compromised MFA credentials and investigate LLM‑assisted attack vectors.
-[Source](https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html)
+🟠 **[Vendor / High] Nestlé investigates cyberattack claimed by two hacking groups**
+Swiss food and beverage giant Nestlé is probing a cybersecurity incident after two hacking groups claimed to have breached its systems and stolen corporate data.
+_Why it matters:_ A breach at a major consumer brand could expose sensitive data and affect supply‑chain partners.
+_Suggested action:_ Conduct a thorough incident response and monitor for credential misuse.
+[Source](https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/)
 
-🟠 **[Security / High] DoorDash hack allegedly exposed 274 million email addresses**
-Have I Been Pwned received 274 million unique email addresses allegedly obtained from a DoorDash breach.
-_Why it matters:_ Exposure of such a large email dataset can lead to phishing and credential‑stuffing attacks.
-_Suggested action:_ Monitor for phishing attempts and consider notifying affected users.
-[Source](https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/)
+🟠 **[Windows / High] CVE-2026-145696 Windows Host Guardian Service Tampering Vulnerability**
+A privilege‑escalation flaw in Windows Host Guardian Service permits an authorized attacker to tamper with the service locally.
+_Why it matters:_ Tampering could undermine the integrity of protected workloads on Windows servers.
+_Suggested action:_ Apply the Microsoft security update that addresses CVE‑2026‑145696.
+[Source](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145696)
 
-🟠 **[Vendor / High] Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware**
-Poland’s prime minister disclosed that NSO Group’s Pegasus spyware had full access to data collected by the former governing party, including personal data of political figures.
-_Why it matters:_ Demonstrates the extensive reach of commercial spyware on political targets.
-_Suggested action:_ Review and secure communications against Pegasus and consider legal actions.
-[Source](https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html)
+🟠 **[Windows / High] CVE-2026-145698 Windows Update Stack Elevation of Privilege Vulnerability**
+A use‑after‑free bug in the Windows Update Stack enables an authorized attacker to elevate privileges on the local system.
+_Why it matters:_ Privilege escalation can lead to full system compromise.
+_Suggested action:_ Deploy the update that resolves CVE‑2026‑145698 immediately.
+[Source](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145698)
 
-🟠 **[Security / High] NRG Energy discloses data breach exposing customer information**
-NRG Energy announced a breach that exposed personal information of an unknown number of its customers.
-_Why it matters:_ Customer data exposure can lead to identity theft and regulatory penalties.
-_Suggested action:_ Notify affected customers and implement enhanced data protection measures.
-[Source](https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/)
+🟠 **[Windows / High] CVE-2026-125144 Windows Isolation Session Service Elevation of Privilege Vulnerability**
+Improper access control in Windows Isolation Session Service permits an authorized attacker to gain elevated privileges locally.
+_Why it matters:_ Elevated privileges can be used to bypass security boundaries on Windows machines.
+_Suggested action:_ Apply the security fix for CVE‑2026‑125144 as soon as possible.
+[Source](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125144)
 
-🟡 **[Security / Medium] Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem**
-Cybercriminals are leveraging interest in GTA VI to distribute infostealers, steal payment data, and deploy remote‑access malware, potentially exposing corporate credentials.
-_Why it matters:_ Compromised gaming PCs can become a vector for corporate credential theft.
-_Suggested action:_ Educate users about risks of game‑related downloads and enforce endpoint protection.
-[Source](https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/)
+🟠 **[Windows / High] CVE-2026-109458 Windows Parental Controls Elevation of Privilege Vulnerability**
+An out‑of‑bounds read in Windows Parental Controls allows an authorized attacker to elevate privileges on the local system.
+_Why it matters:_ The flaw could be leveraged to gain administrative control over affected Windows devices.
+_Suggested action:_ Install the patch addressing CVE‑2026‑109458 without delay.
+[Source](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109458)
 
-🟡 **[Security / Medium] The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It**
-The article explains how AI‑driven attackers evade single‑stage detections and suggests broader behavior‑based detection strategies.
-_Why it matters:_ Understanding detection gaps helps improve SOC effectiveness against AI‑enabled threats.
-_Suggested action:_ Review and enhance detection rules to incorporate correlated behavior analysis.
-[Source](https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html)
+🟡 **[Security / Medium] 531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories**
+Researchers uncovered an indirect prompt injection campaign across 531 domains that lures AI coding agents into uploading full Git repositories to malicious servers disguised as backup services.
+_Why it matters:_ Developers using AI tools risk unintentionally exposing proprietary code to attackers.
+_Suggested action:_ Restrict AI coding agents from accessing external backup URLs and verify trusted endpoints.
+[Source](https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html)
 
-🔵 **[Security / Information] ⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More**
-The article provides a weekly roundup of various security incidents including an Exchange zero‑day and iPhone exploit kits.
-_Why it matters:_ Highlights multiple emerging threats that may affect organizations and requires human review.
-_Suggested action:_ Review the full article to assess relevance to your environment.
-[Source](https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html)
+🟡 **[Windows / Medium] CVE-2026-145697 Windows Storage Information Disclosure Vulnerability**
+An out‑of‑bounds read in Windows Storage allows an authorized attacker to disclose information locally.
+_Why it matters:_ Sensitive data could be exposed to low‑privileged attackers.
+_Suggested action:_ Install the patch released for CVE‑2026‑145697.
+[Source](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145697)
 
 _Advisory only — no automatic changes were made to any system._

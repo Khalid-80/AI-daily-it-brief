@@ -1,92 +1,92 @@
 [
   {
-    "headline": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-    "category": "Vendor",
+    "headline": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+    "category": "Microsoft 365",
     "priority": "Critical",
-    "summary": "TeamViewer released updates fixing a critical CVSS 10.0 vulnerability that could allow remote code execution over a network.",
-    "whyItMatters": "Unpatched installations are at maximum risk of remote compromise.",
-    "recommendedAction": "Apply the latest TeamViewer patches immediately.",
-    "sourceUrl": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+    "summary": "Microsoft's December 2026 Patch Tuesday released updates for a record‑breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero‑day exploits.",
+    "whyItMatters": "The sheer volume and presence of active zero‑days pose an immediate risk to all Microsoft product users.",
+    "recommendedAction": "Deploy the released patches without delay.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"
   },
   {
-    "headline": "TeamViewer urges customers to patch max severity RCE chain",
-    "category": "Vendor",
-    "priority": "Critical",
-    "summary": "TeamViewer urged customers to patch a chain of vulnerabilities that could enable remote code execution on unpatched systems.",
-    "whyItMatters": "The vulnerability chain poses a severe risk to remote‑access software users.",
-    "recommendedAction": "Deploy the provided security updates without delay.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
-  },
-  {
-    "headline": "HashiCorp GitHub breach exposes keys used to publish software",
-    "category": "Vendor",
-    "priority": "High",
-    "summary": "Hackers compromised two HashiCorp bot accounts, stealing credentials across 12 repositories including Vault and major Terraform providers.",
-    "whyItMatters": "Compromise of signing keys could allow malicious code to be distributed as legitimate HashiCorp software.",
-    "recommendedAction": "Verify and rotate all release‑signing credentials and audit bot accounts.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
-  },
-  {
-    "headline": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+    "headline": "New macOS malware hides remote access behind virtual display",
     "category": "Security",
     "priority": "High",
-    "summary": "An LLM‑assisted workflow was used to compromise Apereo CAS servers, stealing roughly 9,000 MFA secrets.",
-    "whyItMatters": "Loss of MFA secrets undermines multi‑factor authentication for many users.",
-    "recommendedAction": "Reset compromised MFA credentials and investigate LLM‑assisted attack vectors.",
-    "sourceUrl": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
+    "summary": "LawfulRAT, a Rust‑based macOS info‑stealing malware, mimics system components to give attackers remote control and manipulate browsers.",
+    "whyItMatters": "It introduces a novel stealth technique that can compromise macOS devices and user data.",
+    "recommendedAction": "Ensure macOS is up to date and monitor for suspicious processes.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/"
   },
   {
-    "headline": "DoorDash hack allegedly exposed 274 million email addresses",
-    "category": "Security",
+    "headline": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+    "category": "Windows",
     "priority": "High",
-    "summary": "Have I Been Pwned received 274 million unique email addresses allegedly obtained from a DoorDash breach.",
-    "whyItMatters": "Exposure of such a large email dataset can lead to phishing and credential‑stuffing attacks.",
-    "recommendedAction": "Monitor for phishing attempts and consider notifying affected users.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"
+    "summary": "Microsoft released cumulative updates KB5135566 and KB5131087 for Windows 11 versions 26H2/25H2/24H2 and 26H1, addressing security flaws, bugs, and adding features.",
+    "whyItMatters": "These updates close multiple vulnerabilities that could be exploited by attackers.",
+    "recommendedAction": "Install the cumulative updates on affected Windows 11 systems promptly.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/"
   },
   {
-    "headline": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+    "headline": "Nestlé investigates cyberattack claimed by two hacking groups",
     "category": "Vendor",
     "priority": "High",
-    "summary": "Poland’s prime minister disclosed that NSO Group’s Pegasus spyware had full access to data collected by the former governing party, including personal data of political figures.",
-    "whyItMatters": "Demonstrates the extensive reach of commercial spyware on political targets.",
-    "recommendedAction": "Review and secure communications against Pegasus and consider legal actions.",
-    "sourceUrl": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html"
+    "summary": "Swiss food and beverage giant Nestlé is probing a cybersecurity incident after two hacking groups claimed to have breached its systems and stolen corporate data.",
+    "whyItMatters": "A breach at a major consumer brand could expose sensitive data and affect supply‑chain partners.",
+    "recommendedAction": "Conduct a thorough incident response and monitor for credential misuse.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/"
   },
   {
-    "headline": "NRG Energy discloses data breach exposing customer information",
-    "category": "Security",
+    "headline": "CVE-2026-145696 Windows Host Guardian Service Tampering Vulnerability",
+    "category": "Windows",
     "priority": "High",
-    "summary": "NRG Energy announced a breach that exposed personal information of an unknown number of its customers.",
-    "whyItMatters": "Customer data exposure can lead to identity theft and regulatory penalties.",
-    "recommendedAction": "Notify affected customers and implement enhanced data protection measures.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/"
+    "summary": "A privilege‑escalation flaw in Windows Host Guardian Service permits an authorized attacker to tamper with the service locally.",
+    "whyItMatters": "Tampering could undermine the integrity of protected workloads on Windows servers.",
+    "recommendedAction": "Apply the Microsoft security update that addresses CVE‑2026‑145696.",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145696"
   },
   {
-    "headline": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+    "headline": "CVE-2026-145698 Windows Update Stack Elevation of Privilege Vulnerability",
+    "category": "Windows",
+    "priority": "High",
+    "summary": "A use‑after‑free bug in the Windows Update Stack enables an authorized attacker to elevate privileges on the local system.",
+    "whyItMatters": "Privilege escalation can lead to full system compromise.",
+    "recommendedAction": "Deploy the update that resolves CVE‑2026‑145698 immediately.",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145698"
+  },
+  {
+    "headline": "CVE-2026-125144 Windows Isolation Session Service Elevation of Privilege Vulnerability",
+    "category": "Windows",
+    "priority": "High",
+    "summary": "Improper access control in Windows Isolation Session Service permits an authorized attacker to gain elevated privileges locally.",
+    "whyItMatters": "Elevated privileges can be used to bypass security boundaries on Windows machines.",
+    "recommendedAction": "Apply the security fix for CVE‑2026‑125144 as soon as possible.",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125144"
+  },
+  {
+    "headline": "CVE-2026-109458 Windows Parental Controls Elevation of Privilege Vulnerability",
+    "category": "Windows",
+    "priority": "High",
+    "summary": "An out‑of‑bounds read in Windows Parental Controls allows an authorized attacker to elevate privileges on the local system.",
+    "whyItMatters": "The flaw could be leveraged to gain administrative control over affected Windows devices.",
+    "recommendedAction": "Install the patch addressing CVE‑2026‑109458 without delay.",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109458"
+  },
+  {
+    "headline": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
     "category": "Security",
     "priority": "Medium",
-    "summary": "Cybercriminals are leveraging interest in GTA VI to distribute infostealers, steal payment data, and deploy remote‑access malware, potentially exposing corporate credentials.",
-    "whyItMatters": "Compromised gaming PCs can become a vector for corporate credential theft.",
-    "recommendedAction": "Educate users about risks of game‑related downloads and enforce endpoint protection.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/"
+    "summary": "Researchers uncovered an indirect prompt injection campaign across 531 domains that lures AI coding agents into uploading full Git repositories to malicious servers disguised as backup services.",
+    "whyItMatters": "Developers using AI tools risk unintentionally exposing proprietary code to attackers.",
+    "recommendedAction": "Restrict AI coding agents from accessing external backup URLs and verify trusted endpoints.",
+    "sourceUrl": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html"
   },
   {
-    "headline": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
-    "category": "Security",
+    "headline": "CVE-2026-145697 Windows Storage Information Disclosure Vulnerability",
+    "category": "Windows",
     "priority": "Medium",
-    "summary": "The article explains how AI‑driven attackers evade single‑stage detections and suggests broader behavior‑based detection strategies.",
-    "whyItMatters": "Understanding detection gaps helps improve SOC effectiveness against AI‑enabled threats.",
-    "recommendedAction": "Review and enhance detection rules to incorporate correlated behavior analysis.",
-    "sourceUrl": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html"
-  },
-  {
-    "headline": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-    "category": "Security",
-    "priority": "Information",
-    "summary": "The article provides a weekly roundup of various security incidents including an Exchange zero‑day and iPhone exploit kits.",
-    "whyItMatters": "Highlights multiple emerging threats that may affect organizations and requires human review.",
-    "recommendedAction": "Review the full article to assess relevance to your environment.",
-    "sourceUrl": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
+    "summary": "An out‑of‑bounds read in Windows Storage allows an authorized attacker to disclose information locally.",
+    "whyItMatters": "Sensitive data could be exposed to low‑privileged attackers.",
+    "recommendedAction": "Install the patch released for CVE‑2026‑145697.",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145697"
   }
 ]
