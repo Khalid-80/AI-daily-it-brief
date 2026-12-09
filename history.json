@@ -1,42 +1,42 @@
 [
   {
-    "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-    "published_date": "2026-12-08"
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+    "published_date": "2026-12-09"
   },
   {
-    "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-    "published_date": "2026-12-08"
+    "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+    "published_date": "2026-12-09"
   },
   {
-    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-    "published_date": "2026-12-08"
+    "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+    "published_date": "2026-12-09"
   },
   {
-    "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-    "published_date": "2026-12-08"
+    "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+    "published_date": "2026-12-09"
   },
   {
-    "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
-    "published_date": "2026-12-08"
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145696",
+    "published_date": "2026-12-09"
   },
   {
-    "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-    "published_date": "2026-12-08"
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145698",
+    "published_date": "2026-12-09"
   },
   {
-    "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
-    "published_date": "2026-12-08"
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125144",
+    "published_date": "2026-12-09"
   },
   {
-    "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
-    "published_date": "2026-12-08"
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109458",
+    "published_date": "2026-12-09"
   },
   {
-    "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-    "published_date": "2026-12-08"
+    "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+    "published_date": "2026-12-09"
   },
   {
-    "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-    "published_date": "2026-12-08"
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145697",
+    "published_date": "2026-12-09"
   }
 ]
