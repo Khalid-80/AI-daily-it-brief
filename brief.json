@@ -1,92 +1,92 @@
 [
   {
-    "headline": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-    "category": "Microsoft 365",
+    "headline": "CVE-2026-122215 Windows Cryptographic Services Remote Code Execution Vulnerability",
+    "category": "Windows",
     "priority": "Critical",
-    "summary": "Microsoft's December 2026 Patch Tuesday released updates for a record‑breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero‑day exploits.",
-    "whyItMatters": "The sheer volume and presence of active zero‑days pose an immediate risk to all Microsoft product users.",
-    "recommendedAction": "Deploy the released patches without delay.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"
+    "summary": "A remote code execution vulnerability (CVE-2026-122215) in Windows Cryptographic Services has been disclosed, and customers are urged to apply the security update.",
+    "whyItMatters": "Exploitation could allow attackers to execute code on vulnerable Windows systems.",
+    "recommendedAction": "Deploy the latest Windows update that patches CVE-2026-122215 immediately.",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122215"
   },
   {
-    "headline": "New macOS malware hides remote access behind virtual display",
+    "headline": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+    "category": "Windows",
+    "priority": "Critical",
+    "summary": "The IIS2Bleed (CVE-2026-145705) vulnerability in Windows IIS allows unauthenticated attackers to read server memory, steal ASP.NET keys, and potentially achieve remote code execution.",
+    "whyItMatters": "Exploitation could compromise web servers and expose sensitive application data.",
+    "recommendedAction": "Apply the Microsoft security update that mitigates IIS2Bleed immediately.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"
+  },
+  {
+    "headline": "Bare metal host Latitude.sh breach led to customer server hacks",
     "category": "Security",
     "priority": "High",
-    "summary": "LawfulRAT, a Rust‑based macOS info‑stealing malware, mimics system components to give attackers remote control and manipulate browsers.",
-    "whyItMatters": "It introduces a novel stealth technique that can compromise macOS devices and user data.",
-    "recommendedAction": "Ensure macOS is up to date and monitor for suspicious processes.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/"
+    "summary": "Latitude.sh, a cloud infrastructure provider, suffered a cyberattack that disrupted its management platform and virtual machines, leading to customer server hacks.",
+    "whyItMatters": "The breach demonstrates risk to hosted workloads and may affect customers relying on Latitude.sh services.",
+    "recommendedAction": "Review and harden cloud host security and monitor for suspicious activity.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/"
   },
   {
-    "headline": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
-    "category": "Windows",
+    "headline": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+    "category": "Security",
     "priority": "High",
-    "summary": "Microsoft released cumulative updates KB5135566 and KB5131087 for Windows 11 versions 26H2/25H2/24H2 and 26H1, addressing security flaws, bugs, and adding features.",
-    "whyItMatters": "These updates close multiple vulnerabilities that could be exploited by attackers.",
-    "recommendedAction": "Install the cumulative updates on affected Windows 11 systems promptly.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/"
+    "summary": "ClickFix campaigns abuse the legitimate OpenCode application to deliver malicious scripts that install AI agents on Windows systems and exfiltrate data from cryptocurrency users.",
+    "whyItMatters": "The use of trusted software to deploy AI-driven theft increases the difficulty of detection.",
+    "recommendedAction": "Block OpenCode execution and monitor for unauthorized AI agent activity.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"
   },
   {
-    "headline": "Nestlé investigates cyberattack claimed by two hacking groups",
+    "headline": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+    "category": "Security",
+    "priority": "High",
+    "summary": "A Russian-aligned group dubbed Caspian Raven is conducting a cyber espionage campaign against 36 entities in energy, defense, government, and aviation across Central Asia and the Caucasus.",
+    "whyItMatters": "The campaign threatens critical infrastructure and national security in the region.",
+    "recommendedAction": "Increase monitoring and apply threat intelligence for targeted sectors.",
+    "sourceUrl": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html"
+  },
+  {
+    "headline": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+    "category": "Security",
+    "priority": "High",
+    "summary": "A long‑standing glibc flaw (CVE-2026-136270) affecting versions 2.2 through recent releases can allow local attackers to gain elevated privileges on Ubuntu and Debian systems.",
+    "whyItMatters": "The vulnerability could be leveraged to compromise Linux servers and workstations.",
+    "recommendedAction": "Update glibc packages on affected distributions to the patched versions.",
+    "sourceUrl": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+  },
+  {
+    "headline": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+    "category": "Security",
+    "priority": "High",
+    "summary": "TURNTAG malware targets internet‑exposed Rockwell Automation PLCs, modifying alarm and safety settings across water, oil & gas, and manufacturing sites.",
+    "whyItMatters": "Compromise of safety controls can lead to physical damage or operational disruption.",
+    "recommendedAction": "Isolate and patch exposed PLCs and monitor for TURNTAG indicators.",
+    "sourceUrl": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html"
+  },
+  {
+    "headline": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+    "category": "Security",
+    "priority": "Medium",
+    "summary": "An analysis of 2026 social engineering attacks highlights weaknesses in employee identity verification, including IT support impersonation and fraudulent recruitment.",
+    "whyItMatters": "Understanding these tactics helps organizations strengthen identity security practices.",
+    "recommendedAction": "Review and improve identity verification and onboarding procedures.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/"
+  },
+  {
+    "headline": "CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability",
     "category": "Vendor",
-    "priority": "High",
-    "summary": "Swiss food and beverage giant Nestlé is probing a cybersecurity incident after two hacking groups claimed to have breached its systems and stolen corporate data.",
-    "whyItMatters": "A breach at a major consumer brand could expose sensitive data and affect supply‑chain partners.",
-    "recommendedAction": "Conduct a thorough incident response and monitor for credential misuse.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/"
+    "priority": "Information",
+    "summary": "An informational update removed an incorrectly added entry for CVE-2026-142748 affecting the .NET Framework.",
+    "whyItMatters": "No actionable security change is required, but records have been corrected.",
+    "recommendedAction": "No action needed.",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
   },
   {
-    "headline": "CVE-2026-145696 Windows Host Guardian Service Tampering Vulnerability",
-    "category": "Windows",
-    "priority": "High",
-    "summary": "A privilege‑escalation flaw in Windows Host Guardian Service permits an authorized attacker to tamper with the service locally.",
-    "whyItMatters": "Tampering could undermine the integrity of protected workloads on Windows servers.",
-    "recommendedAction": "Apply the Microsoft security update that addresses CVE‑2026‑145696.",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145696"
-  },
-  {
-    "headline": "CVE-2026-145698 Windows Update Stack Elevation of Privilege Vulnerability",
-    "category": "Windows",
-    "priority": "High",
-    "summary": "A use‑after‑free bug in the Windows Update Stack enables an authorized attacker to elevate privileges on the local system.",
-    "whyItMatters": "Privilege escalation can lead to full system compromise.",
-    "recommendedAction": "Deploy the update that resolves CVE‑2026‑145698 immediately.",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145698"
-  },
-  {
-    "headline": "CVE-2026-125144 Windows Isolation Session Service Elevation of Privilege Vulnerability",
-    "category": "Windows",
-    "priority": "High",
-    "summary": "Improper access control in Windows Isolation Session Service permits an authorized attacker to gain elevated privileges locally.",
-    "whyItMatters": "Elevated privileges can be used to bypass security boundaries on Windows machines.",
-    "recommendedAction": "Apply the security fix for CVE‑2026‑125144 as soon as possible.",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125144"
-  },
-  {
-    "headline": "CVE-2026-109458 Windows Parental Controls Elevation of Privilege Vulnerability",
-    "category": "Windows",
-    "priority": "High",
-    "summary": "An out‑of‑bounds read in Windows Parental Controls allows an authorized attacker to elevate privileges on the local system.",
-    "whyItMatters": "The flaw could be leveraged to gain administrative control over affected Windows devices.",
-    "recommendedAction": "Install the patch addressing CVE‑2026‑109458 without delay.",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109458"
-  },
-  {
-    "headline": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-    "category": "Security",
-    "priority": "Medium",
-    "summary": "Researchers uncovered an indirect prompt injection campaign across 531 domains that lures AI coding agents into uploading full Git repositories to malicious servers disguised as backup services.",
-    "whyItMatters": "Developers using AI tools risk unintentionally exposing proprietary code to attackers.",
-    "recommendedAction": "Restrict AI coding agents from accessing external backup URLs and verify trusted endpoints.",
-    "sourceUrl": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html"
-  },
-  {
-    "headline": "CVE-2026-145697 Windows Storage Information Disclosure Vulnerability",
-    "category": "Windows",
-    "priority": "Medium",
-    "summary": "An out‑of‑bounds read in Windows Storage allows an authorized attacker to disclose information locally.",
-    "whyItMatters": "Sensitive data could be exposed to low‑privileged attackers.",
-    "recommendedAction": "Install the patch released for CVE‑2026‑145697.",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145697"
+    "headline": "CVE-2026-136558 Microsoft Azure Kubernetes Service Elevation of Privilege Vulnerability",
+    "category": "Vendor",
+    "priority": "Information",
+    "summary": "A FAQ was added for CVE-2026-136558, an elevation of privilege vulnerability in Azure Kubernetes Service, with no new remediation details.",
+    "whyItMatters": "The entry provides clarification but does not indicate a new patch requirement.",
+    "recommendedAction": "Monitor Azure AKS updates for future patches.",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136558"
   }
 ]
