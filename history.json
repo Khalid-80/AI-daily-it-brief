@@ -1,42 +1,42 @@
 [
   {
-    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-    "published_date": "2026-12-09"
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122215",
+    "published_date": "2026-12-10"
   },
   {
-    "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
-    "published_date": "2026-12-09"
+    "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+    "published_date": "2026-12-10"
   },
   {
-    "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
-    "published_date": "2026-12-09"
+    "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+    "published_date": "2026-12-10"
   },
   {
-    "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-    "published_date": "2026-12-09"
+    "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+    "published_date": "2026-12-10"
   },
   {
-    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145696",
-    "published_date": "2026-12-09"
+    "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+    "published_date": "2026-12-10"
   },
   {
-    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145698",
-    "published_date": "2026-12-09"
+    "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+    "published_date": "2026-12-10"
   },
   {
-    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125144",
-    "published_date": "2026-12-09"
+    "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+    "published_date": "2026-12-10"
   },
   {
-    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109458",
-    "published_date": "2026-12-09"
+    "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+    "published_date": "2026-12-10"
   },
   {
-    "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-    "published_date": "2026-12-09"
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+    "published_date": "2026-12-10"
   },
   {
-    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145697",
-    "published_date": "2026-12-09"
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136558",
+    "published_date": "2026-12-10"
   }
 ]
