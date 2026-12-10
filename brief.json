@@ -1,92 +1,92 @@
 [
   {
-    "headline": "CVE-2026-122215 Windows Cryptographic Services Remote Code Execution Vulnerability",
+    "headline": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+    "category": "Vendor",
+    "priority": "Critical",
+    "summary": "Palo Alto Networks warns that threat actors are actively exploiting a high‑severity vulnerability in its PAN‑OS firewall software.",
+    "whyItMatters": "Active exploitation could allow attackers to compromise firewall integrity and network security.",
+    "recommendedAction": "Apply the vendor’s patch immediately and monitor for exploitation attempts.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/"
+  },
+  {
+    "headline": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
     "category": "Windows",
     "priority": "Critical",
-    "summary": "A remote code execution vulnerability (CVE-2026-122215) in Windows Cryptographic Services has been disclosed, and customers are urged to apply the security update.",
-    "whyItMatters": "Exploitation could allow attackers to execute code on vulnerable Windows systems.",
-    "recommendedAction": "Deploy the latest Windows update that patches CVE-2026-122215 immediately.",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122215"
+    "summary": "Microsoft issued out‑of‑band updates to fix a critical IIS vulnerability that was being exploited in zero‑day attacks.",
+    "whyItMatters": "Unpatched IIS servers are vulnerable to active exploitation that could compromise web services.",
+    "recommendedAction": "Deploy the emergency patch to all IIS servers immediately.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
   },
   {
-    "headline": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-    "category": "Windows",
+    "headline": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+    "category": "Vendor",
     "priority": "Critical",
-    "summary": "The IIS2Bleed (CVE-2026-145705) vulnerability in Windows IIS allows unauthenticated attackers to read server memory, steal ASP.NET keys, and potentially achieve remote code execution.",
-    "whyItMatters": "Exploitation could compromise web servers and expose sensitive application data.",
-    "recommendedAction": "Apply the Microsoft security update that mitigates IIS2Bleed immediately.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"
+    "summary": "A critical authentication bypass in FortiManager and FortiAnalyzer enables unauthenticated code execution and is being actively exploited.",
+    "whyItMatters": "Exploitation could give attackers full control over Fortinet management infrastructure.",
+    "recommendedAction": "Apply Fortinet’s emergency patches and restrict access to management interfaces.",
+    "sourceUrl": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
   },
   {
-    "headline": "Bare metal host Latitude.sh breach led to customer server hacks",
-    "category": "Security",
-    "priority": "High",
-    "summary": "Latitude.sh, a cloud infrastructure provider, suffered a cyberattack that disrupted its management platform and virtual machines, leading to customer server hacks.",
-    "whyItMatters": "The breach demonstrates risk to hosted workloads and may affect customers relying on Latitude.sh services.",
-    "recommendedAction": "Review and harden cloud host security and monitor for suspicious activity.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/"
-  },
-  {
-    "headline": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
-    "category": "Security",
-    "priority": "High",
-    "summary": "ClickFix campaigns abuse the legitimate OpenCode application to deliver malicious scripts that install AI agents on Windows systems and exfiltrate data from cryptocurrency users.",
-    "whyItMatters": "The use of trusted software to deploy AI-driven theft increases the difficulty of detection.",
-    "recommendedAction": "Block OpenCode execution and monitor for unauthorized AI agent activity.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"
-  },
-  {
-    "headline": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-    "category": "Security",
-    "priority": "High",
-    "summary": "A Russian-aligned group dubbed Caspian Raven is conducting a cyber espionage campaign against 36 entities in energy, defense, government, and aviation across Central Asia and the Caucasus.",
-    "whyItMatters": "The campaign threatens critical infrastructure and national security in the region.",
-    "recommendedAction": "Increase monitoring and apply threat intelligence for targeted sectors.",
-    "sourceUrl": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html"
-  },
-  {
-    "headline": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-    "category": "Security",
-    "priority": "High",
-    "summary": "A long‑standing glibc flaw (CVE-2026-136270) affecting versions 2.2 through recent releases can allow local attackers to gain elevated privileges on Ubuntu and Debian systems.",
-    "whyItMatters": "The vulnerability could be leveraged to compromise Linux servers and workstations.",
-    "recommendedAction": "Update glibc packages on affected distributions to the patched versions.",
-    "sourceUrl": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
-  },
-  {
-    "headline": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-    "category": "Security",
-    "priority": "High",
-    "summary": "TURNTAG malware targets internet‑exposed Rockwell Automation PLCs, modifying alarm and safety settings across water, oil & gas, and manufacturing sites.",
-    "whyItMatters": "Compromise of safety controls can lead to physical damage or operational disruption.",
-    "recommendedAction": "Isolate and patch exposed PLCs and monitor for TURNTAG indicators.",
-    "sourceUrl": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html"
-  },
-  {
-    "headline": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
-    "category": "Security",
-    "priority": "Medium",
-    "summary": "An analysis of 2026 social engineering attacks highlights weaknesses in employee identity verification, including IT support impersonation and fraudulent recruitment.",
-    "whyItMatters": "Understanding these tactics helps organizations strengthen identity security practices.",
-    "recommendedAction": "Review and improve identity verification and onboarding procedures.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/"
-  },
-  {
-    "headline": "CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability",
+    "headline": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
     "category": "Vendor",
-    "priority": "Information",
-    "summary": "An informational update removed an incorrectly added entry for CVE-2026-142748 affecting the .NET Framework.",
-    "whyItMatters": "No actionable security change is required, but records have been corrected.",
-    "recommendedAction": "No action needed.",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+    "priority": "Critical",
+    "summary": "Palo Alto disclosed a critical SAML authentication flaw (CVE‑2026‑0342) in PAN‑OS that is being exploited to disrupt firewalls.",
+    "whyItMatters": "Exploitation can disable firewall functionality and compromise network security.",
+    "recommendedAction": "Update PAN‑OS to the patched version and review SAML configurations.",
+    "sourceUrl": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
   },
   {
-    "headline": "CVE-2026-136558 Microsoft Azure Kubernetes Service Elevation of Privilege Vulnerability",
+    "headline": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
     "category": "Vendor",
+    "priority": "High",
+    "summary": "An exposed ransomware staging server showed that threat actors compromised 238 FortiGate firewalls in 27 countries to steal credentials and breach corporate networks.",
+    "whyItMatters": "The large‑scale compromise of network firewalls raises the risk of widespread ransomware attacks.",
+    "recommendedAction": "Review and patch FortiGate devices, rotate credentials, and monitor for indicators of compromise.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"
+  },
+  {
+    "headline": "New TurnTag ICS malware changed settings in attacks on water utilities",
+    "category": "Security",
+    "priority": "High",
+    "summary": "TurnTag malware has been used in attacks on U.S. water utilities, manipulating values in Rockwell Automation CompactLogix and ControlLogix controllers.",
+    "whyItMatters": "Manipulating controller settings can disrupt critical water services and endanger public safety.",
+    "recommendedAction": "Detect and isolate infected systems, update controller firmware, and enforce network segmentation.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/"
+  },
+  {
+    "headline": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+    "category": "Security",
+    "priority": "High",
+    "summary": "The FBI disclosed that the ShinyHunters extortion gang breached personal information of at least 100,000 individuals, likely more.",
+    "whyItMatters": "Exposure of personal data can lead to identity theft and further cyber‑attacks.",
+    "recommendedAction": "Notify affected individuals and strengthen security controls to prevent future breaches.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/"
+  },
+  {
+    "headline": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+    "category": "Security",
+    "priority": "High",
+    "summary": "The orjson Python JSON library contains unpatched code execution vulnerabilities that can be triggered when parsing attacker‑controlled data.",
+    "whyItMatters": "Exploits could affect numerous applications that depend on this widely used library.",
+    "recommendedAction": "Monitor for updates and apply patches when released; consider temporary mitigations.",
+    "sourceUrl": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html"
+  },
+  {
+    "headline": "From first alert to verified outcome: How to operationalize Microsoft Perception",
+    "category": "Microsoft 365",
     "priority": "Information",
-    "summary": "A FAQ was added for CVE-2026-136558, an elevation of privilege vulnerability in Azure Kubernetes Service, with no new remediation details.",
-    "whyItMatters": "The entry provides clarification but does not indicate a new patch requirement.",
-    "recommendedAction": "Monitor Azure AKS updates for future patches.",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136558"
+    "summary": "The blog outlines five steps to operationalize Microsoft Perception, from preparation to impact measurement.",
+    "whyItMatters": "It helps organizations deploy Microsoft’s security analytics more effectively.",
+    "recommendedAction": "Follow the outlined steps to integrate Perception into the SOC.",
+    "sourceUrl": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424"
+  },
+  {
+    "headline": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+    "category": "Security",
+    "priority": "Information",
+    "summary": "The ThreatsDay briefing highlights recent threats, including an NVIDIA zero‑click RCE, a returning Linux backdoor, and a driver that disables antivirus.",
+    "whyItMatters": "The roundup surfaces emerging threats that could affect many environments.",
+    "recommendedAction": "Review the detailed stories and assess relevance to your environment.",
+    "sourceUrl": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html"
   }
 ]
