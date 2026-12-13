@@ -1,42 +1,42 @@
 [
   {
-    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122215",
-    "published_date": "2026-12-10"
+    "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+    "published_date": "2026-12-13"
   },
   {
-    "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-    "published_date": "2026-12-10"
+    "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+    "published_date": "2026-12-13"
   },
   {
-    "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-    "published_date": "2026-12-10"
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+    "published_date": "2026-12-13"
   },
   {
-    "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
-    "published_date": "2026-12-10"
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+    "published_date": "2026-12-13"
   },
   {
-    "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-    "published_date": "2026-12-10"
+    "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+    "published_date": "2026-12-13"
   },
   {
-    "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
-    "published_date": "2026-12-10"
+    "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+    "published_date": "2026-12-13"
   },
   {
-    "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-    "published_date": "2026-12-10"
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122187",
+    "published_date": "2026-12-13"
   },
   {
-    "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
-    "published_date": "2026-12-10"
+    "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+    "published_date": "2026-12-13"
   },
   {
-    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
-    "published_date": "2026-12-10"
+    "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+    "published_date": "2026-12-13"
   },
   {
-    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136558",
-    "published_date": "2026-12-10"
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+    "published_date": "2026-12-13"
   }
 ]
