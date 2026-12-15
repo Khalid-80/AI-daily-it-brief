@@ -1,92 +1,92 @@
 [
   {
-    "headline": "Czech government shuts down IT systems to contain cyberattack",
-    "category": "Security",
+    "headline": "Official Windows Mailbird installer compromised to push malware",
+    "category": "Windows",
     "priority": "Critical",
-    "summary": "The Czech Ministry of the Interior took its IT systems offline after a very serious and powerful cyberattack.",
-    "whyItMatters": "Shutting down national IT systems highlights the severity of the attack and potential impact on public services.",
-    "recommendedAction": "Ensure all government and critical infrastructure systems are patched and monitor for related indicators.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/"
+    "summary": "The official Mailbird email client installer and update packages were modified in a supply‑chain attack to deliver malware that grants attackers access to Windows systems.",
+    "whyItMatters": "A compromised installer can silently infect any Windows user who installs or updates Mailbird.",
+    "recommendedAction": "Validate installer signatures, reinstall from a clean source, and run anti‑malware scans on affected machines.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
   },
   {
-    "headline": "Unpatched critical orjson Python library flaws allow code execution",
+    "headline": "Critical Python fastcore flaw unpatched 5 months after disclosure",
     "category": "Security",
     "priority": "Critical",
-    "summary": "Multiple critical vulnerabilities in the orjson Python library remain unpatched, allowing attackers to execute code and potentially gain elevated privileges.",
-    "whyItMatters": "Unpatched library flaws can compromise any application that relies on orjson for JSON processing.",
-    "recommendedAction": "Apply any available patches or mitigate by restricting use of the library until fixed.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/"
+    "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after responsible disclosure, with proof‑of‑concept exploit code publicly available.",
+    "whyItMatters": "Projects that depend on fastcore are exposed to a serious, unmitigated risk of exploitation.",
+    "recommendedAction": "Apply any available mitigations, monitor for patches, and consider temporary workarounds or alternative libraries.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/"
   },
   {
-    "headline": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-    "category": "Security",
+    "headline": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+    "category": "Microsoft 365",
     "priority": "Critical",
-    "summary": "Threat actors exploited a critical Vite improper‑escaping vulnerability (CVE‑2026‑140097, CVSS 9.1) to deliver a Rust‑based shellcode loader that installs the Havoc C2 framework.",
-    "whyItMatters": "Exploiting Vite allows attackers to silently install a powerful C2 framework on compromised hosts.",
-    "recommendedAction": "Patch Vite to the latest version and review build pipelines for malicious code.",
-    "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+    "summary": "Attackers impersonated more than 100 trusted brands and bypassed email authentication in Microsoft 365, delivering malicious emails in the SoftSeal campaign.",
+    "whyItMatters": "The flaw enables massive phishing attacks that can compromise user trust and data across many organizations.",
+    "recommendedAction": "Apply the latest Microsoft 365 security updates and enforce stricter email authentication controls.",
+    "sourceUrl": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
+  },
+  {
+    "headline": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+    "category": "Security",
+    "priority": "High",
+    "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin to distribute malicious JavaScript, backdooring WordPress sites.",
+    "whyItMatters": "The supply‑chain compromise demonstrates how trusted plugin feeds can be weaponized against many websites.",
+    "recommendedAction": "Verify and clean affected sites, update the plugin from a trusted source, and monitor for malicious activity.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"
+  },
+  {
+    "headline": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+    "category": "Security",
+    "priority": "High",
+    "summary": "AI‑agent patterns were identified in the Stealer credential stealer delivered via a trusted diagnostic software updater, with guidance on detection using Microsoft Defender.",
+    "whyItMatters": "The attack shows how AI‑driven frameworks can automate large‑scale supply‑chain compromises.",
+    "recommendedAction": "Deploy the recommended Microsoft Defender detection rules and monitor for similar agentic activity.",
+    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
+  },
+  {
+    "headline": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+    "category": "Security",
+    "priority": "High",
+    "summary": "International law‑enforcement operation Dystopia seized more than 300 servers and domains and confiscated €3 million, arresting a Ukrainian suspect linked to the Akira ransomware gang.",
+    "whyItMatters": "Disrupting Akira’s infrastructure significantly reduces the ransomware threat to victims worldwide.",
+    "recommendedAction": "Assess any exposure to Akira ransomware and ensure robust backups and incident‑response plans are in place.",
+    "sourceUrl": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
+  },
+  {
+    "headline": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+    "category": "Security",
+    "priority": "High",
+    "summary": "A coordinated global operation disrupted Akira ransomware by seizing over 300 servers and domains, arresting a suspected member in Romania, and confiscating more than €3 million in assets.",
+    "whyItMatters": "The takedown curtails Akira’s ability to launch further ransomware attacks.",
+    "recommendedAction": "Review any past Akira incidents, verify system integrity, and maintain updated security controls.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
   },
   {
     "headline": "CVE-2026-105519 Microsoft Internet Information Services Remote Code Execution Vulnerability",
     "category": "Windows",
-    "priority": "Critical",
-    "summary": "Microsoft released an update for a remote code execution vulnerability in Internet Information Services (CVE‑2026‑105519) affecting multiple Visual Studio versions.",
-    "whyItMatters": "Remote code execution in IIS could allow attackers to take control of web servers.",
-    "recommendedAction": "Deploy the Microsoft security update for IIS without delay.",
+    "priority": "Information",
+    "summary": "A CVE for Microsoft Internet Information Services (IIS) remote code execution was published.",
+    "whyItMatters": "IIS RCE vulnerabilities can lead to full server compromise and need prompt assessment; human review is required.",
+    "recommendedAction": "Review the CVE details and apply any available patches or mitigations.",
     "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519"
   },
   {
-    "headline": "Ryanair data breach at payment provider impacts 500,000 passengers",
-    "category": "Security",
-    "priority": "High",
-    "summary": "Ryanair disclosed that a breach at its third‑party payment provider APEXX exposed personal data of about 500,000 passengers.",
-    "whyItMatters": "The exposure of half a million passengers’ data creates a high risk of identity theft and phishing attacks.",
-    "recommendedAction": "Advise affected passengers to monitor accounts and change passwords where applicable.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
-  },
-  {
-    "headline": "FL Studio tells users 'please update' to fix code execution flaw",
-    "category": "Security",
-    "priority": "High",
-    "summary": "Image‑Line warned FL Studio users to install an important update that fixes a code‑execution flaw affecting all versions from FruityLoops 2.7 through 2026.1.",
-    "whyItMatters": "A crafted .flp project file can execute arbitrary code on a victim’s machine.",
-    "recommendedAction": "Install the FL Studio security update immediately.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/"
-  },
-  {
-    "headline": "CVE-2026-122187 Microsoft QUIC Spoofing Vulnerability",
-    "category": "Windows",
-    "priority": "High",
-    "summary": "A Microsoft QUIC spoofing vulnerability (CVE‑2026‑122187) was disclosed, with affected software receiving updated package information.",
-    "whyItMatters": "QUIC spoofing could enable attackers to hijack or tamper with network traffic.",
-    "recommendedAction": "Apply the Microsoft QUIC update as soon as it is available.",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122187"
-  },
-  {
-    "headline": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-    "category": "Vendor",
+    "headline": "CVE-2026-130134 Microsoft Office Visio Remote Code Execution Vulnerability",
+    "category": "Microsoft 365",
     "priority": "Information",
-    "summary": "Logitech Harmony users have experienced a cloud service outage since Dec 9, preventing universal remotes from controlling devices.",
-    "whyItMatters": "The outage disables remote control of TVs and home theater systems for affected users.",
-    "recommendedAction": "Check Logitech’s status page and wait for service restoration.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/"
+    "summary": "An informational update corrected the CVSS score for a Microsoft Office Visio remote code execution vulnerability.",
+    "whyItMatters": "Score changes affect risk prioritization and may require adjustments to mitigation strategies; human review is needed.",
+    "recommendedAction": "Verify the updated CVSS score and adjust remediation plans accordingly.",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130134"
   },
   {
-    "headline": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+    "headline": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
     "category": "Security",
     "priority": "Information",
-    "summary": "German police seized the Chaos ransomware infrastructure and confirmed its link to the BlackSuit gang.",
-    "whyItMatters": "The takedown demonstrates ongoing law‑enforcement efforts against ransomware groups.",
-    "recommendedAction": "Maintain up‑to‑date backups and employ ransomware detection measures.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/"
-  },
-  {
-    "headline": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
-    "category": "Security",
-    "priority": "Information",
-    "summary": "Microsoft Security Blog detailed the reverse‑engineering of Secret Blizzard’s custom .NET espionage frameworks, ShadowWraith and FrostyMorph.",
-    "whyItMatters": "Understanding these .NET tools helps defenders detect and mitigate espionage activity.",
-    "recommendedAction": "Update detection signatures to include ShadowWraith and FrostyMorph indicators.",
-    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/"
+    "summary": "A weekly recap covering multiple security incidents, including a Microsoft IIS 0‑Day, iPhone spyware, crypto wallet implants, and fake AI tools.",
+    "whyItMatters": "The article provides a snapshot of current threats that may impact various environments and warrants analyst review.",
+    "recommendedAction": "Read the full recap to identify any relevant threats to your organization.",
+    "sourceUrl": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
   }
 ]

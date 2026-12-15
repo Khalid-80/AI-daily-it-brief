@@ -1,63 +1,63 @@
-**AI Daily IT Intelligence Brief — 2026-12-11**
+**AI Daily IT Intelligence Brief — 2026-12-15**
 
-🔴 **[Security / Critical] Czech government shuts down IT systems to contain cyberattack**
-The Czech Ministry of the Interior took its IT systems offline after a very serious and powerful cyberattack.
-_Why it matters:_ Shutting down national IT systems highlights the severity of the attack and potential impact on public services.
-_Suggested action:_ Ensure all government and critical infrastructure systems are patched and monitor for related indicators.
-[Source](https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/)
+🔴 **[Windows / Critical] Official Windows Mailbird installer compromised to push malware**
+The official Mailbird email client installer and update packages were modified in a supply‑chain attack to deliver malware that grants attackers access to Windows systems.
+_Why it matters:_ A compromised installer can silently infect any Windows user who installs or updates Mailbird.
+_Suggested action:_ Validate installer signatures, reinstall from a clean source, and run anti‑malware scans on affected machines.
+[Source](https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/)
 
-🔴 **[Security / Critical] Unpatched critical orjson Python library flaws allow code execution**
-Multiple critical vulnerabilities in the orjson Python library remain unpatched, allowing attackers to execute code and potentially gain elevated privileges.
-_Why it matters:_ Unpatched library flaws can compromise any application that relies on orjson for JSON processing.
-_Suggested action:_ Apply any available patches or mitigate by restricting use of the library until fixed.
-[Source](https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/)
+🔴 **[Security / Critical] Critical Python fastcore flaw unpatched 5 months after disclosure**
+A critical vulnerability in the widely used Python library fastcore remains unpatched months after responsible disclosure, with proof‑of‑concept exploit code publicly available.
+_Why it matters:_ Projects that depend on fastcore are exposed to a serious, unmitigated risk of exploitation.
+_Suggested action:_ Apply any available mitigations, monitor for patches, and consider temporary workarounds or alternative libraries.
+[Source](https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/)
 
-🔴 **[Security / Critical] Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data**
-Threat actors exploited a critical Vite improper‑escaping vulnerability (CVE‑2026‑140097, CVSS 9.1) to deliver a Rust‑based shellcode loader that installs the Havoc C2 framework.
-_Why it matters:_ Exploiting Vite allows attackers to silently install a powerful C2 framework on compromised hosts.
-_Suggested action:_ Patch Vite to the latest version and review build pipelines for malicious code.
-[Source](https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html)
+🔴 **[Microsoft 365 / Critical] Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication**
+Attackers impersonated more than 100 trusted brands and bypassed email authentication in Microsoft 365, delivering malicious emails in the SoftSeal campaign.
+_Why it matters:_ The flaw enables massive phishing attacks that can compromise user trust and data across many organizations.
+_Suggested action:_ Apply the latest Microsoft 365 security updates and enforce stricter email authentication controls.
+[Source](https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html)
 
-🔴 **[Windows / Critical] CVE-2026-105519 Microsoft Internet Information Services Remote Code Execution Vulnerability**
-Microsoft released an update for a remote code execution vulnerability in Internet Information Services (CVE‑2026‑105519) affecting multiple Visual Studio versions.
-_Why it matters:_ Remote code execution in IIS could allow attackers to take control of web servers.
-_Suggested action:_ Deploy the Microsoft security update for IIS without delay.
+🟠 **[Security / High] Hackers poison Popup Maker plugin feed to backdoor WordPress websites**
+Hackers abused the official notification feed for the Popup Maker WordPress plugin to distribute malicious JavaScript, backdooring WordPress sites.
+_Why it matters:_ The supply‑chain compromise demonstrates how trusted plugin feeds can be weaponized against many websites.
+_Suggested action:_ Verify and clean affected sites, update the plugin from a trusted source, and monitor for malicious activity.
+[Source](https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/)
+
+🟠 **[Security / High] Agentic offensive framework used in software supply chain attack affecting hundreds**
+AI‑agent patterns were identified in the Stealer credential stealer delivered via a trusted diagnostic software updater, with guidance on detection using Microsoft Defender.
+_Why it matters:_ The attack shows how AI‑driven frameworks can automate large‑scale supply‑chain compromises.
+_Suggested action:_ Deploy the recommended Microsoft Defender detection rules and monitor for similar agentic activity.
+[Source](https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/)
+
+🟠 **[Security / High] Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown**
+International law‑enforcement operation Dystopia seized more than 300 servers and domains and confiscated €3 million, arresting a Ukrainian suspect linked to the Akira ransomware gang.
+_Why it matters:_ Disrupting Akira’s infrastructure significantly reduces the ransomware threat to victims worldwide.
+_Suggested action:_ Assess any exposure to Akira ransomware and ensure robust backups and incident‑response plans are in place.
+[Source](https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html)
+
+🟠 **[Security / High] Akira ransomware disrupted in global takedown of 300 servers, domains**
+A coordinated global operation disrupted Akira ransomware by seizing over 300 servers and domains, arresting a suspected member in Romania, and confiscating more than €3 million in assets.
+_Why it matters:_ The takedown curtails Akira’s ability to launch further ransomware attacks.
+_Suggested action:_ Review any past Akira incidents, verify system integrity, and maintain updated security controls.
+[Source](https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/)
+
+🔵 **[Windows / Information] CVE-2026-105519 Microsoft Internet Information Services Remote Code Execution Vulnerability**
+A CVE for Microsoft Internet Information Services (IIS) remote code execution was published.
+_Why it matters:_ IIS RCE vulnerabilities can lead to full server compromise and need prompt assessment; human review is required.
+_Suggested action:_ Review the CVE details and apply any available patches or mitigations.
 [Source](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519)
 
-🟠 **[Security / High] Ryanair data breach at payment provider impacts 500,000 passengers**
-Ryanair disclosed that a breach at its third‑party payment provider APEXX exposed personal data of about 500,000 passengers.
-_Why it matters:_ The exposure of half a million passengers’ data creates a high risk of identity theft and phishing attacks.
-_Suggested action:_ Advise affected passengers to monitor accounts and change passwords where applicable.
-[Source](https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/)
+🔵 **[Microsoft 365 / Information] CVE-2026-130134 Microsoft Office Visio Remote Code Execution Vulnerability**
+An informational update corrected the CVSS score for a Microsoft Office Visio remote code execution vulnerability.
+_Why it matters:_ Score changes affect risk prioritization and may require adjustments to mitigation strategies; human review is needed.
+_Suggested action:_ Verify the updated CVSS score and adjust remediation plans accordingly.
+[Source](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130134)
 
-🟠 **[Security / High] FL Studio tells users 'please update' to fix code execution flaw**
-Image‑Line warned FL Studio users to install an important update that fixes a code‑execution flaw affecting all versions from FruityLoops 2.7 through 2026.1.
-_Why it matters:_ A crafted .flp project file can execute arbitrary code on a victim’s machine.
-_Suggested action:_ Install the FL Studio security update immediately.
-[Source](https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/)
-
-🟠 **[Windows / High] CVE-2026-122187 Microsoft QUIC Spoofing Vulnerability**
-A Microsoft QUIC spoofing vulnerability (CVE‑2026‑122187) was disclosed, with affected software receiving updated package information.
-_Why it matters:_ QUIC spoofing could enable attackers to hijack or tamper with network traffic.
-_Suggested action:_ Apply the Microsoft QUIC update as soon as it is available.
-[Source](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122187)
-
-🔵 **[Vendor / Information] Logitech Harmony cloud outage leaves TV remotes unusable for days**
-Logitech Harmony users have experienced a cloud service outage since Dec 9, preventing universal remotes from controlling devices.
-_Why it matters:_ The outage disables remote control of TVs and home theater systems for affected users.
-_Suggested action:_ Check Logitech’s status page and wait for service restoration.
-[Source](https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/)
-
-🔵 **[Security / Information] Police seize Chaos ransomware sites, confirm link to BlackSuit**
-German police seized the Chaos ransomware infrastructure and confirmed its link to the BlackSuit gang.
-_Why it matters:_ The takedown demonstrates ongoing law‑enforcement efforts against ransomware groups.
-_Suggested action:_ Maintain up‑to‑date backups and employ ransomware detection measures.
-[Source](https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/)
-
-🔵 **[Security / Information] ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal**
-Microsoft Security Blog detailed the reverse‑engineering of Secret Blizzard’s custom .NET espionage frameworks, ShadowWraith and FrostyMorph.
-_Why it matters:_ Understanding these .NET tools helps defenders detect and mitigate espionage activity.
-_Suggested action:_ Update detection signatures to include ShadowWraith and FrostyMorph indicators.
-[Source](https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/)
+🔵 **[Security / Information] ⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More**
+A weekly recap covering multiple security incidents, including a Microsoft IIS 0‑Day, iPhone spyware, crypto wallet implants, and fake AI tools.
+_Why it matters:_ The article provides a snapshot of current threats that may impact various environments and warrants analyst review.
+_Suggested action:_ Read the full recap to identify any relevant threats to your organization.
+[Source](https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html)
 
 _Advisory only — no automatic changes were made to any system._
