@@ -1,42 +1,42 @@
 [
   {
-    "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-    "published_date": "2026-12-13"
+    "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+    "published_date": "2026-12-15"
   },
   {
-    "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-    "published_date": "2026-12-13"
+    "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+    "published_date": "2026-12-15"
   },
   {
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-    "published_date": "2026-12-13"
+    "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+    "published_date": "2026-12-15"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+    "published_date": "2026-12-15"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+    "published_date": "2026-12-15"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+    "published_date": "2026-12-15"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+    "published_date": "2026-12-15"
   },
   {
     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
-    "published_date": "2026-12-13"
+    "published_date": "2026-12-15"
   },
   {
-    "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-    "published_date": "2026-12-13"
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130134",
+    "published_date": "2026-12-15"
   },
   {
-    "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-    "published_date": "2026-12-13"
-  },
-  {
-    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122187",
-    "published_date": "2026-12-13"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-    "published_date": "2026-12-13"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-    "published_date": "2026-12-13"
-  },
-  {
-    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
-    "published_date": "2026-12-13"
+    "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+    "published_date": "2026-12-15"
   }
 ]
