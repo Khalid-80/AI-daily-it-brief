@@ -1,92 +1,92 @@
 [
   {
-    "headline": "Official Windows Mailbird installer compromised to push malware",
-    "category": "Windows",
-    "priority": "Critical",
-    "summary": "The official Mailbird email client installer and update packages were modified in a supply‑chain attack to deliver malware that grants attackers access to Windows systems.",
-    "whyItMatters": "A compromised installer can silently infect any Windows user who installs or updates Mailbird.",
-    "recommendedAction": "Validate installer signatures, reinstall from a clean source, and run anti‑malware scans on affected machines.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
-  },
-  {
-    "headline": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-    "category": "Security",
-    "priority": "Critical",
-    "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after responsible disclosure, with proof‑of‑concept exploit code publicly available.",
-    "whyItMatters": "Projects that depend on fastcore are exposed to a serious, unmitigated risk of exploitation.",
-    "recommendedAction": "Apply any available mitigations, monitor for patches, and consider temporary workarounds or alternative libraries.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/"
-  },
-  {
-    "headline": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-    "category": "Microsoft 365",
-    "priority": "Critical",
-    "summary": "Attackers impersonated more than 100 trusted brands and bypassed email authentication in Microsoft 365, delivering malicious emails in the SoftSeal campaign.",
-    "whyItMatters": "The flaw enables massive phishing attacks that can compromise user trust and data across many organizations.",
-    "recommendedAction": "Apply the latest Microsoft 365 security updates and enforce stricter email authentication controls.",
-    "sourceUrl": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
-  },
-  {
-    "headline": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-    "category": "Security",
-    "priority": "High",
-    "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin to distribute malicious JavaScript, backdooring WordPress sites.",
-    "whyItMatters": "The supply‑chain compromise demonstrates how trusted plugin feeds can be weaponized against many websites.",
-    "recommendedAction": "Verify and clean affected sites, update the plugin from a trusted source, and monitor for malicious activity.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"
-  },
-  {
-    "headline": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-    "category": "Security",
-    "priority": "High",
-    "summary": "AI‑agent patterns were identified in the Stealer credential stealer delivered via a trusted diagnostic software updater, with guidance on detection using Microsoft Defender.",
-    "whyItMatters": "The attack shows how AI‑driven frameworks can automate large‑scale supply‑chain compromises.",
-    "recommendedAction": "Deploy the recommended Microsoft Defender detection rules and monitor for similar agentic activity.",
-    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
-  },
-  {
-    "headline": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-    "category": "Security",
-    "priority": "High",
-    "summary": "International law‑enforcement operation Dystopia seized more than 300 servers and domains and confiscated €3 million, arresting a Ukrainian suspect linked to the Akira ransomware gang.",
-    "whyItMatters": "Disrupting Akira’s infrastructure significantly reduces the ransomware threat to victims worldwide.",
-    "recommendedAction": "Assess any exposure to Akira ransomware and ensure robust backups and incident‑response plans are in place.",
-    "sourceUrl": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
-  },
-  {
-    "headline": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-    "category": "Security",
-    "priority": "High",
-    "summary": "A coordinated global operation disrupted Akira ransomware by seizing over 300 servers and domains, arresting a suspected member in Romania, and confiscating more than €3 million in assets.",
-    "whyItMatters": "The takedown curtails Akira’s ability to launch further ransomware attacks.",
-    "recommendedAction": "Review any past Akira incidents, verify system integrity, and maintain updated security controls.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
-  },
-  {
-    "headline": "CVE-2026-105519 Microsoft Internet Information Services Remote Code Execution Vulnerability",
-    "category": "Windows",
-    "priority": "Information",
-    "summary": "A CVE for Microsoft Internet Information Services (IIS) remote code execution was published.",
-    "whyItMatters": "IIS RCE vulnerabilities can lead to full server compromise and need prompt assessment; human review is required.",
-    "recommendedAction": "Review the CVE details and apply any available patches or mitigations.",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519"
-  },
-  {
-    "headline": "CVE-2026-130134 Microsoft Office Visio Remote Code Execution Vulnerability",
-    "category": "Microsoft 365",
-    "priority": "Information",
-    "summary": "An informational update corrected the CVSS score for a Microsoft Office Visio remote code execution vulnerability.",
-    "whyItMatters": "Score changes affect risk prioritization and may require adjustments to mitigation strategies; human review is needed.",
-    "recommendedAction": "Verify the updated CVSS score and adjust remediation plans accordingly.",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130134"
-  },
-  {
-    "headline": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+    "headline": "CVE-2026-21413 Raw Image Extension Remote Code Execution Vulnerability",
     "category": "Security",
     "priority": "Information",
-    "summary": "A weekly recap covering multiple security incidents, including a Microsoft IIS 0‑Day, iPhone spyware, crypto wallet implants, and fake AI tools.",
-    "whyItMatters": "The article provides a snapshot of current threats that may impact various environments and warrants analyst review.",
-    "recommendedAction": "Read the full recap to identify any relevant threats to your organization.",
-    "sourceUrl": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+    "summary": "A vulnerability (CVE-2026-21413) has been published for the Raw Image Extension remote code execution issue.",
+    "whyItMatters": "Further analysis is required to determine the impact.",
+    "recommendedAction": "Monitor for patches and advisories.",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21413"
+  },
+  {
+    "headline": "CVE-2026-62840 Linux Kernel Elevation of Privilege Vulnerability",
+    "category": "Security",
+    "priority": "Information",
+    "summary": "A vulnerability (CVE-2026-62840) has been published for the Linux Kernel elevation of privilege issue.",
+    "whyItMatters": "Further analysis is required to determine the impact.",
+    "recommendedAction": "Monitor for patches and advisories.",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62840"
+  },
+  {
+    "headline": "Chromium CVE-2026-148088: Improper output encoding",
+    "category": "Security",
+    "priority": "Information",
+    "summary": "A vulnerability (CVE-2026-148088) has been published for Chromium improper output encoding.",
+    "whyItMatters": "Further analysis is required to determine the impact.",
+    "recommendedAction": "Monitor for patches and advisories.",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148088"
+  },
+  {
+    "headline": "Chromium CVE-2026-148062: Missing authorization",
+    "category": "Security",
+    "priority": "Information",
+    "summary": "A vulnerability (CVE-2026-148062) has been published for Chromium missing authorization.",
+    "whyItMatters": "Further analysis is required to determine the impact.",
+    "recommendedAction": "Monitor for patches and advisories.",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148062"
+  },
+  {
+    "headline": "Chromium CVE-2026-148052: Use after free",
+    "category": "Security",
+    "priority": "Information",
+    "summary": "A vulnerability (CVE-2026-148052) has been published for Chromium use‑after‑free issue.",
+    "whyItMatters": "Further analysis is required to determine the impact.",
+    "recommendedAction": "Monitor for patches and advisories.",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148052"
+  },
+  {
+    "headline": "Chromium CVE-2026-148026: Incorrect authorization",
+    "category": "Security",
+    "priority": "Information",
+    "summary": "A vulnerability (CVE-2026-148026) has been published for Chromium incorrect authorization.",
+    "whyItMatters": "Further analysis is required to determine the impact.",
+    "recommendedAction": "Monitor for patches and advisories.",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148026"
+  },
+  {
+    "headline": "Chromium CVE-2026-148024: Security issue",
+    "category": "Security",
+    "priority": "Information",
+    "summary": "A vulnerability (CVE-2026-148024) has been published for Chromium security issue.",
+    "whyItMatters": "Further analysis is required to determine the impact.",
+    "recommendedAction": "Monitor for patches and advisories.",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148024"
+  },
+  {
+    "headline": "Chromium CVE-2026-147984: Out of bounds read",
+    "category": "Security",
+    "priority": "Information",
+    "summary": "A vulnerability (CVE-2026-147984) has been published for Chromium out‑of‑bounds read.",
+    "whyItMatters": "Further analysis is required to determine the impact.",
+    "recommendedAction": "Monitor for patches and advisories.",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147984"
+  },
+  {
+    "headline": "Chromium CVE-2026-147966: Use after free",
+    "category": "Security",
+    "priority": "Information",
+    "summary": "A vulnerability (CVE-2026-147966) has been published for Chromium use‑after‑free issue.",
+    "whyItMatters": "Further analysis is required to determine the impact.",
+    "recommendedAction": "Monitor for patches and advisories.",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147966"
+  },
+  {
+    "headline": "Chromium CVE-2026-147931: Buffer overflow",
+    "category": "Security",
+    "priority": "Information",
+    "summary": "A vulnerability (CVE-2026-147931) has been published for Chromium buffer overflow.",
+    "whyItMatters": "Further analysis is required to determine the impact.",
+    "recommendedAction": "Monitor for patches and advisories.",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147931"
   }
 ]
