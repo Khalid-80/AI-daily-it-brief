@@ -1,42 +1,42 @@
 [
   {
-    "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-    "published_date": "2026-12-15"
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21413",
+    "published_date": "2026-12-16"
   },
   {
-    "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-    "published_date": "2026-12-15"
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62840",
+    "published_date": "2026-12-16"
   },
   {
-    "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-    "published_date": "2026-12-15"
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148088",
+    "published_date": "2026-12-16"
   },
   {
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-    "published_date": "2026-12-15"
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148062",
+    "published_date": "2026-12-16"
   },
   {
-    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
-    "published_date": "2026-12-15"
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148052",
+    "published_date": "2026-12-16"
   },
   {
-    "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-    "published_date": "2026-12-15"
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148026",
+    "published_date": "2026-12-16"
   },
   {
-    "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-    "published_date": "2026-12-15"
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148024",
+    "published_date": "2026-12-16"
   },
   {
-    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
-    "published_date": "2026-12-15"
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147984",
+    "published_date": "2026-12-16"
   },
   {
-    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130134",
-    "published_date": "2026-12-15"
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147966",
+    "published_date": "2026-12-16"
   },
   {
-    "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-    "published_date": "2026-12-15"
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147931",
+    "published_date": "2026-12-16"
   }
 ]
