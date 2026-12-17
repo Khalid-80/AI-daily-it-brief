@@ -1,83 +1,92 @@
 [
   {
-    "headline": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+    "headline": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
     "category": "Windows",
     "priority": "Critical",
-    "summary": "A Rust-based UEFI wiper named RandReaper was used in an attack against an Israeli company, erasing data on fixed and removable drives while masquerading as the Windows CHKDSK utility.",
-    "whyItMatters": "The wiper shows how UEFI malware can cause destructive data loss while appearing legitimate.",
-    "recommendedAction": "Verify firmware integrity and monitor for unexpected CHKDSK activity.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/"
+    "summary": "Microsoft reports that attackers are actively exploiting the high‑severity IIS2Bleed flaw in the Windows HTTP.sys kernel driver, which was recently patched.",
+    "whyItMatters": "Active exploitation puts Windows servers at immediate risk of compromise.",
+    "recommendedAction": "Apply the latest Windows patch immediately and monitor for related indicators of compromise.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
   },
   {
-    "headline": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+    "headline": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+    "category": "Security",
+    "priority": "Critical",
+    "summary": "The PHP Foundation announced a critical security release scheduled for 17 December 2026, addressing vulnerabilities across all supported PHP versions.",
+    "whyItMatters": "Unpatched PHP installations remain exposed to potentially severe vulnerabilities.",
+    "recommendedAction": "Plan to apply the PHP security update as soon as it is released.",
+    "sourceUrl": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
+  },
+  {
+    "headline": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
     "category": "Vendor",
     "priority": "Critical",
-    "summary": "CISA warns that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands.",
-    "whyItMatters": "Exploitation of these VMware flaws puts many enterprise environments at immediate risk.",
-    "recommendedAction": "Apply the vendor patches without delay.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/"
+    "summary": "Attackers exploited a critical flaw in Barracuda Email Security Gateway appliances to gain root access, install persistent malicious files, and erase logs; Barracuda has issued a patch.",
+    "whyItMatters": "Compromise of email security gateways can lead to widespread data loss and undetected breaches.",
+    "recommendedAction": "Deploy Barracuda’s patch immediately and audit gateway logs for anomalies.",
+    "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
   },
   {
-    "headline": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-    "category": "Security",
-    "priority": "High",
-    "summary": "Germany's Federal Office for Information Security is displaying on-screen warnings on Android tablets infected with the Keenadu backdoor and is sending commands to the malware via its own servers. The warning is drawn by the malware itself.",
-    "whyItMatters": "It demonstrates a proactive method to alert users of compromised devices directly on the affected hardware.",
-    "recommendedAction": "Users should follow the on-screen instructions from BSI.",
-    "sourceUrl": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
-  },
-  {
-    "headline": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-    "category": "Security",
-    "priority": "High",
-    "summary": "Researchers disclosed a new Rust backdoor called Pendlock that only activates on attacker‑approved machines, evading detection. It was found in intrusions at organizations in the UK and Italy.",
-    "whyItMatters": "Pendlock’s selective activation makes detection by conventional tools difficult.",
-    "recommendedAction": "Update detection rules to identify Pendlock behavior.",
-    "sourceUrl": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html"
-  },
-  {
-    "headline": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+    "headline": "TikTok fined $2 bilion in Europe over addictive design",
     "category": "Vendor",
     "priority": "High",
-    "summary": "Attackers hijacked two Redis engineers' GitHub accounts to push secret‑dumping workflows to nine repositories, targeting the Linux package‑signing key.",
-    "whyItMatters": "Compromise of signing keys could enable malicious software distribution.",
-    "recommendedAction": "Revoke and re‑issue the package‑signing key and audit repository access.",
-    "sourceUrl": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
+    "summary": "The European Commission fined TikTok €1.91 billion for breaching the EU Digital Services Act by not addressing the impact of its addictive design on user well‑being.",
+    "whyItMatters": "The record fine signals heightened regulatory scrutiny of platform design practices in Europe.",
+    "recommendedAction": "Review TikTok’s compliance with the DSA and adjust design features accordingly.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/"
   },
   {
-    "headline": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+    "headline": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+    "category": "Security",
+    "priority": "High",
+    "summary": "Researchers disclosed a WebRTC‑based skimmer malware on eight sites that abuses the jsDelivr CDN, serving malicious JavaScript disguised as popular libraries and opening a UDP data channel on port 40000.",
+    "whyItMatters": "Abusing a trusted CDN can expose millions of users to payment‑card theft.",
+    "recommendedAction": "Scan web assets for malicious scripts and block suspicious CDN content.",
+    "sourceUrl": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html"
+  },
+  {
+    "headline": "Microsoft: Users may need to reinstall Windows to fix update failures",
+    "category": "Windows",
+    "priority": "High",
+    "summary": "Microsoft warns that a known issue causing failures when installing the December 2026 security update may require users to reinstall Windows to resolve it.",
+    "whyItMatters": "Failed updates can leave systems unpatched and vulnerable to attacks.",
+    "recommendedAction": "Back up data and be prepared to reinstall Windows if the update fails.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/"
+  },
+  {
+    "headline": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
     "category": "Vendor",
+    "priority": "High",
+    "summary": "Google has agreed to a $1 billion FTC settlement for violating the Children’s Online Privacy Protection Rule through its Gemini AI mode.",
+    "whyItMatters": "The settlement is the largest ever for a child‑privacy violation, highlighting regulatory risk for AI features.",
+    "recommendedAction": "Audit AI services for compliance with child‑privacy regulations.",
+    "sourceUrl": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html"
+  },
+  {
+    "headline": "New GhostBroker Android malware uses 133 exploits to root devices",
+    "category": "Security",
+    "priority": "High",
+    "summary": "The GhostBroker Android malware, distributed via a fraudulent investment platform, contains more than 100 exploits to gain root access on infected devices.",
+    "whyItMatters": "The extensive exploit arsenal dramatically increases the infection risk for Android users.",
+    "recommendedAction": "Update mobile security solutions and avoid installing apps from untrusted sources.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/"
+  },
+  {
+    "headline": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+    "category": "Security",
     "priority": "Medium",
-    "summary": "Attackers compromised the CI systems that build the Julia programming language, stealing four AWS access keys and two PyPI publishing tokens. The issue has been mitigated and no tampered artifacts were found.",
-    "whyItMatters": "The breach highlights the risk of supply-chain attacks on development pipelines.",
-    "recommendedAction": "Rotate the exposed AWS keys and PyPI tokens and harden CI security.",
-    "sourceUrl": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html"
+    "summary": "The TA393 threat cluster has been conducting credential‑phishing campaigns against government, investment, energy, and related organizations in the UAE and Saudi Arabia.",
+    "whyItMatters": "Targeted phishing increases the risk of espionage and data theft for critical regional sectors.",
+    "recommendedAction": "Strengthen phishing awareness training and implement multi‑factor authentication for privileged accounts.",
+    "sourceUrl": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"
   },
   {
-    "headline": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+    "headline": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
     "category": "Security",
     "priority": "Information",
-    "summary": "CISA's Known Exploited Vulnerabilities catalog is growing, making it harder for security teams to quickly determine actual exposure.",
-    "whyItMatters": "Understanding actual exposure is essential for effective vulnerability remediation.",
-    "recommendedAction": "Implement tools to map known exploited vulnerabilities to assets.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/"
-  },
-  {
-    "headline": "Webinar: How browser-based attacks bypass traditional security defenses",
-    "category": "Security",
-    "priority": "Information",
-    "summary": "BleepingComputer and Nord Security will host a webinar on how browser‑based attacks bypass traditional EDR and SSE defenses.",
-    "whyItMatters": "Browser‑based attacks can evade many existing endpoint protections, underscoring a gap in defenses.",
-    "recommendedAction": "Attend the webinar or review its materials.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/"
-  },
-  {
-    "headline": "Rebuild the planet",
-    "category": "Security",
-    "priority": "Information",
-    "summary": "The article reflects on the accelerating discovery of vulnerabilities and the challenge of keeping up with remediation.",
-    "whyItMatters": "The piece underscores the need for human analysis to assess its security relevance.",
-    "recommendedAction": "Have security analysts review the article for actionable insights.",
-    "sourceUrl": "https://thehackernews.com/2026/12/rebuild-planet.html"
+    "summary": "The article outlines seven predictions about how AI‑driven attackers may change the cybersecurity landscape in 2027, noting recent CISA additions to its exploited‑vulnerabilities catalog.",
+    "whyItMatters": "The predictions highlight emerging threats that may affect future security planning and need expert review.",
+    "recommendedAction": "Have security teams evaluate the predictions for relevance to your environment.",
+    "sourceUrl": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html"
   }
 ]
