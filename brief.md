@@ -1,63 +1,63 @@
-**AI Daily IT Intelligence Brief — 2026-12-17**
+**AI Daily IT Intelligence Brief — 2026-12-18**
 
-🔴 **[Windows / Critical] Microsoft: Windows IIS2Bleed flaw now exploited in attacks**
-Microsoft reports that attackers are actively exploiting the high‑severity IIS2Bleed flaw in the Windows HTTP.sys kernel driver, which was recently patched.
-_Why it matters:_ Active exploitation puts Windows servers at immediate risk of compromise.
-_Suggested action:_ Apply the latest Windows patch immediately and monitor for related indicators of compromise.
-[Source](https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/)
+🔴 **[Security / Critical] Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft**
+Flaws in the LiteLLM proxy allow any caller with a valid key to gain full administrative control of the gateway and read stored secrets, including AI provider API keys and the master key.
+_Why it matters:_ Compromise of the gateway could expose all AI model provider credentials.
+_Suggested action:_ Update to the patched version of LiteLLM immediately.
+[Source](https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html)
 
-🔴 **[Security / Critical] To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17**
-The PHP Foundation announced a critical security release scheduled for 17 December 2026, addressing vulnerabilities across all supported PHP versions.
-_Why it matters:_ Unpatched PHP installations remain exposed to potentially severe vulnerabilities.
-_Suggested action:_ Plan to apply the PHP security update as soon as it is released.
-[Source](https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html)
+🔴 **[Vendor / Critical] New Barracuda ESG vulnerability exploited in zero-day attacks**
+Barracuda Networks disclosed a vulnerability in its Email Security Gateway that was exploited in command‑injection attacks and released patches to fix it.
+_Why it matters:_ Active exploitation could allow attackers to compromise email filtering infrastructure.
+_Suggested action:_ Apply Barracuda’s ESG security patches without delay.
+[Source](https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/)
 
-🔴 **[Vendor / Critical] Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs**
-Attackers exploited a critical flaw in Barracuda Email Security Gateway appliances to gain root access, install persistent malicious files, and erase logs; Barracuda has issued a patch.
-_Why it matters:_ Compromise of email security gateways can lead to widespread data loss and undetected breaches.
-_Suggested action:_ Deploy Barracuda’s patch immediately and audit gateway logs for anomalies.
-[Source](https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html)
+🔴 **[Vendor / Critical] SonicWall warns of critical SMA1000 flaw targeted in attacks**
+SonicWall warned that a critical authentication‑bypass flaw in its SMA1000 appliance is being actively targeted despite a patch released on Thursday.
+_Why it matters:_ Exploitation could allow attackers to bypass authentication on the appliance.
+_Suggested action:_ Deploy SonicWall’s SMA1000 patch immediately.
+[Source](https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/)
 
-🟠 **[Vendor / High] TikTok fined $2 bilion in Europe over addictive design**
-The European Commission fined TikTok €1.91 billion for breaching the EU Digital Services Act by not addressing the impact of its addictive design on user well‑being.
-_Why it matters:_ The record fine signals heightened regulatory scrutiny of platform design practices in Europe.
-_Suggested action:_ Review TikTok’s compliance with the DSA and adjust design features accordingly.
-[Source](https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/)
+🟠 **[Security / High] Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors**
+A suspected Iranian espionage campaign used counterfeit Atlantic Council and CBS News webpages to deliver macOS and Windows backdoors targeting think‑tank fellows, former officials, and experts.
+_Why it matters:_ The campaign demonstrates a sophisticated supply‑chain attack against high‑profile individuals.
+_Suggested action:_ Block the malicious domains and alert at‑risk users.
+[Source](https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html)
 
-🟠 **[Security / High] Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers**
-Researchers disclosed a WebRTC‑based skimmer malware on eight sites that abuses the jsDelivr CDN, serving malicious JavaScript disguised as popular libraries and opening a UDP data channel on port 40000.
-_Why it matters:_ Abusing a trusted CDN can expose millions of users to payment‑card theft.
-_Suggested action:_ Scan web assets for malicious scripts and block suspicious CDN content.
-[Source](https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html)
+🟠 **[Vendor / High] Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0**
+The Apache Software Foundation released updates fixing 39 security issues in Apache Traffic Server, including two CVSS 3.1 flaws rated 10.0 that let attackers bypass proxy checks.
+_Why it matters:_ Unpatched servers risk full compromise through hidden request or IP‑rule bypass.
+_Suggested action:_ Upgrade to Traffic Server 9.2.17 or 10.2.2 as soon as possible.
+[Source](https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html)
 
-🟠 **[Windows / High] Microsoft: Users may need to reinstall Windows to fix update failures**
-Microsoft warns that a known issue causing failures when installing the December 2026 security update may require users to reinstall Windows to resolve it.
-_Why it matters:_ Failed updates can leave systems unpatched and vulnerable to attacks.
-_Suggested action:_ Back up data and be prepared to reinstall Windows if the update fails.
-[Source](https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/)
+🟠 **[Security / High] Deloitte data breach exposed info of nearly 390,000 employees**
+Deloitte reported that attackers stole payroll data for nearly 390,000 employees in a September breach.
+_Why it matters:_ The breach exposed sensitive personal and financial information of a large workforce.
+_Suggested action:_ Notify affected employees and strengthen access controls.
+[Source](https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/)
 
-🟠 **[Vendor / High] Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations**
-Google has agreed to a $1 billion FTC settlement for violating the Children’s Online Privacy Protection Rule through its Gemini AI mode.
-_Why it matters:_ The settlement is the largest ever for a child‑privacy violation, highlighting regulatory risk for AI features.
-_Suggested action:_ Audit AI services for compliance with child‑privacy regulations.
-[Source](https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html)
+🟠 **[Security / High] CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal**
+CISA added three vulnerabilities—Ping Identity PingAM, Barracuda ESG, and Drupal Core—to its Known Exploited Vulnerabilities catalog, citing evidence of active attacks.
+_Why it matters:_ Inclusion in the KEV list signals confirmed exploitation in the wild.
+_Suggested action:_ Prioritize remediation of the listed flaws.
+[Source](https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html)
 
-🟠 **[Security / High] New GhostBroker Android malware uses 133 exploits to root devices**
-The GhostBroker Android malware, distributed via a fraudulent investment platform, contains more than 100 exploits to gain root access on infected devices.
-_Why it matters:_ The extensive exploit arsenal dramatically increases the infection risk for Android users.
-_Suggested action:_ Update mobile security solutions and avoid installing apps from untrusted sources.
-[Source](https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/)
+🟠 **[Vendor / High] 1Password links November security breach to fake job interview**
+1Password linked a November breach to attackers who first infected a developer’s computer with malware during a fake job interview.
+_Why it matters:_ Social‑engineering of hiring processes can lead to compromise of password manager infrastructure.
+_Suggested action:_ Review and secure recruitment and developer workstation practices.
+[Source](https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/)
 
-🟡 **[Security / Medium] Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing**
-The TA393 threat cluster has been conducting credential‑phishing campaigns against government, investment, energy, and related organizations in the UAE and Saudi Arabia.
-_Why it matters:_ Targeted phishing increases the risk of espionage and data theft for critical regional sectors.
-_Suggested action:_ Strengthen phishing awareness training and implement multi‑factor authentication for privileged accounts.
-[Source](https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html)
+🟠 **[Vendor / High] 1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft**
+1Password disclosed that an attacker used a stolen developer token to push unreviewed code to a production service and download customer account records.
+_Why it matters:_ The incident resulted in theft of customer account data despite vault encryption.
+_Suggested action:_ Revoke compromised tokens and enforce stricter code‑review controls.
+[Source](https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html)
 
-🔵 **[Security / Information] When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027**
-The article outlines seven predictions about how AI‑driven attackers may change the cybersecurity landscape in 2027, noting recent CISA additions to its exploited‑vulnerabilities catalog.
-_Why it matters:_ The predictions highlight emerging threats that may affect future security planning and need expert review.
-_Suggested action:_ Have security teams evaluate the predictions for relevance to your environment.
-[Source](https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html)
+🔵 **[Security / Information] How to Prove Your AI Guardrails Stop Real Attacks**
+The article discusses the need for security teams to test AI guardrails against real prompt‑injection and jailbreak attacks rather than relying on default configurations.
+_Why it matters:_ Unvalidated AI controls may give attackers a path to bypass defenses.
+_Suggested action:_ Conduct realistic AI security testing on deployed models.
+[Source](https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html)
 
 _Advisory only — no automatic changes were made to any system._

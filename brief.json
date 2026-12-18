@@ -1,92 +1,92 @@
 [
   {
-    "headline": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-    "category": "Windows",
-    "priority": "Critical",
-    "summary": "Microsoft reports that attackers are actively exploiting the high‑severity IIS2Bleed flaw in the Windows HTTP.sys kernel driver, which was recently patched.",
-    "whyItMatters": "Active exploitation puts Windows servers at immediate risk of compromise.",
-    "recommendedAction": "Apply the latest Windows patch immediately and monitor for related indicators of compromise.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
-  },
-  {
-    "headline": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+    "headline": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
     "category": "Security",
     "priority": "Critical",
-    "summary": "The PHP Foundation announced a critical security release scheduled for 17 December 2026, addressing vulnerabilities across all supported PHP versions.",
-    "whyItMatters": "Unpatched PHP installations remain exposed to potentially severe vulnerabilities.",
-    "recommendedAction": "Plan to apply the PHP security update as soon as it is released.",
-    "sourceUrl": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
+    "summary": "Flaws in the LiteLLM proxy allow any caller with a valid key to gain full administrative control of the gateway and read stored secrets, including AI provider API keys and the master key.",
+    "whyItMatters": "Compromise of the gateway could expose all AI model provider credentials.",
+    "recommendedAction": "Update to the patched version of LiteLLM immediately.",
+    "sourceUrl": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
   },
   {
-    "headline": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+    "headline": "New Barracuda ESG vulnerability exploited in zero-day attacks",
     "category": "Vendor",
     "priority": "Critical",
-    "summary": "Attackers exploited a critical flaw in Barracuda Email Security Gateway appliances to gain root access, install persistent malicious files, and erase logs; Barracuda has issued a patch.",
-    "whyItMatters": "Compromise of email security gateways can lead to widespread data loss and undetected breaches.",
-    "recommendedAction": "Deploy Barracuda’s patch immediately and audit gateway logs for anomalies.",
-    "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+    "summary": "Barracuda Networks disclosed a vulnerability in its Email Security Gateway that was exploited in command‑injection attacks and released patches to fix it.",
+    "whyItMatters": "Active exploitation could allow attackers to compromise email filtering infrastructure.",
+    "recommendedAction": "Apply Barracuda’s ESG security patches without delay.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
   },
   {
-    "headline": "TikTok fined $2 bilion in Europe over addictive design",
+    "headline": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+    "category": "Vendor",
+    "priority": "Critical",
+    "summary": "SonicWall warned that a critical authentication‑bypass flaw in its SMA1000 appliance is being actively targeted despite a patch released on Thursday.",
+    "whyItMatters": "Exploitation could allow attackers to bypass authentication on the appliance.",
+    "recommendedAction": "Deploy SonicWall’s SMA1000 patch immediately.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
+  },
+  {
+    "headline": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+    "category": "Security",
+    "priority": "High",
+    "summary": "A suspected Iranian espionage campaign used counterfeit Atlantic Council and CBS News webpages to deliver macOS and Windows backdoors targeting think‑tank fellows, former officials, and experts.",
+    "whyItMatters": "The campaign demonstrates a sophisticated supply‑chain attack against high‑profile individuals.",
+    "recommendedAction": "Block the malicious domains and alert at‑risk users.",
+    "sourceUrl": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html"
+  },
+  {
+    "headline": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
     "category": "Vendor",
     "priority": "High",
-    "summary": "The European Commission fined TikTok €1.91 billion for breaching the EU Digital Services Act by not addressing the impact of its addictive design on user well‑being.",
-    "whyItMatters": "The record fine signals heightened regulatory scrutiny of platform design practices in Europe.",
-    "recommendedAction": "Review TikTok’s compliance with the DSA and adjust design features accordingly.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/"
+    "summary": "The Apache Software Foundation released updates fixing 39 security issues in Apache Traffic Server, including two CVSS 3.1 flaws rated 10.0 that let attackers bypass proxy checks.",
+    "whyItMatters": "Unpatched servers risk full compromise through hidden request or IP‑rule bypass.",
+    "recommendedAction": "Upgrade to Traffic Server 9.2.17 or 10.2.2 as soon as possible.",
+    "sourceUrl": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html"
   },
   {
-    "headline": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+    "headline": "Deloitte data breach exposed info of nearly 390,000 employees",
     "category": "Security",
     "priority": "High",
-    "summary": "Researchers disclosed a WebRTC‑based skimmer malware on eight sites that abuses the jsDelivr CDN, serving malicious JavaScript disguised as popular libraries and opening a UDP data channel on port 40000.",
-    "whyItMatters": "Abusing a trusted CDN can expose millions of users to payment‑card theft.",
-    "recommendedAction": "Scan web assets for malicious scripts and block suspicious CDN content.",
-    "sourceUrl": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html"
+    "summary": "Deloitte reported that attackers stole payroll data for nearly 390,000 employees in a September breach.",
+    "whyItMatters": "The breach exposed sensitive personal and financial information of a large workforce.",
+    "recommendedAction": "Notify affected employees and strengthen access controls.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
   },
   {
-    "headline": "Microsoft: Users may need to reinstall Windows to fix update failures",
-    "category": "Windows",
+    "headline": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+    "category": "Security",
     "priority": "High",
-    "summary": "Microsoft warns that a known issue causing failures when installing the December 2026 security update may require users to reinstall Windows to resolve it.",
-    "whyItMatters": "Failed updates can leave systems unpatched and vulnerable to attacks.",
-    "recommendedAction": "Back up data and be prepared to reinstall Windows if the update fails.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/"
+    "summary": "CISA added three vulnerabilities—Ping Identity PingAM, Barracuda ESG, and Drupal Core—to its Known Exploited Vulnerabilities catalog, citing evidence of active attacks.",
+    "whyItMatters": "Inclusion in the KEV list signals confirmed exploitation in the wild.",
+    "recommendedAction": "Prioritize remediation of the listed flaws.",
+    "sourceUrl": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
   },
   {
-    "headline": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+    "headline": "1Password links November security breach to fake job interview",
     "category": "Vendor",
     "priority": "High",
-    "summary": "Google has agreed to a $1 billion FTC settlement for violating the Children’s Online Privacy Protection Rule through its Gemini AI mode.",
-    "whyItMatters": "The settlement is the largest ever for a child‑privacy violation, highlighting regulatory risk for AI features.",
-    "recommendedAction": "Audit AI services for compliance with child‑privacy regulations.",
-    "sourceUrl": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html"
+    "summary": "1Password linked a November breach to attackers who first infected a developer’s computer with malware during a fake job interview.",
+    "whyItMatters": "Social‑engineering of hiring processes can lead to compromise of password manager infrastructure.",
+    "recommendedAction": "Review and secure recruitment and developer workstation practices.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
   },
   {
-    "headline": "New GhostBroker Android malware uses 133 exploits to root devices",
-    "category": "Security",
+    "headline": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+    "category": "Vendor",
     "priority": "High",
-    "summary": "The GhostBroker Android malware, distributed via a fraudulent investment platform, contains more than 100 exploits to gain root access on infected devices.",
-    "whyItMatters": "The extensive exploit arsenal dramatically increases the infection risk for Android users.",
-    "recommendedAction": "Update mobile security solutions and avoid installing apps from untrusted sources.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/"
+    "summary": "1Password disclosed that an attacker used a stolen developer token to push unreviewed code to a production service and download customer account records.",
+    "whyItMatters": "The incident resulted in theft of customer account data despite vault encryption.",
+    "recommendedAction": "Revoke compromised tokens and enforce stricter code‑review controls.",
+    "sourceUrl": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
   },
   {
-    "headline": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-    "category": "Security",
-    "priority": "Medium",
-    "summary": "The TA393 threat cluster has been conducting credential‑phishing campaigns against government, investment, energy, and related organizations in the UAE and Saudi Arabia.",
-    "whyItMatters": "Targeted phishing increases the risk of espionage and data theft for critical regional sectors.",
-    "recommendedAction": "Strengthen phishing awareness training and implement multi‑factor authentication for privileged accounts.",
-    "sourceUrl": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"
-  },
-  {
-    "headline": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+    "headline": "How to Prove Your AI Guardrails Stop Real Attacks",
     "category": "Security",
     "priority": "Information",
-    "summary": "The article outlines seven predictions about how AI‑driven attackers may change the cybersecurity landscape in 2027, noting recent CISA additions to its exploited‑vulnerabilities catalog.",
-    "whyItMatters": "The predictions highlight emerging threats that may affect future security planning and need expert review.",
-    "recommendedAction": "Have security teams evaluate the predictions for relevance to your environment.",
-    "sourceUrl": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html"
+    "summary": "The article discusses the need for security teams to test AI guardrails against real prompt‑injection and jailbreak attacks rather than relying on default configurations.",
+    "whyItMatters": "Unvalidated AI controls may give attackers a path to bypass defenses.",
+    "recommendedAction": "Conduct realistic AI security testing on deployed models.",
+    "sourceUrl": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html"
   }
 ]
