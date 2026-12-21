@@ -1,63 +1,63 @@
-**AI Daily IT Intelligence Brief — 2026-12-18**
+**AI Daily IT Intelligence Brief — 2026-12-21**
 
-🔴 **[Security / Critical] Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft**
-Flaws in the LiteLLM proxy allow any caller with a valid key to gain full administrative control of the gateway and read stored secrets, including AI provider API keys and the master key.
-_Why it matters:_ Compromise of the gateway could expose all AI model provider credentials.
-_Suggested action:_ Update to the patched version of LiteLLM immediately.
-[Source](https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html)
+🟠 **[Security / High] LastPass warns of new phishing attacks targeting master passwords**
+LastPass alerts users to a phishing campaign that impersonates security notifications to steal master passwords and MFA codes.
+_Why it matters:_ Compromise of master passwords and MFA codes could give attackers full account control.
+_Suggested action:_ Verify any security notifications and avoid clicking suspicious links.
+[Source](https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/)
 
-🔴 **[Vendor / Critical] New Barracuda ESG vulnerability exploited in zero-day attacks**
-Barracuda Networks disclosed a vulnerability in its Email Security Gateway that was exploited in command‑injection attacks and released patches to fix it.
-_Why it matters:_ Active exploitation could allow attackers to compromise email filtering infrastructure.
-_Suggested action:_ Apply Barracuda’s ESG security patches without delay.
-[Source](https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/)
+🟠 **[Vendor / High] Coinbase data breach exposes customer KYC verification information**
+Coinbase reports that attackers compromised identity verification provider AU10TIX, stealing customers' KYC verification data.
+_Why it matters:_ Exposure of KYC data puts customers at risk of identity theft and fraud.
+_Suggested action:_ Prompt affected users to monitor accounts and consider additional verification steps.
+[Source](https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/)
 
-🔴 **[Vendor / Critical] SonicWall warns of critical SMA1000 flaw targeted in attacks**
-SonicWall warned that a critical authentication‑bypass flaw in its SMA1000 appliance is being actively targeted despite a patch released on Thursday.
-_Why it matters:_ Exploitation could allow attackers to bypass authentication on the appliance.
-_Suggested action:_ Deploy SonicWall’s SMA1000 patch immediately.
-[Source](https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/)
+🟠 **[Security / High] Nestlé data breach exposed information of 1 million accounts**
+A breach of Nestlé’s systems exposed email addresses and personal information of over one million accounts, according to Have I Been Pwned.
+_Why it matters:_ Leak of personal data affects a large user base and may lead to phishing attacks.
+_Suggested action:_ Notify affected users and require password resets for compromised accounts.
+[Source](https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/)
 
-🟠 **[Security / High] Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors**
-A suspected Iranian espionage campaign used counterfeit Atlantic Council and CBS News webpages to deliver macOS and Windows backdoors targeting think‑tank fellows, former officials, and experts.
-_Why it matters:_ The campaign demonstrates a sophisticated supply‑chain attack against high‑profile individuals.
-_Suggested action:_ Block the malicious domains and alert at‑risk users.
-[Source](https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html)
+🟠 **[Windows / High] Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer**
+Researchers found nearly 5,000 counterfeit AI agent skills on skills.sh that promote a Windows infostealer, inflating rankings through artificial install counts.
+_Why it matters:_ The fake AI skills can silently install malware on Windows PCs, compromising data.
+_Suggested action:_ Block installation of untrusted AI skills and scan for the infostealer.
+[Source](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html)
 
-🟠 **[Vendor / High] Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0**
-The Apache Software Foundation released updates fixing 39 security issues in Apache Traffic Server, including two CVSS 3.1 flaws rated 10.0 that let attackers bypass proxy checks.
-_Why it matters:_ Unpatched servers risk full compromise through hidden request or IP‑rule bypass.
-_Suggested action:_ Upgrade to Traffic Server 9.2.17 or 10.2.2 as soon as possible.
-[Source](https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html)
+🟠 **[Security / High] European railway operator Eurostar discloses data breach**
+Eurostar disclosed a data breach in which hackers accessed an undisclosed number of customer records.
+_Why it matters:_ Customer data breach may lead to privacy violations and regulatory penalties.
+_Suggested action:_ Initiate breach response procedures and inform customers of the incident.
+[Source](https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/)
 
-🟠 **[Security / High] Deloitte data breach exposed info of nearly 390,000 employees**
-Deloitte reported that attackers stole payroll data for nearly 390,000 employees in a September breach.
-_Why it matters:_ The breach exposed sensitive personal and financial information of a large workforce.
-_Suggested action:_ Notify affected employees and strengthen access controls.
-[Source](https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/)
+🟠 **[Security / High] Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps**
+A fraudulent investment platform, AuroraEx, distributes Android and iOS malware families that target more than 150 cryptocurrency wallet apps.
+_Why it matters:_ Malware targeting crypto wallets threatens financial assets of many users.
+_Suggested action:_ Advise users to avoid the fraudulent platform and update devices with security patches.
+[Source](https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html)
 
-🟠 **[Security / High] CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal**
-CISA added three vulnerabilities—Ping Identity PingAM, Barracuda ESG, and Drupal Core—to its Known Exploited Vulnerabilities catalog, citing evidence of active attacks.
-_Why it matters:_ Inclusion in the KEV list signals confirmed exploitation in the wild.
-_Suggested action:_ Prioritize remediation of the listed flaws.
-[Source](https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html)
+🟡 **[Security / Medium] Why Infostealer-Stolen Passwords Outlive the Infection**
+Specops Software explains why passwords harvested by infostealers can remain usable for months or years after the original infection is cleared.
+_Why it matters:_ Stolen credentials can be leveraged long after infection, extending the breach impact.
+_Suggested action:_ Implement continuous credential monitoring and enforce password rotation.
+[Source](https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/)
 
-🟠 **[Vendor / High] 1Password links November security breach to fake job interview**
-1Password linked a November breach to attackers who first infected a developer’s computer with malware during a fake job interview.
-_Why it matters:_ Social‑engineering of hiring processes can lead to compromise of password manager infrastructure.
-_Suggested action:_ Review and secure recruitment and developer workstation practices.
-[Source](https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/)
+🟡 **[Security / Medium] Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests**
+Unmerged pull requests were used to inject malicious code into builds of Gemini CLI and other open‑source projects, exposing API keys and other assets.
+_Why it matters:_ Malicious code in build pipelines can propagate to downstream users, undermining trust.
+_Suggested action:_ Secure CI pipelines by restricting PR merges and auditing build artifacts.
+[Source](https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html)
 
-🟠 **[Vendor / High] 1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft**
-1Password disclosed that an attacker used a stolen developer token to push unreviewed code to a production service and download customer account records.
-_Why it matters:_ The incident resulted in theft of customer account data despite vault encryption.
-_Suggested action:_ Revoke compromised tokens and enforce stricter code‑review controls.
-[Source](https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html)
+🔵 **[Security / Information] ⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More**
+The Hacker News recap highlights recent threats including WeChat 0‑click attacks, Microsoft 365 spoofing, Redis vulnerabilities, and AI‑based passcode guessing.
+_Why it matters:_ The collection of diverse threats underscores the need for broad security vigilance.
+_Suggested action:_ Review the full recap for specific mitigation steps relevant to your environment.
+[Source](https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html)
 
-🔵 **[Security / Information] How to Prove Your AI Guardrails Stop Real Attacks**
-The article discusses the need for security teams to test AI guardrails against real prompt‑injection and jailbreak attacks rather than relying on default configurations.
-_Why it matters:_ Unvalidated AI controls may give attackers a path to bypass defenses.
-_Suggested action:_ Conduct realistic AI security testing on deployed models.
-[Source](https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html)
+🔵 **[Security / Information] Your Post-Quantum Migration Needs Five Deadlines**
+Experts outline five upcoming deadlines for post‑quantum migration, noting NIST and Chrome timelines and recent AI‑driven cryptography research.
+_Why it matters:_ Missing quantum‑resistant deadlines could leave systems vulnerable to future attacks.
+_Suggested action:_ Develop a migration plan to adopt quantum‑resistant cryptography before the deadlines.
+[Source](https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html)
 
 _Advisory only — no automatic changes were made to any system._
