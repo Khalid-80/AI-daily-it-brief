@@ -1,63 +1,63 @@
-**AI Daily IT Intelligence Brief — 2026-12-21**
+**AI Daily IT Intelligence Brief — 2026-12-22**
 
-🟠 **[Security / High] LastPass warns of new phishing attacks targeting master passwords**
-LastPass alerts users to a phishing campaign that impersonates security notifications to steal master passwords and MFA codes.
-_Why it matters:_ Compromise of master passwords and MFA codes could give attackers full account control.
-_Suggested action:_ Verify any security notifications and avoid clicking suspicious links.
-[Source](https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/)
+🔴 **[Vendor / Critical] Apple patches MobileBackup zero-day flaw exploited in attacks**
+Apple released updates fixing a high‑severity MobileBackup zero‑day that was used in “extremely sophisticated” targeted attacks on iOS devices.
+_Why it matters:_ Unpatched devices remain vulnerable to active exploitation, risking data compromise.
+_Suggested action:_ Deploy the Apple security updates immediately to all iOS devices.
+[Source](https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/)
 
-🟠 **[Vendor / High] Coinbase data breach exposes customer KYC verification information**
-Coinbase reports that attackers compromised identity verification provider AU10TIX, stealing customers' KYC verification data.
-_Why it matters:_ Exposure of KYC data puts customers at risk of identity theft and fraud.
-_Suggested action:_ Prompt affected users to monitor accounts and consider additional verification steps.
-[Source](https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/)
+🔴 **[Vendor / Critical] OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access**
+OpenWrt released version 25.12.7 fixing a critical flaw in its uhttpd web server that allowed unauthenticated remote command execution as root via the router’s web interface.
+_Why it matters:_ Unpatched routers could be compromised to gain full network control.
+_Suggested action:_ Upgrade OpenWrt routers to version 25.12.7 promptly.
+[Source](https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html)
 
-🟠 **[Security / High] Nestlé data breach exposed information of 1 million accounts**
-A breach of Nestlé’s systems exposed email addresses and personal information of over one million accounts, according to Have I Been Pwned.
-_Why it matters:_ Leak of personal data affects a large user base and may lead to phishing attacks.
-_Suggested action:_ Notify affected users and require password resets for compromised accounts.
-[Source](https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/)
+🔴 **[Vendor / Critical] Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks**
+Apple issued iOS and iPadOS updates addressing CVE‑2026‑145459, a MobileBackup vulnerability that could allow arbitrary code execution and was suspected of being used in targeted attacks.
+_Why it matters:_ Devices lacking the patch remain at risk of exploitation by sophisticated attackers.
+_Suggested action:_ Apply the latest iOS/iPadOS updates immediately.
+[Source](https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html)
 
-🟠 **[Windows / High] Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer**
-Researchers found nearly 5,000 counterfeit AI agent skills on skills.sh that promote a Windows infostealer, inflating rankings through artificial install counts.
-_Why it matters:_ The fake AI skills can silently install malware on Windows PCs, compromising data.
-_Suggested action:_ Block installation of untrusted AI skills and scan for the infostealer.
-[Source](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html)
+🟠 **[Security / High] Archetyp dark web marketplace admin gets nine years in prison**
+The founder of Archetyp Market, the world’s largest dark web drug marketplace before its June 2025 shutdown, was sentenced to nine years in prison in Germany.
+_Why it matters:_ Demonstrates law enforcement’s increasing ability to prosecute dark web operators, impacting cybercrime ecosystems.
+_Suggested action:_ Monitor dark web threat intel for shifts in marketplace activity.
+[Source](https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/)
 
-🟠 **[Security / High] European railway operator Eurostar discloses data breach**
-Eurostar disclosed a data breach in which hackers accessed an undisclosed number of customer records.
-_Why it matters:_ Customer data breach may lead to privacy violations and regulatory penalties.
-_Suggested action:_ Initiate breach response procedures and inform customers of the incident.
-[Source](https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/)
+🟠 **[Vendor / High] Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities**
+Anthropic and OpenAI released new AI models, Claude Opus 5.6 and Sonnet 5.6, touted as major improvements with stronger offensive cyber capabilities, following Google’s Gemini Titanium release.
+_Why it matters:_ Advanced AI models could be misused for sophisticated cyber attacks, raising threat landscape concerns.
+_Suggested action:_ Update AI usage policies and monitor for abuse of these models.
+[Source](https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html)
 
-🟠 **[Security / High] Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps**
-A fraudulent investment platform, AuroraEx, distributes Android and iOS malware families that target more than 150 cryptocurrency wallet apps.
-_Why it matters:_ Malware targeting crypto wallets threatens financial assets of many users.
-_Suggested action:_ Advise users to avoid the fraudulent platform and update devices with security patches.
-[Source](https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html)
+🟠 **[Vendor / High] Ivanti shuts down ITSM cloud services after AI-driven cyberattack**
+Ivanti suspended all IT Service Management cloud environments after an AI‑powered cyberattack impacted its Washington data center region.
+_Why it matters:_ Highlights the emerging risk of AI‑driven attacks against critical IT service platforms.
+_Suggested action:_ Review and harden AI‑related security controls for cloud services.
+[Source](https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/)
 
-🟡 **[Security / Medium] Why Infostealer-Stolen Passwords Outlive the Infection**
-Specops Software explains why passwords harvested by infostealers can remain usable for months or years after the original infection is cleared.
-_Why it matters:_ Stolen credentials can be leveraged long after infection, extending the breach impact.
-_Suggested action:_ Implement continuous credential monitoring and enforce password rotation.
-[Source](https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/)
+🟠 **[Microsoft 365 / High] Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign**
+Microsoft disclosed an AI‑assisted campaign, Storm‑3429, that abused Ivanti service‑principal credentials in Entra ID tenants since Dec 19 2026.
+_Why it matters:_ Credential abuse in cloud identities can lead to widespread unauthorized access.
+_Suggested action:_ Review and rotate affected service‑principal credentials and enforce MFA.
+[Source](https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html)
 
-🟡 **[Security / Medium] Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests**
-Unmerged pull requests were used to inject malicious code into builds of Gemini CLI and other open‑source projects, exposing API keys and other assets.
-_Why it matters:_ Malicious code in build pipelines can propagate to downstream users, undermining trust.
-_Suggested action:_ Secure CI pipelines by restricting PR merges and auditing build artifacts.
-[Source](https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html)
+🟡 **[Vendor / Medium] Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym**
+Tophant Technology detailed MopMonk-DS-1.0-Preview, a domain‑specific LLM designed for authorized red‑teaming and vulnerability validation, achieving a 58% score improvement on ExploitGym.
+_Why it matters:_ Demonstrates rapid advancement in AI tools for penetration testing, which could be leveraged maliciously.
+_Suggested action:_ Assess the model’s capabilities and enforce strict access controls.
+[Source](https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html)
 
-🔵 **[Security / Information] ⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More**
-The Hacker News recap highlights recent threats including WeChat 0‑click attacks, Microsoft 365 spoofing, Redis vulnerabilities, and AI‑based passcode guessing.
-_Why it matters:_ The collection of diverse threats underscores the need for broad security vigilance.
-_Suggested action:_ Review the full recap for specific mitigation steps relevant to your environment.
-[Source](https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html)
+🟡 **[Security / Medium] US charges ShinyHunters members with operating BreachForums hacker forum**
+The U.S. Department of Justice charged two French nationals for their roles in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum.
+_Why it matters:_ Signals increased legal pressure on cybercrime infrastructure, potentially disrupting illicit activities.
+_Suggested action:_ Update threat intel feeds to reflect the takedown and monitor related actors.
+[Source](https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/)
 
-🔵 **[Security / Information] Your Post-Quantum Migration Needs Five Deadlines**
-Experts outline five upcoming deadlines for post‑quantum migration, noting NIST and Chrome timelines and recent AI‑driven cryptography research.
-_Why it matters:_ Missing quantum‑resistant deadlines could leave systems vulnerable to future attacks.
-_Suggested action:_ Develop a migration plan to adopt quantum‑resistant cryptography before the deadlines.
-[Source](https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html)
+🟡 **[Security / Medium] U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies**
+The DOJ unsealed an indictment charging two members of the ShinyHunters group with hacking and extorting over 60 companies.
+_Why it matters:_ Highlights the scale of ShinyHunters’ operations and potential exposure of many organizations.
+_Suggested action:_ Verify if your organization was among the affected and conduct breach assessments.
+[Source](https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html)
 
 _Advisory only — no automatic changes were made to any system._
