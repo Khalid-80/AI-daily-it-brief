@@ -1,92 +1,92 @@
 [
   {
-    "headline": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-    "category": "Vendor",
+    "headline": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+    "category": "Security",
     "priority": "Critical",
-    "summary": "Apple released updates fixing a high‑severity MobileBackup zero‑day that was used in “extremely sophisticated” targeted attacks on iOS devices.",
-    "whyItMatters": "Unpatched devices remain vulnerable to active exploitation, risking data compromise.",
-    "recommendedAction": "Deploy the Apple security updates immediately to all iOS devices.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"
+    "summary": "A DNSSEC validation flaw lets BIND, Knot Resolver, and PowerDNS Recursor return forged, authenticated answers for nonexistent names using only a signed attacker domain.",
+    "whyItMatters": "Exploiting this could redirect traffic to malicious sites without needing a man‑in‑the‑middle.",
+    "recommendedAction": "Apply vendor patches and audit resolver configurations immediately.",
+    "sourceUrl": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html"
   },
   {
-    "headline": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+    "headline": "ServiceNow warns of AI Platform zero-day exploited in attacks",
     "category": "Vendor",
     "priority": "Critical",
-    "summary": "OpenWrt released version 25.12.7 fixing a critical flaw in its uhttpd web server that allowed unauthenticated remote command execution as root via the router’s web interface.",
-    "whyItMatters": "Unpatched routers could be compromised to gain full network control.",
-    "recommendedAction": "Upgrade OpenWrt routers to version 25.12.7 promptly.",
-    "sourceUrl": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
+    "summary": "ServiceNow warned of a critical‑severity zero‑day vulnerability in its AI Platform that is being exploited in the wild.",
+    "whyItMatters": "Exploitation could allow attackers to compromise ServiceNow environments.",
+    "recommendedAction": "Apply the provided patch immediately and review for signs of compromise.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
   },
   {
-    "headline": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-    "category": "Vendor",
-    "priority": "Critical",
-    "summary": "Apple issued iOS and iPadOS updates addressing CVE‑2026‑145459, a MobileBackup vulnerability that could allow arbitrary code execution and was suspected of being used in targeted attacks.",
-    "whyItMatters": "Devices lacking the patch remain at risk of exploitation by sophisticated attackers.",
-    "recommendedAction": "Apply the latest iOS/iPadOS updates immediately.",
-    "sourceUrl": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
-  },
-  {
-    "headline": "Archetyp dark web marketplace admin gets nine years in prison",
+    "headline": "Game marketplace itch.io discloses data breach affecting early users",
     "category": "Security",
     "priority": "High",
-    "summary": "The founder of Archetyp Market, the world’s largest dark web drug marketplace before its June 2025 shutdown, was sentenced to nine years in prison in Germany.",
-    "whyItMatters": "Demonstrates law enforcement’s increasing ability to prosecute dark web operators, impacting cybercrime ecosystems.",
-    "recommendedAction": "Monitor dark web threat intel for shifts in marketplace activity.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/"
+    "summary": "Itch.io disclosed a breach where attackers stole account information from users registered before April 2015 and obtained website source code from an older server.",
+    "whyItMatters": "Compromised credentials and source code could expose early users to credential stuffing and reveal platform internals.",
+    "recommendedAction": "Notify affected users to change passwords and monitor for suspicious activity.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
   },
   {
-    "headline": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+    "headline": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+    "category": "Security",
+    "priority": "High",
+    "summary": "The Linux kernel project released 548 CVEs in one day, including a 14‑year‑old TUN driver flaw that allows unprivileged users to read kernel memory.",
+    "whyItMatters": "Unpatched kernels could allow local attackers to steal sensitive data from memory.",
+    "recommendedAction": "Update systems to the latest stable kernel releases that include the fixes.",
+    "sourceUrl": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html"
+  },
+  {
+    "headline": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
     "category": "Vendor",
     "priority": "High",
-    "summary": "Anthropic and OpenAI released new AI models, Claude Opus 5.6 and Sonnet 5.6, touted as major improvements with stronger offensive cyber capabilities, following Google’s Gemini Titanium release.",
-    "whyItMatters": "Advanced AI models could be misused for sophisticated cyber attacks, raising threat landscape concerns.",
-    "recommendedAction": "Update AI usage policies and monitor for abuse of these models.",
-    "sourceUrl": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
+    "summary": "Redis confirmed that credentials exposed in a recent breach were used for unauthorized access, and while access has been restricted, attempts continue.",
+    "whyItMatters": "Active misuse of leaked credentials could compromise customer data and services.",
+    "recommendedAction": "Rotate all Redis credentials and monitor for suspicious activity.",
+    "sourceUrl": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
   },
   {
-    "headline": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+    "headline": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+    "category": "Security",
+    "priority": "High",
+    "summary": "A group deployed the Coruna and DarkSword exploit chains on nine news sites across several countries, targeting iPhone passwords, messages, and crypto wallets.",
+    "whyItMatters": "Visitors to compromised sites risk credential theft and financial loss.",
+    "recommendedAction": "Block access to affected domains and ensure devices have latest security patches.",
+    "sourceUrl": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
+  },
+  {
+    "headline": "Financial services giant Voya discloses data breach affecting advisors",
+    "category": "Security",
+    "priority": "High",
+    "summary": "Voya Financial disclosed a breach where attackers accessed online portals and stole personal information of thousands of financial advisors.",
+    "whyItMatters": "Compromised advisor data could lead to identity theft and fraud.",
+    "recommendedAction": "Inform affected advisors to change passwords and monitor accounts.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
+  },
+  {
+    "headline": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
     "category": "Vendor",
     "priority": "High",
-    "summary": "Ivanti suspended all IT Service Management cloud environments after an AI‑powered cyberattack impacted its Washington data center region.",
-    "whyItMatters": "Highlights the emerging risk of AI‑driven attacks against critical IT service platforms.",
-    "recommendedAction": "Review and harden AI‑related security controls for cloud services.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+    "summary": "After a breach of Scylla Cloud, attackers reused stolen credentials that had been deleted from Jenkins, regaining access to the service.",
+    "whyItMatters": "Credential reuse can undermine remediation efforts and expose cloud databases.",
+    "recommendedAction": "Revoke all compromised credentials and enforce multi‑factor authentication.",
+    "sourceUrl": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
   },
   {
-    "headline": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+    "headline": "Why Helpdesk Verification Has to Work Both Ways",
     "category": "Microsoft 365",
-    "priority": "High",
-    "summary": "Microsoft disclosed an AI‑assisted campaign, Storm‑3429, that abused Ivanti service‑principal credentials in Entra ID tenants since Dec 19 2026.",
-    "whyItMatters": "Credential abuse in cloud identities can lead to widespread unauthorized access.",
-    "recommendedAction": "Review and rotate affected service‑principal credentials and enforce MFA.",
-    "sourceUrl": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
+    "priority": "Information",
+    "summary": "The article discusses the need for two‑way verification of helpdesk requests in Microsoft Teams to prevent social‑engineering attacks.",
+    "whyItMatters": "Improper verification can lead to credential theft or unauthorized remote access.",
+    "recommendedAction": "Implement strict verification procedures for all helpdesk interactions.",
+    "sourceUrl": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html"
   },
   {
-    "headline": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-    "category": "Vendor",
-    "priority": "Medium",
-    "summary": "Tophant Technology detailed MopMonk-DS-1.0-Preview, a domain‑specific LLM designed for authorized red‑teaming and vulnerability validation, achieving a 58% score improvement on ExploitGym.",
-    "whyItMatters": "Demonstrates rapid advancement in AI tools for penetration testing, which could be leveraged maliciously.",
-    "recommendedAction": "Assess the model’s capabilities and enforce strict access controls.",
-    "sourceUrl": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html"
-  },
-  {
-    "headline": "US charges ShinyHunters members with operating BreachForums hacker forum",
+    "headline": "Man pleads guilty to laundering crypto stolen in $190 million heist",
     "category": "Security",
-    "priority": "Medium",
-    "summary": "The U.S. Department of Justice charged two French nationals for their roles in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum.",
-    "whyItMatters": "Signals increased legal pressure on cybercrime infrastructure, potentially disrupting illicit activities.",
-    "recommendedAction": "Update threat intel feeds to reflect the takedown and monitor related actors.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"
-  },
-  {
-    "headline": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-    "category": "Security",
-    "priority": "Medium",
-    "summary": "The DOJ unsealed an indictment charging two members of the ShinyHunters group with hacking and extorting over 60 companies.",
-    "whyItMatters": "Highlights the scale of ShinyHunters’ operations and potential exposure of many organizations.",
-    "recommendedAction": "Verify if your organization was among the affected and conduct breach assessments.",
-    "sourceUrl": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html"
+    "priority": "Information",
+    "summary": "A dual Israeli‑Russian citizen pleaded guilty to laundering nearly $3 million from the 2022 Nomad Bridge cryptocurrency heist.",
+    "whyItMatters": "The case highlights ongoing risks and law‑enforcement focus on crypto theft.",
+    "recommendedAction": "Monitor for related illicit crypto activity and strengthen anti‑money‑laundering controls.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/"
   }
 ]
