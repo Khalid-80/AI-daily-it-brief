@@ -1,63 +1,63 @@
-**AI Daily IT Intelligence Brief — 2026-12-23**
+**AI Daily IT Intelligence Brief — 2026-12-24**
 
-🔴 **[Security / Critical] DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers**
-A DNSSEC validation flaw lets BIND, Knot Resolver, and PowerDNS Recursor return forged, authenticated answers for nonexistent names using only a signed attacker domain.
-_Why it matters:_ Exploiting this could redirect traffic to malicious sites without needing a man‑in‑the‑middle.
-_Suggested action:_ Apply vendor patches and audit resolver configurations immediately.
-[Source](https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html)
+🔴 **[Windows / Critical] Microsoft shares mitigations for unpatched Windows SMB flaw**
+Microsoft issued mitigations for an unpatched SMB protocol flaw that allows attackers to read, modify, or delete shared files without credentials.
+_Why it matters:_ The vulnerability could lead to widespread data compromise across Windows networks.
+_Suggested action:_ Deploy Microsoft’s recommended mitigations immediately.
+[Source](https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/)
 
-🔴 **[Vendor / Critical] ServiceNow warns of AI Platform zero-day exploited in attacks**
-ServiceNow warned of a critical‑severity zero‑day vulnerability in its AI Platform that is being exploited in the wild.
-_Why it matters:_ Exploitation could allow attackers to compromise ServiceNow environments.
-_Suggested action:_ Apply the provided patch immediately and review for signs of compromise.
-[Source](https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/)
+🔴 **[Vendor / Critical] MongoDB warns of critical flaw enabling admin password resets**
+MongoDB disclosed a critical Ops Manager vulnerability that permits attackers to reset the Global Owner password and obtain full admin rights.
+_Why it matters:_ Full administrative control can be taken over, compromising all managed databases.
+_Suggested action:_ Apply the patch and rotate admin passwords.
+[Source](https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/)
 
-🟠 **[Security / High] Game marketplace itch.io discloses data breach affecting early users**
-Itch.io disclosed a breach where attackers stole account information from users registered before April 2015 and obtained website source code from an older server.
-_Why it matters:_ Compromised credentials and source code could expose early users to credential stuffing and reveal platform internals.
-_Suggested action:_ Notify affected users to change passwords and monitor for suspicious activity.
-[Source](https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/)
+🔴 **[Vendor / Critical] Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw**
+Three critical vulnerabilities, including a CVSS 10.0 command‑execution flaw, are being actively exploited in Trellix HX appliances.
+_Why it matters:_ Active exploitation can lead to full compromise of security appliances.
+_Suggested action:_ Apply vendor patches and isolate affected devices.
+[Source](https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html)
 
-🟠 **[Security / High] 548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability**
-The Linux kernel project released 548 CVEs in one day, including a 14‑year‑old TUN driver flaw that allows unprivileged users to read kernel memory.
-_Why it matters:_ Unpatched kernels could allow local attackers to steal sensitive data from memory.
-_Suggested action:_ Update systems to the latest stable kernel releases that include the fixes.
-[Source](https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html)
+🔴 **[Windows / Critical] Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server**
+Microsoft warned that an unpatched SMB signing flaw in Windows 11 and Server allows attackers to forge session traffic and access files without a server account.
+_Why it matters:_ Undermines SMB signing, exposing critical file shares to tampering.
+_Suggested action:_ Deploy Microsoft’s mitigations and monitor SMB traffic.
+[Source](https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html)
 
-🟠 **[Vendor / High] Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach**
-Redis confirmed that credentials exposed in a recent breach were used for unauthorized access, and while access has been restricted, attempts continue.
-_Why it matters:_ Active misuse of leaked credentials could compromise customer data and services.
-_Suggested action:_ Rotate all Redis credentials and monitor for suspicious activity.
-[Source](https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html)
+🔴 **[Vendor / Critical] Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files**
+CISA added four vulnerabilities, including two zero‑days in Quantum CatDV Server, to its KEV catalog after confirming active exploitation.
+_Why it matters:_ Active exploitation of zero‑days can lead to unauthorized admin accounts and file writes.
+_Suggested action:_ Patch the affected Quantum CatDV servers immediately.
+[Source](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html)
 
-🟠 **[Security / High] Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets**
-A group deployed the Coruna and DarkSword exploit chains on nine news sites across several countries, targeting iPhone passwords, messages, and crypto wallets.
-_Why it matters:_ Visitors to compromised sites risk credential theft and financial loss.
-_Suggested action:_ Block access to affected domains and ensure devices have latest security patches.
-[Source](https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html)
+🟠 **[Security / High] Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals**
+Hackers deployed a card‑skimming loader across more than 300 payment pages in eight countries, targeting portals such as parking fines and utilities.
+_Why it matters:_ It puts millions of consumers at risk of credential theft.
+_Suggested action:_ Monitor and remediate compromised payment pages immediately.
+[Source](https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html)
 
-🟠 **[Security / High] Financial services giant Voya discloses data breach affecting advisors**
-Voya Financial disclosed a breach where attackers accessed online portals and stole personal information of thousands of financial advisors.
-_Why it matters:_ Compromised advisor data could lead to identity theft and fraud.
-_Suggested action:_ Inform affected advisors to change passwords and monitor accounts.
-[Source](https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/)
+🟠 **[Vendor / High] KFC Japan warns of data breach affecting up to 17.45 million customers**
+Hackers breached a third‑party cloud analytics service used by KFC Japan, exposing personal data of up to 17.45 million app users.
+_Why it matters:_ Large‑scale exposure of customer information could lead to fraud and reputational damage.
+_Suggested action:_ Notify affected users and enforce stricter third‑party security controls.
+[Source](https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/)
 
-🟠 **[Vendor / High] Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins**
-After a breach of Scylla Cloud, attackers reused stolen credentials that had been deleted from Jenkins, regaining access to the service.
-_Why it matters:_ Credential reuse can undermine remediation efforts and expose cloud databases.
-_Suggested action:_ Revoke all compromised credentials and enforce multi‑factor authentication.
-[Source](https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html)
+🟠 **[Vendor / High] PaperCut NG, MF servers targeted in AI-assisted zero-day attacks**
+PaperCut warns that attackers are using AI tools to exploit complex vulnerability chains in internet‑facing NG and MF printing servers.
+_Why it matters:_ AI‑assisted exploits increase the speed and sophistication of attacks on printing infrastructure.
+_Suggested action:_ Apply available patches and isolate exposed servers.
+[Source](https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/)
 
-🔵 **[Microsoft 365 / Information] Why Helpdesk Verification Has to Work Both Ways**
-The article discusses the need for two‑way verification of helpdesk requests in Microsoft Teams to prevent social‑engineering attacks.
-_Why it matters:_ Improper verification can lead to credential theft or unauthorized remote access.
-_Suggested action:_ Implement strict verification procedures for all helpdesk interactions.
-[Source](https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html)
+🟡 **[Security / Medium] ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories**
+Researchers observed a hijack of a newsroom’s confidential tip line and other threats affecting Australian government sites.
+_Why it matters:_ It highlights ongoing targeting of public‑sector communications.
+_Suggested action:_ Review and secure tip line authentication mechanisms.
+[Source](https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html)
 
-🔵 **[Security / Information] Man pleads guilty to laundering crypto stolen in $190 million heist**
-A dual Israeli‑Russian citizen pleaded guilty to laundering nearly $3 million from the 2022 Nomad Bridge cryptocurrency heist.
-_Why it matters:_ The case highlights ongoing risks and law‑enforcement focus on crypto theft.
-_Suggested action:_ Monitor for related illicit crypto activity and strengthen anti‑money‑laundering controls.
-[Source](https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/)
+🟡 **[Security / Medium] Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure**
+Researchers identified over 40 maliciously crafted Hugging Face repositories used to test attacks on AI model infrastructure.
+_Why it matters:_ It shows a coordinated effort to weaponize open‑source AI resources.
+_Suggested action:_ Audit and block suspicious repositories in your AI pipelines.
+[Source](https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html)
 
 _Advisory only — no automatic changes were made to any system._
