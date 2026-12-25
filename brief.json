@@ -1,92 +1,92 @@
 [
   {
-    "headline": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-    "category": "Windows",
-    "priority": "Critical",
-    "summary": "Microsoft issued mitigations for an unpatched SMB protocol flaw that allows attackers to read, modify, or delete shared files without credentials.",
-    "whyItMatters": "The vulnerability could lead to widespread data compromise across Windows networks.",
-    "recommendedAction": "Deploy Microsoft’s recommended mitigations immediately.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+    "headline": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+    "category": "Security",
+    "priority": "High",
+    "summary": "Researchers identified a rewritten BLINDINGCAN backdoor used by the North Korea‑linked Lazarus Group, featuring X25519 key agreement, ChaCha20 encryption and LZMA compression.",
+    "whyItMatters": "The update shows Lazarus is modernizing its tools, increasing the threat to targeted systems.",
+    "recommendedAction": "Update detection rules and monitor for BLINDINGCAN indicators of compromise.",
+    "sourceUrl": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
   },
   {
-    "headline": "MongoDB warns of critical flaw enabling admin password resets",
+    "headline": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+    "category": "Security",
+    "priority": "High",
+    "summary": "A certificate flaw in iOS allowed nearby attackers to impersonate a device owner via AirDrop and deliver PDFs that opened automatically; Apple fixed it in iOS 27.3.1 (CVE‑2026‑114015).",
+    "whyItMatters": "The vulnerability enabled silent file execution on iPhones, compromising user privacy and device security.",
+    "recommendedAction": "Update iPhones to iOS 27.3.1 or later.",
+    "sourceUrl": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+  },
+  {
+    "headline": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+    "category": "Security",
+    "priority": "High",
+    "summary": "A backdoor inserted into Debian's anacron (versions 2.3‑46 through 2.3‑53) allows execution of a preselected payload with root privileges, affecting Ubuntu and Debian systems.",
+    "whyItMatters": "It provides attackers with persistent root access on many Linux distributions.",
+    "recommendedAction": "Update anacron to a patched version and audit systems for compromise signs.",
+    "sourceUrl": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+  },
+  {
+    "headline": "Singapore healthcare data breach impacts 1.1 million people",
+    "category": "Security",
+    "priority": "High",
+    "summary": "Singapore's NHG Health disclosed a breach affecting about 1.1 million individuals, with indications that threat actors may have leveraged AI tools in the attack.",
+    "whyItMatters": "The large exposure of personal health data raises significant privacy and regulatory concerns.",
+    "recommendedAction": "Notify affected individuals and review security controls, especially around AI‑related threats.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+  },
+  {
+    "headline": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
     "category": "Vendor",
-    "priority": "Critical",
-    "summary": "MongoDB disclosed a critical Ops Manager vulnerability that permits attackers to reset the Global Owner password and obtain full admin rights.",
-    "whyItMatters": "Full administrative control can be taken over, compromising all managed databases.",
-    "recommendedAction": "Apply the patch and rotate admin passwords.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
-  },
-  {
-    "headline": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-    "category": "Vendor",
-    "priority": "Critical",
-    "summary": "Three critical vulnerabilities, including a CVSS 10.0 command‑execution flaw, are being actively exploited in Trellix HX appliances.",
-    "whyItMatters": "Active exploitation can lead to full compromise of security appliances.",
-    "recommendedAction": "Apply vendor patches and isolate affected devices.",
-    "sourceUrl": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
-  },
-  {
-    "headline": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-    "category": "Windows",
-    "priority": "Critical",
-    "summary": "Microsoft warned that an unpatched SMB signing flaw in Windows 11 and Server allows attackers to forge session traffic and access files without a server account.",
-    "whyItMatters": "Undermines SMB signing, exposing critical file shares to tampering.",
-    "recommendedAction": "Deploy Microsoft’s mitigations and monitor SMB traffic.",
-    "sourceUrl": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
-  },
-  {
-    "headline": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-    "category": "Vendor",
-    "priority": "Critical",
-    "summary": "CISA added four vulnerabilities, including two zero‑days in Quantum CatDV Server, to its KEV catalog after confirming active exploitation.",
-    "whyItMatters": "Active exploitation of zero‑days can lead to unauthorized admin accounts and file writes.",
-    "recommendedAction": "Patch the affected Quantum CatDV servers immediately.",
-    "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+    "priority": "High",
+    "summary": "PaperCut reported active exploitation of several zero‑day vulnerabilities in its internet‑facing NG/MF print‑management servers, using AI‑generated multi‑step attacks.",
+    "whyItMatters": "Organizations using PaperCut are at immediate risk of compromise via these unpatched flaws.",
+    "recommendedAction": "Apply available patches and isolate internet‑facing PaperCut servers.",
+    "sourceUrl": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
   },
   {
     "headline": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
     "category": "Security",
     "priority": "High",
-    "summary": "Hackers deployed a card‑skimming loader across more than 300 payment pages in eight countries, targeting portals such as parking fines and utilities.",
-    "whyItMatters": "It puts millions of consumers at risk of credential theft.",
-    "recommendedAction": "Monitor and remediate compromised payment pages immediately.",
+    "summary": "Researchers uncovered a campaign that placed card‑stealing loaders on over 300 payment pages across eight countries, targeting tax, social security and other portals.",
+    "whyItMatters": "The operation exposes millions of users to financial fraud and personal data theft.",
+    "recommendedAction": "Scan and clean affected payment pages and strengthen web‑application security controls.",
     "sourceUrl": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
   },
   {
     "headline": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-    "category": "Vendor",
+    "category": "Security",
     "priority": "High",
-    "summary": "Hackers breached a third‑party cloud analytics service used by KFC Japan, exposing personal data of up to 17.45 million app users.",
-    "whyItMatters": "Large‑scale exposure of customer information could lead to fraud and reputational damage.",
-    "recommendedAction": "Notify affected users and enforce stricter third‑party security controls.",
+    "summary": "KFC Japan disclosed a breach of a third‑party cloud‑based analytics service that exposed personal data of up to 17.45 million app users.",
+    "whyItMatters": "The massive data exposure could lead to fraud, identity theft, and reputational damage.",
+    "recommendedAction": "Assess breach impact, notify affected users, and secure the third‑party service.",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
   },
   {
-    "headline": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+    "headline": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+    "category": "Security",
+    "priority": "Medium",
+    "summary": "A security researcher disclosed three ways to bypass client‑certificate authentication in the wolfSSL TLS library, all of which have been patched without CVE assignments.",
+    "whyItMatters": "The findings reveal a previously unknown weakness in a widely used TLS library that could affect servers and embedded devices.",
+    "recommendedAction": "Apply the latest wolfSSL updates and verify proper client‑certificate enforcement.",
+    "sourceUrl": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+  },
+  {
+    "headline": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
     "category": "Vendor",
-    "priority": "High",
-    "summary": "PaperCut warns that attackers are using AI tools to exploit complex vulnerability chains in internet‑facing NG and MF printing servers.",
-    "whyItMatters": "AI‑assisted exploits increase the speed and sophistication of attacks on printing infrastructure.",
-    "recommendedAction": "Apply available patches and isolate exposed servers.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+    "priority": "Medium",
+    "summary": "A leaked Eclipse Adoptium signing key was used to publish a tampered Temurin 17 marketplace listing that redirected to a malicious download host for a brief period.",
+    "whyItMatters": "The incident could have led users to install compromised Java binaries, threatening system integrity.",
+    "recommendedAction": "Verify Java installations and obtain binaries from official sources.",
+    "sourceUrl": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
   },
   {
     "headline": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
     "category": "Security",
-    "priority": "Medium",
-    "summary": "Researchers observed a hijack of a newsroom’s confidential tip line and other threats affecting Australian government sites.",
-    "whyItMatters": "It highlights ongoing targeting of public‑sector communications.",
-    "recommendedAction": "Review and secure tip line authentication mechanisms.",
+    "priority": "Information",
+    "summary": "A roundup article covering various recent security incidents, including a Signal tip‑line hijack and an AI model repository threat.",
+    "whyItMatters": "The brief overview requires human review to extract actionable intelligence.",
+    "recommendedAction": "Manually review the article for relevant threats.",
     "sourceUrl": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
-  },
-  {
-    "headline": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-    "category": "Security",
-    "priority": "Medium",
-    "summary": "Researchers identified over 40 maliciously crafted Hugging Face repositories used to test attacks on AI model infrastructure.",
-    "whyItMatters": "It shows a coordinated effort to weaponize open‑source AI resources.",
-    "recommendedAction": "Audit and block suspicious repositories in your AI pipelines.",
-    "sourceUrl": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
   }
 ]
