@@ -1,63 +1,63 @@
-**AI Daily IT Intelligence Brief — 2026-12-25**
+**AI Daily IT Intelligence Brief — 2026-12-28**
 
-🟠 **[Security / High] Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords**
-Researchers identified a rewritten BLINDINGCAN backdoor used by the North Korea‑linked Lazarus Group, featuring X25519 key agreement, ChaCha20 encryption and LZMA compression.
-_Why it matters:_ The update shows Lazarus is modernizing its tools, increasing the threat to targeted systems.
-_Suggested action:_ Update detection rules and monitor for BLINDINGCAN indicators of compromise.
-[Source](https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html)
+🟠 **[Security / High] React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget**
+Broadcom researchers reported a campaign where an attacker used the React2Shell tool to steal the LiteLLM master key and create a virtual key, targeting AI infrastructure and cloud credentials.
+_Why it matters:_ Compromise of AI model credentials could lead to unauthorized access to costly AI services.
+_Suggested action:_ Audit and rotate AI service credentials and monitor for suspicious activity.
+[Source](https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html)
 
-🟠 **[Security / High] iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap**
-A certificate flaw in iOS allowed nearby attackers to impersonate a device owner via AirDrop and deliver PDFs that opened automatically; Apple fixed it in iOS 27.3.1 (CVE‑2026‑114015).
-_Why it matters:_ The vulnerability enabled silent file execution on iPhones, compromising user privacy and device security.
-_Suggested action:_ Update iPhones to iOS 27.3.1 or later.
-[Source](https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html)
+🟠 **[Security / High] Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation**
+StepSecurity discovered nine malicious versions of the Python library adalflow on PyPI that install a credential stealer targeting AI API keys, cloud credentials, and SSH keys.
+_Why it matters:_ Supply chain compromise can expose sensitive credentials across many projects.
+_Suggested action:_ Remove affected packages and verify integrity of dependencies.
+[Source](https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html)
 
-🟠 **[Security / High] Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian**
-A backdoor inserted into Debian's anacron (versions 2.3‑46 through 2.3‑53) allows execution of a preselected payload with root privileges, affecting Ubuntu and Debian systems.
-_Why it matters:_ It provides attackers with persistent root access on many Linux distributions.
-_Suggested action:_ Update anacron to a patched version and audit systems for compromise signs.
-[Source](https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html)
+🟠 **[Security / High] CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo**
+Researchers identified the CryRaster campaign using three npm packages to deliver a 64 MB Windows RAT hidden in an SVG logo, splitting the payload across packages to avoid detection.
+_Why it matters:_ The technique evades typical npm scanning and can install a full Windows remote access trojan.
+_Suggested action:_ Remove the malicious npm packages and scan systems for the RAT.
+[Source](https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html)
 
-🟠 **[Security / High] Singapore healthcare data breach impacts 1.1 million people**
-Singapore's NHG Health disclosed a breach affecting about 1.1 million individuals, with indications that threat actors may have leveraged AI tools in the attack.
-_Why it matters:_ The large exposure of personal health data raises significant privacy and regulatory concerns.
-_Suggested action:_ Notify affected individuals and review security controls, especially around AI‑related threats.
-[Source](https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/)
+🔵 **[Windows / Information] CVE-2026-122920 Windows Kernel Elevation of Privilege Vulnerability**
+Microsoft Security Response Center posted an informational update for CVE-2026-122920 (Windows Kernel elevation of privilege).
+_Why it matters:_ The brief update provides limited detail and requires human review.
+_Suggested action:_ Track the CVE for further details.
+[Source](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122920)
 
-🟠 **[Vendor / High] PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers**
-PaperCut reported active exploitation of several zero‑day vulnerabilities in its internet‑facing NG/MF print‑management servers, using AI‑generated multi‑step attacks.
-_Why it matters:_ Organizations using PaperCut are at immediate risk of compromise via these unpatched flaws.
-_Suggested action:_ Apply available patches and isolate internet‑facing PaperCut servers.
-[Source](https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html)
+🔵 **[Windows / Information] CVE-2026-69918 Windows Core Messaging Elevation of Privilege Vulnerability**
+Microsoft Security Response Center posted an informational update for CVE-69618 (Windows Core Messaging elevation of privilege).
+_Why it matters:_ The brief update provides limited detail and requires human review.
+_Suggested action:_ Track the CVE for further details.
+[Source](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69918)
 
-🟠 **[Security / High] Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals**
-Researchers uncovered a campaign that placed card‑stealing loaders on over 300 payment pages across eight countries, targeting tax, social security and other portals.
-_Why it matters:_ The operation exposes millions of users to financial fraud and personal data theft.
-_Suggested action:_ Scan and clean affected payment pages and strengthen web‑application security controls.
-[Source](https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html)
+🔵 **[Windows / Information] CVE-2026-70127 Windows Domain Name Service Remote Code Execution Vulnerability**
+Microsoft Security Response Center posted an informational update for CVE-2026-70127 (Windows DNS remote code execution).
+_Why it matters:_ The brief update provides limited detail and requires human review.
+_Suggested action:_ Track the CVE for further details.
+[Source](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70127)
 
-🟠 **[Security / High] KFC Japan warns of data breach affecting up to 17.45 million customers**
-KFC Japan disclosed a breach of a third‑party cloud‑based analytics service that exposed personal data of up to 17.45 million app users.
-_Why it matters:_ The massive data exposure could lead to fraud, identity theft, and reputational damage.
-_Suggested action:_ Assess breach impact, notify affected users, and secure the third‑party service.
-[Source](https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/)
+🔵 **[Windows / Information] CVE-2026-70252 Virtual Hard Disk (VHD) Miniport Driver Elevation of Privilege Vulnerability**
+Microsoft Security Response Center posted an informational update for CVE-2026-70252 (VHD miniport driver elevation of privilege).
+_Why it matters:_ The brief update provides limited detail and requires human review.
+_Suggested action:_ Track the CVE for further details.
+[Source](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70252)
 
-🟡 **[Security / Medium] Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track**
-A security researcher disclosed three ways to bypass client‑certificate authentication in the wolfSSL TLS library, all of which have been patched without CVE assignments.
-_Why it matters:_ The findings reveal a previously unknown weakness in a widely used TLS library that could affect servers and embedded devices.
-_Suggested action:_ Apply the latest wolfSSL updates and verify proper client‑certificate enforcement.
-[Source](https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html)
+🔵 **[Windows / Information] CVE-2026-72934 Windows Program Compatibility Assistant Service Elevation of Privilege Vulnerability**
+Microsoft Security Response Center posted an informational update for CVE-2026-72934 (Program Compatibility Assistant service elevation of privilege).
+_Why it matters:_ The brief update provides limited detail and requires human review.
+_Suggested action:_ Track the CVE for further details.
+[Source](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72934)
 
-🟡 **[Vendor / Medium] Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL**
-A leaked Eclipse Adoptium signing key was used to publish a tampered Temurin 17 marketplace listing that redirected to a malicious download host for a brief period.
-_Why it matters:_ The incident could have led users to install compromised Java binaries, threatening system integrity.
-_Suggested action:_ Verify Java installations and obtain binaries from official sources.
-[Source](https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html)
+🔵 **[Windows / Information] CVE-2026-83650 Windows Media Elevation of Privilege Vulnerability**
+Microsoft Security Response Center posted an informational update for CVE-2026-83650 (Windows Media elevation of privilege).
+_Why it matters:_ The brief update provides limited detail and requires human review.
+_Suggested action:_ Track the CVE for further details.
+[Source](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83650)
 
-🔵 **[Security / Information] ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories**
-A roundup article covering various recent security incidents, including a Signal tip‑line hijack and an AI model repository threat.
-_Why it matters:_ The brief overview requires human review to extract actionable intelligence.
-_Suggested action:_ Manually review the article for relevant threats.
-[Source](https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html)
+🔵 **[Windows / Information] CVE-2026-84018 Windows Print Spooler Components Elevation of Privilege Vulnerability**
+Microsoft Security Response Center posted an informational update for CVE-2026-84018 (Print Spooler components elevation of privilege).
+_Why it matters:_ The brief update provides limited detail and requires human review.
+_Suggested action:_ Track the CVE for further details.
+[Source](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-84018)
 
 _Advisory only — no automatic changes were made to any system._

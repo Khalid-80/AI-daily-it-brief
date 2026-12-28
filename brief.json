@@ -1,92 +1,92 @@
 [
   {
-    "headline": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+    "headline": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
     "category": "Security",
     "priority": "High",
-    "summary": "Researchers identified a rewritten BLINDINGCAN backdoor used by the North Korea‑linked Lazarus Group, featuring X25519 key agreement, ChaCha20 encryption and LZMA compression.",
-    "whyItMatters": "The update shows Lazarus is modernizing its tools, increasing the threat to targeted systems.",
-    "recommendedAction": "Update detection rules and monitor for BLINDINGCAN indicators of compromise.",
-    "sourceUrl": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+    "summary": "Broadcom researchers reported a campaign where an attacker used the React2Shell tool to steal the LiteLLM master key and create a virtual key, targeting AI infrastructure and cloud credentials.",
+    "whyItMatters": "Compromise of AI model credentials could lead to unauthorized access to costly AI services.",
+    "recommendedAction": "Audit and rotate AI service credentials and monitor for suspicious activity.",
+    "sourceUrl": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
   },
   {
-    "headline": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+    "headline": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
     "category": "Security",
     "priority": "High",
-    "summary": "A certificate flaw in iOS allowed nearby attackers to impersonate a device owner via AirDrop and deliver PDFs that opened automatically; Apple fixed it in iOS 27.3.1 (CVE‑2026‑114015).",
-    "whyItMatters": "The vulnerability enabled silent file execution on iPhones, compromising user privacy and device security.",
-    "recommendedAction": "Update iPhones to iOS 27.3.1 or later.",
-    "sourceUrl": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+    "summary": "StepSecurity discovered nine malicious versions of the Python library adalflow on PyPI that install a credential stealer targeting AI API keys, cloud credentials, and SSH keys.",
+    "whyItMatters": "Supply chain compromise can expose sensitive credentials across many projects.",
+    "recommendedAction": "Remove affected packages and verify integrity of dependencies.",
+    "sourceUrl": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
   },
   {
-    "headline": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+    "headline": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
     "category": "Security",
     "priority": "High",
-    "summary": "A backdoor inserted into Debian's anacron (versions 2.3‑46 through 2.3‑53) allows execution of a preselected payload with root privileges, affecting Ubuntu and Debian systems.",
-    "whyItMatters": "It provides attackers with persistent root access on many Linux distributions.",
-    "recommendedAction": "Update anacron to a patched version and audit systems for compromise signs.",
-    "sourceUrl": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+    "summary": "Researchers identified the CryRaster campaign using three npm packages to deliver a 64 MB Windows RAT hidden in an SVG logo, splitting the payload across packages to avoid detection.",
+    "whyItMatters": "The technique evades typical npm scanning and can install a full Windows remote access trojan.",
+    "recommendedAction": "Remove the malicious npm packages and scan systems for the RAT.",
+    "sourceUrl": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html"
   },
   {
-    "headline": "Singapore healthcare data breach impacts 1.1 million people",
-    "category": "Security",
-    "priority": "High",
-    "summary": "Singapore's NHG Health disclosed a breach affecting about 1.1 million individuals, with indications that threat actors may have leveraged AI tools in the attack.",
-    "whyItMatters": "The large exposure of personal health data raises significant privacy and regulatory concerns.",
-    "recommendedAction": "Notify affected individuals and review security controls, especially around AI‑related threats.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
-  },
-  {
-    "headline": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-    "category": "Vendor",
-    "priority": "High",
-    "summary": "PaperCut reported active exploitation of several zero‑day vulnerabilities in its internet‑facing NG/MF print‑management servers, using AI‑generated multi‑step attacks.",
-    "whyItMatters": "Organizations using PaperCut are at immediate risk of compromise via these unpatched flaws.",
-    "recommendedAction": "Apply available patches and isolate internet‑facing PaperCut servers.",
-    "sourceUrl": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
-  },
-  {
-    "headline": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-    "category": "Security",
-    "priority": "High",
-    "summary": "Researchers uncovered a campaign that placed card‑stealing loaders on over 300 payment pages across eight countries, targeting tax, social security and other portals.",
-    "whyItMatters": "The operation exposes millions of users to financial fraud and personal data theft.",
-    "recommendedAction": "Scan and clean affected payment pages and strengthen web‑application security controls.",
-    "sourceUrl": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
-  },
-  {
-    "headline": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-    "category": "Security",
-    "priority": "High",
-    "summary": "KFC Japan disclosed a breach of a third‑party cloud‑based analytics service that exposed personal data of up to 17.45 million app users.",
-    "whyItMatters": "The massive data exposure could lead to fraud, identity theft, and reputational damage.",
-    "recommendedAction": "Assess breach impact, notify affected users, and secure the third‑party service.",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
-  },
-  {
-    "headline": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-    "category": "Security",
-    "priority": "Medium",
-    "summary": "A security researcher disclosed three ways to bypass client‑certificate authentication in the wolfSSL TLS library, all of which have been patched without CVE assignments.",
-    "whyItMatters": "The findings reveal a previously unknown weakness in a widely used TLS library that could affect servers and embedded devices.",
-    "recommendedAction": "Apply the latest wolfSSL updates and verify proper client‑certificate enforcement.",
-    "sourceUrl": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
-  },
-  {
-    "headline": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-    "category": "Vendor",
-    "priority": "Medium",
-    "summary": "A leaked Eclipse Adoptium signing key was used to publish a tampered Temurin 17 marketplace listing that redirected to a malicious download host for a brief period.",
-    "whyItMatters": "The incident could have led users to install compromised Java binaries, threatening system integrity.",
-    "recommendedAction": "Verify Java installations and obtain binaries from official sources.",
-    "sourceUrl": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
-  },
-  {
-    "headline": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-    "category": "Security",
+    "headline": "CVE-2026-122920 Windows Kernel Elevation of Privilege Vulnerability",
+    "category": "Windows",
     "priority": "Information",
-    "summary": "A roundup article covering various recent security incidents, including a Signal tip‑line hijack and an AI model repository threat.",
-    "whyItMatters": "The brief overview requires human review to extract actionable intelligence.",
-    "recommendedAction": "Manually review the article for relevant threats.",
-    "sourceUrl": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
+    "summary": "Microsoft Security Response Center posted an informational update for CVE-2026-122920 (Windows Kernel elevation of privilege).",
+    "whyItMatters": "The brief update provides limited detail and requires human review.",
+    "recommendedAction": "Track the CVE for further details.",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122920"
+  },
+  {
+    "headline": "CVE-2026-69918 Windows Core Messaging Elevation of Privilege Vulnerability",
+    "category": "Windows",
+    "priority": "Information",
+    "summary": "Microsoft Security Response Center posted an informational update for CVE-69618 (Windows Core Messaging elevation of privilege).",
+    "whyItMatters": "The brief update provides limited detail and requires human review.",
+    "recommendedAction": "Track the CVE for further details.",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69918"
+  },
+  {
+    "headline": "CVE-2026-70127 Windows Domain Name Service Remote Code Execution Vulnerability",
+    "category": "Windows",
+    "priority": "Information",
+    "summary": "Microsoft Security Response Center posted an informational update for CVE-2026-70127 (Windows DNS remote code execution).",
+    "whyItMatters": "The brief update provides limited detail and requires human review.",
+    "recommendedAction": "Track the CVE for further details.",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70127"
+  },
+  {
+    "headline": "CVE-2026-70252 Virtual Hard Disk (VHD) Miniport Driver Elevation of Privilege Vulnerability",
+    "category": "Windows",
+    "priority": "Information",
+    "summary": "Microsoft Security Response Center posted an informational update for CVE-2026-70252 (VHD miniport driver elevation of privilege).",
+    "whyItMatters": "The brief update provides limited detail and requires human review.",
+    "recommendedAction": "Track the CVE for further details.",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70252"
+  },
+  {
+    "headline": "CVE-2026-72934 Windows Program Compatibility Assistant Service Elevation of Privilege Vulnerability",
+    "category": "Windows",
+    "priority": "Information",
+    "summary": "Microsoft Security Response Center posted an informational update for CVE-2026-72934 (Program Compatibility Assistant service elevation of privilege).",
+    "whyItMatters": "The brief update provides limited detail and requires human review.",
+    "recommendedAction": "Track the CVE for further details.",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72934"
+  },
+  {
+    "headline": "CVE-2026-83650 Windows Media Elevation of Privilege Vulnerability",
+    "category": "Windows",
+    "priority": "Information",
+    "summary": "Microsoft Security Response Center posted an informational update for CVE-2026-83650 (Windows Media elevation of privilege).",
+    "whyItMatters": "The brief update provides limited detail and requires human review.",
+    "recommendedAction": "Track the CVE for further details.",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83650"
+  },
+  {
+    "headline": "CVE-2026-84018 Windows Print Spooler Components Elevation of Privilege Vulnerability",
+    "category": "Windows",
+    "priority": "Information",
+    "summary": "Microsoft Security Response Center posted an informational update for CVE-2026-84018 (Print Spooler components elevation of privilege).",
+    "whyItMatters": "The brief update provides limited detail and requires human review.",
+    "recommendedAction": "Track the CVE for further details.",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-84018"
   }
 ]
