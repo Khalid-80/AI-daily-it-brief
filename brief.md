@@ -1,63 +1,63 @@
-**AI Daily IT Intelligence Brief — 2026-12-28**
+**AI Daily IT Intelligence Brief — 2026-12-29**
 
-🟠 **[Security / High] React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget**
-Broadcom researchers reported a campaign where an attacker used the React2Shell tool to steal the LiteLLM master key and create a virtual key, targeting AI infrastructure and cloud credentials.
-_Why it matters:_ Compromise of AI model credentials could lead to unauthorized access to costly AI services.
-_Suggested action:_ Audit and rotate AI service credentials and monitor for suspicious activity.
-[Source](https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html)
+🔴 **[Security / Critical] New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules**
+Researchers disclosed a Linux kernel flaw named BunkerBuster (CVE‑2026‑157642) that allows IPv6 traffic to bypass firewall rules and reach blocked services such as SSH.
+_Why it matters:_ It enables attackers to reach services thought to be protected by IPv6 firewalls.
+_Suggested action:_ Apply the vendor‑provided kernel patch as soon as it is released.
+[Source](https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html)
 
-🟠 **[Security / High] Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation**
-StepSecurity discovered nine malicious versions of the Python library adalflow on PyPI that install a credential stealer targeting AI API keys, cloud credentials, and SSH keys.
-_Why it matters:_ Supply chain compromise can expose sensitive credentials across many projects.
-_Suggested action:_ Remove affected packages and verify integrity of dependencies.
-[Source](https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html)
+🔴 **[Security / Critical] Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code**
+Livewire for Laravel patched a critical remote‑code‑execution flaw tracked as GHSA‑cj62‑77f8‑5j8p.
+_Why it matters:_ Exploitation could let unauthenticated attackers execute arbitrary PHP code on affected sites.
+_Suggested action:_ Update Livewire to the latest patched version immediately.
+[Source](https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html)
 
-🟠 **[Security / High] CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo**
-Researchers identified the CryRaster campaign using three npm packages to deliver a 64 MB Windows RAT hidden in an SVG logo, splitting the payload across packages to avoid detection.
-_Why it matters:_ The technique evades typical npm scanning and can install a full Windows remote access trojan.
-_Suggested action:_ Remove the malicious npm packages and scan systems for the RAT.
-[Source](https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html)
+🔴 **[Security / Critical] CISA confirms SonicWall auth bypass now exploited in attacks**
+CISA confirmed that a recently patched SonicWall authentication bypass is being actively exploited and ordered federal agencies to remediate by Thursday.
+_Why it matters:_ Active exploitation of the bypass puts VPN and remote‑access infrastructure at risk.
+_Suggested action:_ Deploy the SonicWall patch immediately and verify remediation.
+[Source](https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/)
 
-🔵 **[Windows / Information] CVE-2026-122920 Windows Kernel Elevation of Privilege Vulnerability**
-Microsoft Security Response Center posted an informational update for CVE-2026-122920 (Windows Kernel elevation of privilege).
-_Why it matters:_ The brief update provides limited detail and requires human review.
-_Suggested action:_ Track the CVE for further details.
-[Source](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122920)
+🟠 **[Vendor / High] Google confirms hackers stole Gemini 4 AI model code in breach**
+Google disclosed that a threat actor breached a cloud testing environment and stole code from its Gemini 4 AI models.
+_Why it matters:_ The theft exposes proprietary AI technology and may enable further attacks.
+_Suggested action:_ Review and secure cloud testing environments and monitor for misuse of stolen code.
+[Source](https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/)
 
-🔵 **[Windows / Information] CVE-2026-69918 Windows Core Messaging Elevation of Privilege Vulnerability**
-Microsoft Security Response Center posted an informational update for CVE-69618 (Windows Core Messaging elevation of privilege).
-_Why it matters:_ The brief update provides limited detail and requires human review.
-_Suggested action:_ Track the CVE for further details.
-[Source](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69918)
+🟠 **[Vendor / High] Red Hat takes Ansible Galaxy offline following security breach**
+Red Hat took its Ansible Galaxy community hub offline while investigating a reported security breach.
+_Why it matters:_ The outage disrupts access to shared Ansible content and may indicate compromised assets.
+_Suggested action:_ Monitor Red Hat communications for remediation steps and avoid using Ansible Galaxy until restored.
+[Source](https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/)
 
-🔵 **[Windows / Information] CVE-2026-70127 Windows Domain Name Service Remote Code Execution Vulnerability**
-Microsoft Security Response Center posted an informational update for CVE-2026-70127 (Windows DNS remote code execution).
-_Why it matters:_ The brief update provides limited detail and requires human review.
-_Suggested action:_ Track the CVE for further details.
-[Source](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70127)
+🟠 **[Security / High] CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws**
+CISA added vulnerabilities in Six Apart Movable Type, SonicWall SMA 1000 appliances, and Rocket Software Terminal Emulator to its KEV catalog, citing active exploitation.
+_Why it matters:_ Active exploitation increases risk to organizations using these products.
+_Suggested action:_ Apply available patches or mitigations for the listed products immediately.
+[Source](https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html)
 
-🔵 **[Windows / Information] CVE-2026-70252 Virtual Hard Disk (VHD) Miniport Driver Elevation of Privilege Vulnerability**
-Microsoft Security Response Center posted an informational update for CVE-2026-70252 (VHD miniport driver elevation of privilege).
-_Why it matters:_ The brief update provides limited detail and requires human review.
-_Suggested action:_ Track the CVE for further details.
-[Source](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70252)
+🟠 **[Microsoft 365 / High] Microsoft Defender fails to block malicious sites on iPhones**
+Microsoft reported that iPhone users on iOS 27 can still access malicious sites despite being blocked by Microsoft Defender for Endpoint Web Protection.
+_Why it matters:_ The failure undermines endpoint protection for iOS devices.
+_Suggested action:_ Verify Defender policies and work with Microsoft for a fix or temporary mitigation.
+[Source](https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/)
 
-🔵 **[Windows / Information] CVE-2026-72934 Windows Program Compatibility Assistant Service Elevation of Privilege Vulnerability**
-Microsoft Security Response Center posted an informational update for CVE-2026-72934 (Program Compatibility Assistant service elevation of privilege).
-_Why it matters:_ The brief update provides limited detail and requires human review.
-_Suggested action:_ Track the CVE for further details.
-[Source](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72934)
+🟠 **[Vendor / High] Citrix discloses breach, urges customers to rotate credentials**
+Citrix disclosed a breach of its Endpoint Management cloud service where attackers stole credentials and API keys, and urged customers to rotate them.
+_Why it matters:_ Compromised credentials can lead to further unauthorized access to customer environments.
+_Suggested action:_ Rotate all affected API keys and credentials and review for suspicious activity.
+[Source](https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/)
 
-🔵 **[Windows / Information] CVE-2026-83650 Windows Media Elevation of Privilege Vulnerability**
-Microsoft Security Response Center posted an informational update for CVE-2026-83650 (Windows Media elevation of privilege).
-_Why it matters:_ The brief update provides limited detail and requires human review.
-_Suggested action:_ Track the CVE for further details.
-[Source](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83650)
+🟡 **[Vendor / Medium] Hidden Claude Code data collector used on less than 10% of users**
+Anthropic removed a hidden device‑fingerprinting collector from Claude Desktop and is deleting data gathered during the test.
+_Why it matters:_ User privacy was compromised for a subset of users.
+_Suggested action:_ Verify that no residual data remains and update to the cleaned version.
+[Source](https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/)
 
-🔵 **[Windows / Information] CVE-2026-84018 Windows Print Spooler Components Elevation of Privilege Vulnerability**
-Microsoft Security Response Center posted an informational update for CVE-2026-84018 (Print Spooler components elevation of privilege).
-_Why it matters:_ The brief update provides limited detail and requires human review.
-_Suggested action:_ Track the CVE for further details.
-[Source](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-84018)
+🔵 **[Security / Information] A Defensive Framework to Mitigate Agentic Attacks**
+The article proposes a defensive framework aimed at mitigating AI‑driven agentic attacks.
+_Why it matters:_ Human review is needed to assess the practicality of the proposed controls.
+_Suggested action:_ Have security architects evaluate the framework for relevance to your environment.
+[Source](https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html)
 
 _Advisory only — no automatic changes were made to any system._

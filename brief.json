@@ -1,92 +1,92 @@
 [
   {
-    "headline": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+    "headline": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+    "category": "Security",
+    "priority": "Critical",
+    "summary": "Researchers disclosed a Linux kernel flaw named BunkerBuster (CVE‑2026‑157642) that allows IPv6 traffic to bypass firewall rules and reach blocked services such as SSH.",
+    "whyItMatters": "It enables attackers to reach services thought to be protected by IPv6 firewalls.",
+    "recommendedAction": "Apply the vendor‑provided kernel patch as soon as it is released.",
+    "sourceUrl": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+  },
+  {
+    "headline": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+    "category": "Security",
+    "priority": "Critical",
+    "summary": "Livewire for Laravel patched a critical remote‑code‑execution flaw tracked as GHSA‑cj62‑77f8‑5j8p.",
+    "whyItMatters": "Exploitation could let unauthenticated attackers execute arbitrary PHP code on affected sites.",
+    "recommendedAction": "Update Livewire to the latest patched version immediately.",
+    "sourceUrl": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
+  },
+  {
+    "headline": "CISA confirms SonicWall auth bypass now exploited in attacks",
+    "category": "Security",
+    "priority": "Critical",
+    "summary": "CISA confirmed that a recently patched SonicWall authentication bypass is being actively exploited and ordered federal agencies to remediate by Thursday.",
+    "whyItMatters": "Active exploitation of the bypass puts VPN and remote‑access infrastructure at risk.",
+    "recommendedAction": "Deploy the SonicWall patch immediately and verify remediation.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
+  },
+  {
+    "headline": "Google confirms hackers stole Gemini 4 AI model code in breach",
+    "category": "Vendor",
+    "priority": "High",
+    "summary": "Google disclosed that a threat actor breached a cloud testing environment and stole code from its Gemini 4 AI models.",
+    "whyItMatters": "The theft exposes proprietary AI technology and may enable further attacks.",
+    "recommendedAction": "Review and secure cloud testing environments and monitor for misuse of stolen code.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+  },
+  {
+    "headline": "Red Hat takes Ansible Galaxy offline following security breach",
+    "category": "Vendor",
+    "priority": "High",
+    "summary": "Red Hat took its Ansible Galaxy community hub offline while investigating a reported security breach.",
+    "whyItMatters": "The outage disrupts access to shared Ansible content and may indicate compromised assets.",
+    "recommendedAction": "Monitor Red Hat communications for remediation steps and avoid using Ansible Galaxy until restored.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+  },
+  {
+    "headline": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
     "category": "Security",
     "priority": "High",
-    "summary": "Broadcom researchers reported a campaign where an attacker used the React2Shell tool to steal the LiteLLM master key and create a virtual key, targeting AI infrastructure and cloud credentials.",
-    "whyItMatters": "Compromise of AI model credentials could lead to unauthorized access to costly AI services.",
-    "recommendedAction": "Audit and rotate AI service credentials and monitor for suspicious activity.",
-    "sourceUrl": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
+    "summary": "CISA added vulnerabilities in Six Apart Movable Type, SonicWall SMA 1000 appliances, and Rocket Software Terminal Emulator to its KEV catalog, citing active exploitation.",
+    "whyItMatters": "Active exploitation increases risk to organizations using these products.",
+    "recommendedAction": "Apply available patches or mitigations for the listed products immediately.",
+    "sourceUrl": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
   },
   {
-    "headline": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-    "category": "Security",
+    "headline": "Microsoft Defender fails to block malicious sites on iPhones",
+    "category": "Microsoft 365",
     "priority": "High",
-    "summary": "StepSecurity discovered nine malicious versions of the Python library adalflow on PyPI that install a credential stealer targeting AI API keys, cloud credentials, and SSH keys.",
-    "whyItMatters": "Supply chain compromise can expose sensitive credentials across many projects.",
-    "recommendedAction": "Remove affected packages and verify integrity of dependencies.",
-    "sourceUrl": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
+    "summary": "Microsoft reported that iPhone users on iOS 27 can still access malicious sites despite being blocked by Microsoft Defender for Endpoint Web Protection.",
+    "whyItMatters": "The failure undermines endpoint protection for iOS devices.",
+    "recommendedAction": "Verify Defender policies and work with Microsoft for a fix or temporary mitigation.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/"
   },
   {
-    "headline": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-    "category": "Security",
+    "headline": "Citrix discloses breach, urges customers to rotate credentials",
+    "category": "Vendor",
     "priority": "High",
-    "summary": "Researchers identified the CryRaster campaign using three npm packages to deliver a 64 MB Windows RAT hidden in an SVG logo, splitting the payload across packages to avoid detection.",
-    "whyItMatters": "The technique evades typical npm scanning and can install a full Windows remote access trojan.",
-    "recommendedAction": "Remove the malicious npm packages and scan systems for the RAT.",
-    "sourceUrl": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html"
+    "summary": "Citrix disclosed a breach of its Endpoint Management cloud service where attackers stole credentials and API keys, and urged customers to rotate them.",
+    "whyItMatters": "Compromised credentials can lead to further unauthorized access to customer environments.",
+    "recommendedAction": "Rotate all affected API keys and credentials and review for suspicious activity.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
   },
   {
-    "headline": "CVE-2026-122920 Windows Kernel Elevation of Privilege Vulnerability",
-    "category": "Windows",
-    "priority": "Information",
-    "summary": "Microsoft Security Response Center posted an informational update for CVE-2026-122920 (Windows Kernel elevation of privilege).",
-    "whyItMatters": "The brief update provides limited detail and requires human review.",
-    "recommendedAction": "Track the CVE for further details.",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122920"
+    "headline": "Hidden Claude Code data collector used on less than 10% of users",
+    "category": "Vendor",
+    "priority": "Medium",
+    "summary": "Anthropic removed a hidden device‑fingerprinting collector from Claude Desktop and is deleting data gathered during the test.",
+    "whyItMatters": "User privacy was compromised for a subset of users.",
+    "recommendedAction": "Verify that no residual data remains and update to the cleaned version.",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"
   },
   {
-    "headline": "CVE-2026-69918 Windows Core Messaging Elevation of Privilege Vulnerability",
-    "category": "Windows",
+    "headline": "A Defensive Framework to Mitigate Agentic Attacks",
+    "category": "Security",
     "priority": "Information",
-    "summary": "Microsoft Security Response Center posted an informational update for CVE-69618 (Windows Core Messaging elevation of privilege).",
-    "whyItMatters": "The brief update provides limited detail and requires human review.",
-    "recommendedAction": "Track the CVE for further details.",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69918"
-  },
-  {
-    "headline": "CVE-2026-70127 Windows Domain Name Service Remote Code Execution Vulnerability",
-    "category": "Windows",
-    "priority": "Information",
-    "summary": "Microsoft Security Response Center posted an informational update for CVE-2026-70127 (Windows DNS remote code execution).",
-    "whyItMatters": "The brief update provides limited detail and requires human review.",
-    "recommendedAction": "Track the CVE for further details.",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70127"
-  },
-  {
-    "headline": "CVE-2026-70252 Virtual Hard Disk (VHD) Miniport Driver Elevation of Privilege Vulnerability",
-    "category": "Windows",
-    "priority": "Information",
-    "summary": "Microsoft Security Response Center posted an informational update for CVE-2026-70252 (VHD miniport driver elevation of privilege).",
-    "whyItMatters": "The brief update provides limited detail and requires human review.",
-    "recommendedAction": "Track the CVE for further details.",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70252"
-  },
-  {
-    "headline": "CVE-2026-72934 Windows Program Compatibility Assistant Service Elevation of Privilege Vulnerability",
-    "category": "Windows",
-    "priority": "Information",
-    "summary": "Microsoft Security Response Center posted an informational update for CVE-2026-72934 (Program Compatibility Assistant service elevation of privilege).",
-    "whyItMatters": "The brief update provides limited detail and requires human review.",
-    "recommendedAction": "Track the CVE for further details.",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72934"
-  },
-  {
-    "headline": "CVE-2026-83650 Windows Media Elevation of Privilege Vulnerability",
-    "category": "Windows",
-    "priority": "Information",
-    "summary": "Microsoft Security Response Center posted an informational update for CVE-2026-83650 (Windows Media elevation of privilege).",
-    "whyItMatters": "The brief update provides limited detail and requires human review.",
-    "recommendedAction": "Track the CVE for further details.",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83650"
-  },
-  {
-    "headline": "CVE-2026-84018 Windows Print Spooler Components Elevation of Privilege Vulnerability",
-    "category": "Windows",
-    "priority": "Information",
-    "summary": "Microsoft Security Response Center posted an informational update for CVE-2026-84018 (Print Spooler components elevation of privilege).",
-    "whyItMatters": "The brief update provides limited detail and requires human review.",
-    "recommendedAction": "Track the CVE for further details.",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-84018"
+    "summary": "The article proposes a defensive framework aimed at mitigating AI‑driven agentic attacks.",
+    "whyItMatters": "Human review is needed to assess the practicality of the proposed controls.",
+    "recommendedAction": "Have security architects evaluate the framework for relevance to your environment.",
+    "sourceUrl": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html"
   }
 ]
