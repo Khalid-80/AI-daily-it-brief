@@ -1,63 +1,63 @@
-**AI Daily IT Intelligence Brief — 2026-12-29**
+**AI Daily IT Intelligence Brief — 2026-12-30**
 
-🔴 **[Security / Critical] New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules**
-Researchers disclosed a Linux kernel flaw named BunkerBuster (CVE‑2026‑157642) that allows IPv6 traffic to bypass firewall rules and reach blocked services such as SSH.
-_Why it matters:_ It enables attackers to reach services thought to be protected by IPv6 firewalls.
-_Suggested action:_ Apply the vendor‑provided kernel patch as soon as it is released.
-[Source](https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html)
+🔴 **[Security / Critical] 26-year-old Linux glibc flaw gives hackers root on most distros**
+A 26‑year‑old flaw in the GNU C Library allows unprivileged local attackers to gain root on default installations of major Linux distributions.
+_Why it matters:_ The vulnerability enables full system compromise on many Linux servers.
+_Suggested action:_ Apply the latest glibc patches immediately.
+[Source](https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/)
 
-🔴 **[Security / Critical] Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code**
-Livewire for Laravel patched a critical remote‑code‑execution flaw tracked as GHSA‑cj62‑77f8‑5j8p.
-_Why it matters:_ Exploitation could let unauthenticated attackers execute arbitrary PHP code on affected sites.
-_Suggested action:_ Update Livewire to the latest patched version immediately.
-[Source](https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html)
+🔴 **[Vendor / Critical] CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach**
+CISA added four vulnerabilities in GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its KEV catalog, indicating active exploitation.
+_Why it matters:_ Organizations using these products face immediate risk of being compromised.
+_Suggested action:_ Apply available patches or mitigations for the listed CVEs immediately.
+[Source](https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html)
 
-🔴 **[Security / Critical] CISA confirms SonicWall auth bypass now exploited in attacks**
-CISA confirmed that a recently patched SonicWall authentication bypass is being actively exploited and ordered federal agencies to remediate by Thursday.
-_Why it matters:_ Active exploitation of the bypass puts VPN and remote‑access infrastructure at risk.
-_Suggested action:_ Deploy the SonicWall patch immediately and verify remediation.
-[Source](https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/)
+🟠 **[Vendor / High] Apache Software Foundation discloses breach, resets credentials**
+The Apache Software Foundation disclosed a security breach after attackers accessed internal systems and backups in early December.
+_Why it matters:_ The breach exposes risks to open‑source infrastructure and downstream projects.
+_Suggested action:_ Review and rotate any credentials related to ASF services.
+[Source](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/)
 
-🟠 **[Vendor / High] Google confirms hackers stole Gemini 4 AI model code in breach**
-Google disclosed that a threat actor breached a cloud testing environment and stole code from its Gemini 4 AI models.
-_Why it matters:_ The theft exposes proprietary AI technology and may enable further attacks.
-_Suggested action:_ Review and secure cloud testing environments and monitor for misuse of stolen code.
-[Source](https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/)
+🟠 **[Security / High] New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions**
+Researchers disclosed a macOS stealer named RPG Stealer that masquerades as a Chrome updater and can harvest passwords, cryptocurrency wallets, and AI tool credentials.
+_Why it matters:_ It threatens macOS users by stealing a wide range of sensitive data.
+_Suggested action:_ Ensure updates come from trusted sources and run anti‑malware scans on macOS devices.
+[Source](https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html)
 
-🟠 **[Vendor / High] Red Hat takes Ansible Galaxy offline following security breach**
-Red Hat took its Ansible Galaxy community hub offline while investigating a reported security breach.
-_Why it matters:_ The outage disrupts access to shared Ansible content and may indicate compromised assets.
-_Suggested action:_ Monitor Red Hat communications for remediation steps and avoid using Ansible Galaxy until restored.
-[Source](https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/)
+🟠 **[Security / High] New BunkerBuster Linux kernel flaw lets attackers bypass firewalls**
+A 12‑year‑old Linux kernel flaw, dubbed BunkerBuster, can let remote attackers bypass host‑based IPv6 firewall rules and reach services such as SSH.
+_Why it matters:_ It enables unauthorized network access despite firewall protections.
+_Suggested action:_ Update to a patched kernel and verify firewall configurations.
+[Source](https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/)
 
-🟠 **[Security / High] CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws**
-CISA added vulnerabilities in Six Apart Movable Type, SonicWall SMA 1000 appliances, and Rocket Software Terminal Emulator to its KEV catalog, citing active exploitation.
-_Why it matters:_ Active exploitation increases risk to organizations using these products.
-_Suggested action:_ Apply available patches or mitigations for the listed products immediately.
-[Source](https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html)
+🟠 **[Security / High] Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos**
+A campaign uses steganography in popular logos to hide C2 addresses for the P7 data stealer, infecting thousands of iPhones across 90+ countries and stealing passwords, crypto wallets, and WeChat messages.
+_Why it matters:_ It demonstrates a novel, large‑scale infection vector targeting iOS devices.
+_Suggested action:_ Advise users to avoid unknown apps and employ mobile security solutions.
+[Source](https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html)
 
-🟠 **[Microsoft 365 / High] Microsoft Defender fails to block malicious sites on iPhones**
-Microsoft reported that iPhone users on iOS 27 can still access malicious sites despite being blocked by Microsoft Defender for Endpoint Web Protection.
-_Why it matters:_ The failure undermines endpoint protection for iOS devices.
-_Suggested action:_ Verify Defender policies and work with Microsoft for a fix or temporary mitigation.
-[Source](https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/)
+🟠 **[Vendor / High] Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials**
+An intruder accessed Apache Software Foundation internal systems, backups, and credentials via a public demo of Apache Syncope, identified on Dec 8.
+_Why it matters:_ The incident shows the danger of exposing admin credentials in public demos.
+_Suggested action:_ Secure demo environments and rotate any exposed credentials.
+[Source](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)
 
-🟠 **[Vendor / High] Citrix discloses breach, urges customers to rotate credentials**
-Citrix disclosed a breach of its Endpoint Management cloud service where attackers stole credentials and API keys, and urged customers to rotate them.
-_Why it matters:_ Compromised credentials can lead to further unauthorized access to customer environments.
-_Suggested action:_ Rotate all affected API keys and credentials and review for suspicious activity.
-[Source](https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/)
+🟠 **[Vendor / High] PaperCut patches seven flaws exploited in zero-day attacks**
+PaperCut released emergency updates for its NG and MF print management software, fixing seven flaws, some of which were exploited in zero‑day attacks against internet‑exposed servers.
+_Why it matters:_ Unpatched PaperCut servers remain vulnerable to active exploitation.
+_Suggested action:_ Deploy the latest PaperCut patches without delay.
+[Source](https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/)
 
-🟡 **[Vendor / Medium] Hidden Claude Code data collector used on less than 10% of users**
-Anthropic removed a hidden device‑fingerprinting collector from Claude Desktop and is deleting data gathered during the test.
-_Why it matters:_ User privacy was compromised for a subset of users.
-_Suggested action:_ Verify that no residual data remains and update to the cleaned version.
-[Source](https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/)
+🟡 **[Vendor / Medium] Coinbase says Christmas Day hack didn't affect customer funds**
+Coinbase reported that a Christmas Day attack did not result in any customer fund loss.
+_Why it matters:_ Even without fund loss, the incident shows that exchanges remain targets for cyber‑attacks.
+_Suggested action:_ Monitor Coinbase communications for further updates and review account security settings.
+[Source](https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/)
 
-🔵 **[Security / Information] A Defensive Framework to Mitigate Agentic Attacks**
-The article proposes a defensive framework aimed at mitigating AI‑driven agentic attacks.
-_Why it matters:_ Human review is needed to assess the practicality of the proposed controls.
-_Suggested action:_ Have security architects evaluate the framework for relevance to your environment.
-[Source](https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html)
+🔵 **[Security / Information] Webinar: Why protecting passwords is no longer enough**
+BleepingComputer and Nord Security will host a live webinar on browser‑based attacks and password blind spots.
+_Why it matters:_ It highlights emerging threats beyond passwords that organizations need to understand.
+_Suggested action:_ Attend the webinar or review its materials for mitigation guidance.
+[Source](https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/)
 
 _Advisory only — no automatic changes were made to any system._
