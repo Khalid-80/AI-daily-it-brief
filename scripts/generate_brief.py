@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CONFIG_PATH = ROOT / "config" / "feeds.json"
 BRIEF_JSON_PATH = ROOT / "brief.json"
 BRIEF_TEXT_PATH = ROOT / "brief.md"
+HISTORY_PATH = ROOT / "history.json"
 
 FEED_REQUEST_HEADERS = {
     "User-Agent": (
@@ -37,6 +38,9 @@ For EACH item, produce one object with exactly these fields:
   headline, category, priority, summary, whyItMatters, recommendedAction, sourceUrl
 
 Rules:
+- Use "Critical" ONLY for: an actively exploited vulnerability or urgent security
+  patch affecting Azure AD, Microsoft 365, Windows, macOS, Adobe, ManageEngine,
+  BioStar2, Canon, HP, Hikvision or Lenovo, or a major Microsoft 365/Azure outage.
 - category must be one of: Security, Microsoft 365, Windows, Vendor
 - priority must be one of: Critical, High, Medium, Information
 - Use ONLY the information supplied. Never invent facts, numbers, or details
@@ -49,6 +53,13 @@ Rules:
 Respond with ONLY a JSON array of these objects — no prose, no markdown fences,
 no commentary before or after.
 """
+
+PRIORITY_EMOJI = {
+    "Critical": "🔴",
+    "High": "🟠",
+    "Medium": "🟡",
+    "Information": "🔵",
+}
 
 
 def load_config() -> dict:
@@ -64,8 +75,10 @@ def clean_text(raw: str) -> str:
 
 
 def collect_items(config: dict) -> list[dict]:
-    cutoff = datetime.now(timezone.utc) - timedelta(hours=config["lookback_hours"])
+    # 72 hours so Friday and Saturday news is not missed
+    cutoff = datetime.now(timezone.utc) - timedelta(hours=72)
     max_chars = config["max_summary_chars"]
+    history = HISTORY_PATH.read_text(encoding="utf-8") if HISTORY_PATH.exists() else ""
 
     seen_urls: set[str] = set()
     seen_titles: set[str] = set()
@@ -96,6 +109,9 @@ def collect_items(config: dict) -> list[dict]:
             link = getattr(entry, "link", "").strip()
             title = clean_text(getattr(entry, "title", ""))
             if not link or not title:
+                continue
+            # skip news that was already published
+            if link in history:
                 continue
 
             published_struct = getattr(entry, "published_parsed", None) or getattr(
@@ -178,14 +194,6 @@ def analyze_items(items: list[dict], api_key: str) -> list[dict]:
     return cleaned
 
 
-PRIORITY_EMOJI = {
-    "Critical": "🔴",
-    "High": "🟠",
-    "Medium": "🟡",
-    "Information": "🔵",
-}
-
-
 def format_brief(analyzed: list[dict]) -> str:
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     if not analyzed:
@@ -220,11 +228,22 @@ def main() -> None:
 
     analyzed = analyze_items(items, api_key) if items else []
 
-    brief_text = format_brief(analyzed)
+    # Riyadh weekday: Sunday=6, Tuesday=1, Thursday=3
+    weekday = (datetime.now(timezone.utc) + timedelta(hours=3)).weekday()
+    manual = os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
+
+    # on other days, send only the critical items
+    if not manual and weekday not in (6, 1, 3):
+        analyzed = [a for a in analyzed if a.get("priority") == "Critical"]
 
     BRIEF_JSON_PATH.write_text(json.dumps(analyzed, ensure_ascii=False, indent=2), encoding="utf-8")
-    BRIEF_TEXT_PATH.write_text(brief_text, encoding="utf-8")
+    BRIEF_TEXT_PATH.write_text(format_brief(analyzed), encoding="utf-8")
     print(f"[info] wrote {BRIEF_JSON_PATH.name} and {BRIEF_TEXT_PATH.name}", file=sys.stderr)
+
+    output_path = os.environ.get("GITHUB_OUTPUT")
+    if output_path:
+        with open(output_path, "a", encoding="utf-8") as f:
+            f.write(f"send={'true' if analyzed else 'false'}\n")
 
 
 if __name__ == "__main__":
